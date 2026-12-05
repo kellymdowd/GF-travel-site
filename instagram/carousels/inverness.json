@@ -1,0 +1,97 @@
+{
+  "slug": "inverness",
+  "country": "scotland",
+  "city": "Inverness",
+  "guide": "countries/scotland/inverness.html",
+  "handoff": "instagram/handoff/inverness-carousel/MANIFEST.md",
+  "slides": [
+    {
+      "type": "photo",
+      "out": "gfgoneglobal-scotland-inverness-river-ness.png",
+      "photo": "photos/scotland/inverness/prime-steak-seafood/IMG_9371.jpeg",
+      "label": "Inverness, Scotland",
+      "title": "The River Ness",
+      "bgPos": "center 45%"
+    },
+    {
+      "type": "text-restaurant",
+      "out": "gfgoneglobal-scotland-inverness-the-kitchen.png",
+      "city": "Inverness, Scotland",
+      "name": "The Kitchen",
+      "cuisine": "Modern Scottish · On the River Ness",
+      "badge": "GF Clearly Marked",
+      "quote": "GF clearly marked on the menu — almost everything can be adapted, haggis included. Staff have fantastic knowledge of gluten-free requirements.",
+      "score": {
+        "score": 5,
+        "max": 5
+      }
+    },
+    {
+      "type": "photo",
+      "out": "gfgoneglobal-scotland-inverness-highland-games.png",
+      "photo": "photos/scotland/inverness/bught-park-pitches-highland-games/IMG_9382-frame.jpg",
+      "label": "Inverness, Scotland",
+      "title": "Inverness Highland Games",
+      "subtitle": "Pipe bands at Bught Park",
+      "bgPos": "center 47%"
+    },
+    {
+      "type": "text-restaurant",
+      "out": "gfgoneglobal-scotland-inverness-royal-highland-hotel.png",
+      "city": "Inverness, Scotland",
+      "name": "Royal Highland Hotel",
+      "cuisine": "Station Square · City Centre",
+      "badge": "Where I Stayed",
+      "quote": "Victorian railway hotel right next to Inverness train station. Walking distance to everything in the city centre."
+    },
+    {
+      "type": "photo",
+      "out": "gfgoneglobal-scotland-inverness-grocery-run.png",
+      "photo": "photos/scotland/inverness/pizza-express/IMG_9430.jpeg",
+      "label": "GF Grocery Run · Inverness",
+      "title": "Stock Up on Snacks",
+      "subtitle": "Tesco free-from finds · Morrisons has a whole GF aisle",
+      "bgPos": "center 40%"
+    },
+    {
+      "type": "overview",
+      "out": "gfgoneglobal-scotland-inverness-overview.png",
+      "photo": "photos/scotland/inverness/prime-steak-seafood/IMG_9396.jpeg",
+      "bgPos": "center 55%",
+      "country": "Scotland",
+      "city": "Inverness",
+      "stats": [
+        {
+          "num": "12",
+          "label": "GF Restaurants"
+        },
+        {
+          "num": "7/10",
+          "label": "GF Safety Score"
+        },
+        {
+          "num": "6",
+          "label": "Scored 5/5 GF"
+        },
+        {
+          "num": "2",
+          "label": "Landmarks"
+        },
+        {
+          "num": "Jun–Aug",
+          "label": "Best Months"
+        },
+        {
+          "num": "1–2",
+          "label": "Ideal Stay (Days)"
+        }
+      ]
+    },
+    {
+      "type": "map-end-card",
+      "out": "gfgoneglobal-scotland-end-card.png",
+      "map": "instagram/map-assets/scotland-map.png",
+      "mapPos": "38% 55%"
+    }
+  ]
+}

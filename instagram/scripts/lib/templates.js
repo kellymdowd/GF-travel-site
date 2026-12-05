@@ -92,7 +92,8 @@ function photo(s, dims, pinterest) {
 // Default (Kelly's pick, 2026-10-25): cream "printed menu" card. Centered,
 // globe monogram between rules, inset frame, 1.1rem description. Overrides:
 // theme ("cream" | "menu" | "wine" | "glow" | "dark" = original plain dark),
-// layout ("centered" | "bottom"), monogram (true/false), quoteSize.
+// layout ("centered" | "bottom"), monogram (true/false), quoteSize. `score` is optional,
+// so the same card works for a hotel with no photo ("Where I Stayed").
 const GLOBE_SVG = (size, stroke) => `
   <svg class="monogram" width="${size}" height="${size}" viewBox="0 0 40 40" fill="none" stroke="${stroke}" stroke-width="1.2">
     <circle cx="20" cy="20" r="17"/><ellipse cx="20" cy="20" rx="8" ry="17"/>
@@ -200,7 +201,7 @@ function textRestaurant(spec, dims) {
       <div class="r-name">${s.name}</div>
       <div class="r-cuisine">${s.cuisine}</div>
       <div class="r-quote">${s.quote}</div>
-      <div class="r-score"><div class="r-dots">${dotsHtml(s.score, 'r-dot')}</div><span class="r-score-label">GF Score</span></div>
+      ${s.score ? `<div class="r-score"><div class="r-dots">${dotsHtml(s.score, 'r-dot')}</div><span class="r-score-label">GF Score</span></div>` : ''}
       ${framed ? '<div class="rule-bottom"></div>' : ''}
     </div>`);
 }
