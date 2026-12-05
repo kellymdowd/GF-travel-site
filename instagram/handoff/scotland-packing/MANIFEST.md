@@ -1,12 +1,18 @@
 # Handoff: Scotland Packing List (celiac edition)
 
-**Status: Images complete.** Built to `specs/scotland-packing-assets.md`. Kelly approved the checklist design and every asset here on 2026-10-27. **Deliverable 2 (the celiac-edition pin) is cut on purpose.** Kelly felt four short lines didn't tell anyone anything useful, and the GF snacks pin is the more informative celiac pin. **Before posting, review `REVIEW.md`:** Kelly asked Moose and Claude to review this set for gaps. Both of Claude's fixes are already applied (slide 5 wording, UK adapter added). It also has open questions and paste-ready alt text. This carousel has no caption yet. Moose writes it and Kelly approves it before anything posts.
+**Status: Images complete, including Kelly's 2026-11-01 tweak (re-rendered 2026-12-05).** Moose: please re-verify the two changed assets before rescheduling. The original Nov 6/7 slots have passed. Built to `specs/scotland-packing-assets.md`. Kelly approved the checklist design and every asset here on 2026-10-27. **Deliverable 2 (the celiac-edition pin) is cut on purpose.** Kelly felt four short lines didn't tell anyone anything useful, and the GF snacks pin is the more informative celiac pin. **Before posting, review `REVIEW.md`:** Kelly asked Moose and Claude to review this set for gaps. Both of Claude's fixes are already applied (slide 5 wording, UK adapter added). It also has open questions and paste-ready alt text. This carousel has no caption yet. Moose writes it and Kelly approves it before anything posts.
+
+## Kelly's tweak (`specs/scotland-packing-cover-tweak.md`), applied 2026-12-05
+
+- **Cover (`01-cover`, 1080×1350):** "Celiac Edition" is now a solid rose badge above the title instead of the small label. Photo and layout are unchanged. The cover is 4:5 only, as in the original set.
+- **Checklist pin (`pinterest/…-checklist.png`, 1000×1500):** the same badge sits under the title. Content is unchanged.
+- Spelling stays US "Celiac" (Kelly, 2026-11-01). Slides 2–5, the end card and the 2:3 copies of 2–4 are untouched.
 
 ## Instagram carousel (4:5, 1080×1350), in `instagram/exports/`
 
 | # | Slide | Filename | 4:5 | 2:3 copy | Notes |
 |---|---|---|---|---|---|
-| 1 | Cover | `gfgoneglobal-scotland-packing-01-cover.png` | 1.9M | — | An Corran Beach, Skye (Kelly's photo, IMG_9301). "Celiac Edition" label + "What to Pack for Scotland". 4:5 only. |
+| 1 | Cover | `gfgoneglobal-scotland-packing-01-cover.png` | 1.9M | — | An Corran Beach, Skye (Kelly's photo, IMG_9301). "Celiac Edition" badge (enlarged 2026-12-05) + "What to Pack for Scotland". 4:5 only. |
 | 2 | GF Snacks & Essentials | `gfgoneglobal-scotland-packing-02-snacks.png` | 1.3M | 1.3M | Moose's 8 items, plus an intro line adapted from the Scotland page. Also exported at 2:3 for Pinterest. |
 | 3 | Clothing & Weather | `gfgoneglobal-scotland-packing-03-clothing.png` | 1.3M | 1.4M | From the Scotland page's weather and hiking items, waterproofs first, with the page's own wording as notes. Also at 2:3. |
 | 4 | Travel Essentials | `gfgoneglobal-scotland-packing-04-travel.png` | 1.3M | 1.3M | Moose's 3 items, plus the UK power adapter (added 2026-10-27, Kelly approved) and the documents tip from the page. Also at 2:3. |

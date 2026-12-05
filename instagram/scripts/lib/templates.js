@@ -39,6 +39,11 @@ function photo(s, dims, pinterest) {
         rgba(42,32,24,0.38) 50%, rgba(42,32,24,0) 100%);
     }
     .content { position: absolute; left: 0; right: 0; bottom: 0; padding: 2.3rem 2.1rem 2.5rem; z-index: 2; }
+    .edition {
+      display: inline-block; font-family: 'Jost', sans-serif; font-size: 0.82rem; font-weight: 500;
+      letter-spacing: 0.22em; text-transform: uppercase; color: #fff; background: #C8717A;
+      padding: 0.42rem 0.95rem; margin-bottom: 0.85rem;
+    }
     .label {
       font-family: 'Jost', sans-serif; font-size: 0.5rem; font-weight: 500;
       letter-spacing: 0.3em; text-transform: uppercase; color: var(--slate-light); margin-bottom: 0.5rem;
@@ -74,6 +79,7 @@ function photo(s, dims, pinterest) {
       <div class="scrim"></div>
       <div class="watermark">GF Gone Global</div>
       <div class="content">
+        ${s.edition ? `<div class="edition">${s.edition}</div>` : ''}
         ${s.label ? `<div class="label">${s.label}</div>` : ''}
         <div class="${s.longTitle ? 'title long' : 'title'}">${s.title}</div>
         ${s.subtitle ? `<div class="subtitle">${s.subtitle}</div>` : ''}
@@ -341,7 +347,7 @@ function packing(s, dims) {
 // ─── checklist + cta: cream "packing slip" cards ───
 // Same frame and globe ornament as the cream text-restaurant card. Checklist
 // groups: { heading, intro?, columns? (1|2), items: ["name" | {name, note}] }.
-// Optional top-level `note` prints a closing line under the groups.
+// Optional top-level `note` prints a closing line under the groups; `edition` adds a rose badge under the title.
 const TICK = `<svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3.2 8.6 C4.6 9.6 5.6 10.8 6.4 12.4 C8.2 8.4 10.6 5.2 13.6 2.8" stroke="#C8717A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
 function slipCss(dims, compact) {
@@ -374,6 +380,7 @@ function slipCss(dims, compact) {
     .i-name { font-size: ${compact ? '0.92rem' : '1.02rem'}; font-weight: 400; color: var(--ink); line-height: 1.35; }
     .i-note { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.05rem; color: var(--ink-mid); line-height: 1.35; }
     .closing { max-width: 420px; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.15rem; line-height: 1.5; color: var(--ink-mid); text-align: center; margin-top: 1.3rem; }
+    .edition { margin-top: 0.75rem; padding: 0.4rem 0.9rem; background: #C8717A; color: #fff; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase; }
     .footer { margin-top: ${compact ? '1.4rem' : '1.8rem'}; font-size: 0.7rem; letter-spacing: 0.06em; color: var(--ink-light); text-align: center; }
     .watermark { position: absolute; bottom: 1.55rem; left: 50%; transform: translateX(-50%); font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 0.55rem; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(42,32,24,0.35); white-space: nowrap; }
     .cta-line { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 2.2rem; line-height: 1.3; color: var(--ink); text-align: center; max-width: 380px; text-wrap: balance; margin-top: 0.4rem; }
@@ -400,6 +407,7 @@ function checklist(s, dims) {
       ${ornament()}
       <div class="label">${s.label}</div>
       <div class="title">${s.title}</div>
+      ${s.edition ? `<div class="edition">${s.edition}</div>` : ''}
       <div class="groups">${groups}</div>
       ${s.note ? `<p class="closing">${s.note}</p>` : ''}
       ${s.footer ? `<div class="footer">${s.footer}</div>` : ''}

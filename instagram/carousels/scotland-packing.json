@@ -11,10 +11,10 @@
         "4x5"
       ],
       "photo": "photos/scotland/portree/IMG_9301.jpg",
-      "label": "Celiac Edition",
       "title": "What to Pack for Scotland",
       "subtitle": "An Corran Beach · Isle of Skye",
-      "bgPos": "center 60%"
+      "bgPos": "center 60%",
+      "edition": "Celiac Edition"
     },
     {
       "type": "checklist",
@@ -167,7 +167,8 @@
           ]
         }
       ],
-      "footer": "Full list + links: GF Gone Global"
+      "footer": "Full list + links: GF Gone Global",
+      "edition": "Celiac Edition"
     }
   ]
 }

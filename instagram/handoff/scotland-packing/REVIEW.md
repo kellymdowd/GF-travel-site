@@ -33,13 +33,13 @@ Assets and filenames are in `MANIFEST.md`. The celiac-edition pin is cut on purp
 
 | Asset | Alt text |
 |---|---|
-| 01 cover | Mossy green rocks and tide pools below dark basalt cliffs at An Corran Beach on the Isle of Skye, with the title "What to Pack for Scotland, Celiac Edition." |
+| 01 cover | Mossy green rocks and tide pools below dark basalt cliffs at An Corran Beach on the Isle of Skye, with a "Celiac Edition" badge and the title "What to Pack for Scotland." |
 | 02 snacks | Checklist titled "GF Snacks & Essentials": KIND protein bars, Simple Mills cheddar crackers, tamari packets, peanut butter packets, instant GF noodles, GF mac and cheese, electrolytes, nuts and crunchy snacks. |
 | 03 clothing | Checklist titled "Clothing & Weather": packable rain jacket, compact umbrella, layers (t-shirt and light fleece), comfortable walking shoes, waterproof hiking boots, midge repellent, each with a short note on why. |
 | 04 travel | Checklist titled "Travel Essentials": UK power adapter (Type G), RFID card wallet, passport holder and organizer, reusable water bottle, plus a tip to photograph your passport and cards and leave a copy with someone at home. |
 | 05 CTA | Text card: the full packing list, with shopping links, is in the Scotland guide at gfgoneglobal.com/countries/scotland. |
 | 06 end card | Map of Scotland marking the cities in the GF Gone Global guide, with "Thanks for following along." |
-| Checklist pin | One-page checklist "What to Pack for Scotland" in three groups: GF snacks and essentials, clothing and weather, and travel essentials, including a UK power adapter. |
+| Checklist pin | One-page checklist "What to Pack for Scotland, Celiac Edition" in three groups: GF snacks and essentials, clothing and weather, and travel essentials, including a UK power adapter. |
 
 
 ## Moose's review
