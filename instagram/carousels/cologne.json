@@ -1,0 +1,104 @@
+{
+  "slug": "cologne",
+  "country": "germany",
+  "city": "Cologne",
+  "guide": "countries/germany/cologne.html",
+  "handoff": "instagram/handoff/cologne/MANIFEST.md",
+  "slides": [
+    {
+      "type": "photo",
+      "out": "gfgoneglobal-germany-cologne-cover.png",
+      "photo": "photos/germany/cologne/cologne-cathedral/IMG_3873.jpeg",
+      "label": "Cologne, Germany",
+      "title": "Gluten-Free<br>Cologne",
+      "subtitle": "Cathedral, Christmas markets, and where to eat",
+      "bgPos": "center 30%"
+    },
+    {
+      "type": "overview",
+      "out": "gfgoneglobal-germany-cologne-overview.png",
+      "photo": "photos/germany/cologne/hyatt-regency-cologne/IMG_3884.jpeg",
+      "bgPos": "center 40%",
+      "country": "Germany",
+      "city": "Cologne",
+      "stats": [
+        { "num": "3", "label": "GF Restaurants" },
+        { "num": "6/10", "label": "GF Safety Score" },
+        { "num": "1", "label": "Scored 5/5 GF" },
+        { "num": "4", "label": "Landmarks" },
+        { "num": "May–Sep", "label": "Best Months (Dec for Markets)" },
+        { "num": "1–2", "label": "Ideal Stay (Days)" }
+      ]
+    },
+    {
+      "type": "text-restaurant",
+      "out": "gfgoneglobal-germany-cologne-kuchi-mami.png",
+      "city": "Cologne, Germany",
+      "name": "Kuchi Mami",
+      "cuisine": "Asian · Near the Cathedral",
+      "badge": "Went Here",
+      "quote": "Allergens are marked on the menu, which helps with navigation. However, no GF soy sauce is available, so communicate clearly with staff about celiac needs.",
+      "score": { "score": 3, "max": 5 }
+    },
+    {
+      "type": "text-restaurant",
+      "out": "gfgoneglobal-germany-cologne-mama-trattoria.png",
+      "city": "Cologne, Germany",
+      "name": "mama trattoria<br>Köln City",
+      "cuisine": "Italian · Traveler recommended",
+      "badge": "GF Pizza &amp; Pasta",
+      "quote": "GF pizza base and pasta available. Accommodating staff who understand allergen requests. Organic ingredients used throughout.",
+      "score": { "score": 4, "max": 5 }
+    },
+    {
+      "type": "text-restaurant",
+      "out": "gfgoneglobal-germany-cologne-isabella.png",
+      "city": "Cologne, Germany",
+      "name": "Isabella Glutenfreie Pâtisserie",
+      "cuisine": "Bakery &amp; Café · Traveler recommended",
+      "badge": "100% Gluten-Free",
+      "quote": "A 100% gluten-free pâtisserie and café from the same family business as the Düsseldorf shops. Breads, cakes, tarts and breakfast, all made gluten-free.",
+      "score": { "score": 5, "max": 5 }
+    },
+    {
+      "type": "photo",
+      "out": "gfgoneglobal-germany-cologne-hyatt-regency.png",
+      "photo": "photos/germany/cologne/hyatt-regency-cologne/IMG_3834.jpeg",
+      "label": "Where I Stayed · Cologne",
+      "title": "Hyatt Regency Cologne",
+      "subtitle": "Deutz · On the Rhine, with Cathedral views",
+      "bgPos": "60% center"
+    },
+    {
+      "type": "photo",
+      "out": "gfgoneglobal-germany-cologne-cathedral-tour.png",
+      "photo": "photos/germany/cologne/cologne-cathedral/IMG_3878.jpeg",
+      "label": "Bookable · Cologne",
+      "title": "Cologne Cathedral Tour",
+      "subtitle": "Self-guided with a mobile app · 1–2 hours · See the Shrine of the Three Kings",
+      "bgPos": "center 30%"
+    },
+    {
+      "type": "checklist",
+      "out": "gfgoneglobal-germany-cologne-grocery.png",
+      "label": "Cologne · GF Groceries",
+      "title": "Where to Stock Up",
+      "groups": [
+        {
+          "intro": "Handy for market nights, since GF food at the Christmas stalls is very limited.",
+          "items": [
+            { "name": "REWE", "note": "Good free-from section, multiple locations" },
+            { "name": "EDEKA", "note": "Dedicated GF shelf, wide selection" },
+            { "name": "DM (drugstore)", "note": "Surprisingly good for GF snacks and staples" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "map-end-card",
+      "out": "gfgoneglobal-germany-end-card.png",
+      "map": "instagram/map-assets/germany-map.png",
+      "mapPos": "50% 50%"
+    }
+  ]
+}
