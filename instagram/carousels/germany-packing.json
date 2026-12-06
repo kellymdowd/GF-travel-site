@@ -1,0 +1,152 @@
+{
+  "slug": "germany-packing",
+  "country": "germany",
+  "guide": "countries/germany.html",
+  "handoff": "instagram/handoff/germany-packing/MANIFEST.md",
+  "slides": [
+    {
+      "type": "photo",
+      "out": "gfgoneglobal-germany-packing-01-cover.png",
+      "photo": "photos/germany/cologne/cologne-cathedral/IMG_3880.jpeg",
+      "edition": "Celiac Edition",
+      "title": "What I Pack for Germany",
+      "subtitle": "Christmas market lights · Cologne",
+      "bgPos": "center 30%"
+    },
+    {
+      "type": "checklist",
+      "out": "gfgoneglobal-germany-packing-02-snacks.png",
+      "label": "Germany packing list",
+      "title": "GF Snacks",
+      "groups": [
+        {
+          "intro": "Close to mandatory around Christmas markets, where GF stalls are rare to nonexistent.",
+          "items": [
+            {
+              "name": "Nuts &amp; crunchy snacks",
+              "note": "Pecans, pistachios, edamame, crunchy corn"
+            },
+            {
+              "name": "Bars &amp; crackers",
+              "note": "KIND protein bars, Simple Mills cheddar crackers"
+            },
+            {
+              "name": "Electrolytes &amp; energy sticks",
+              "note": "For long travel days and early trains"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "out": "gfgoneglobal-germany-packing-03-backup.png",
+      "label": "Germany packing list",
+      "title": "The Just-in-Case Kit",
+      "groups": [
+        {
+          "intro": "For nights when GF dining falls through, especially in Duisburg &amp; Dinslaken, where there are virtually no dedicated GF restaurants.",
+          "items": [
+            {
+              "name": "Tamari packets",
+              "note": "Regular soy sauce contains wheat"
+            },
+            {
+              "name": "PB packets",
+              "note": "Turn any bread or fruit into a real snack"
+            },
+            {
+              "name": "Backup GF meals",
+              "note": "Instant GF noodles, GF mac &amp; cheese"
+            },
+            {
+              "name": "German celiac card",
+              "note": "Optional, if it makes you feel more comfortable. English fluency varies outside the big cities"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "out": "gfgoneglobal-germany-packing-04-winter.png",
+      "label": "Germany packing list",
+      "title": "Christmas Market Season",
+      "groups": [
+        {
+          "intro": "Late November through December means hours outdoors near or below freezing.",
+          "items": [
+            {
+              "name": "Heavy winter coat"
+            },
+            {
+              "name": "Thermal base layers",
+              "note": "Merino base layer + softshell vest"
+            },
+            {
+              "name": "Hat, scarf &amp; touchscreen gloves",
+              "note": "The wind off the Rhine and the Main cuts through fast"
+            },
+            {
+              "name": "Waterproof boots",
+              "note": "Rain, sleet and slick cobblestones"
+            },
+            {
+              "name": "Hand warmers",
+              "note": "Worth every cent on a long market evening"
+            }
+          ]
+        }
+      ],
+      "note": "Visiting in May? Swap in a rain jacket, light layers and sunglasses.",
+      "compact": true
+    },
+    {
+      "type": "checklist",
+      "out": "gfgoneglobal-germany-packing-05-essentials.png",
+      "label": "Germany packing list",
+      "title": "Germany-Wide Essentials",
+      "groups": [
+        {
+          "items": [
+            {
+              "name": "EU power adapter (Type C/F)",
+              "note": "Standard two-pin plug nationwide"
+            },
+            {
+              "name": "Sturdy walking shoes",
+              "note": "Cobblestones in Frankfurt’s and Cologne’s Altstadt"
+            },
+            {
+              "name": "Crossbody bag",
+              "note": "Pickpocket awareness in Berlin"
+            },
+            {
+              "name": "Some cash",
+              "note": "Some Christmas market vendors prefer it"
+            },
+            {
+              "name": "Reusable water bottle",
+              "note": "Tap water is safe throughout Germany"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "out": "gfgoneglobal-germany-packing-06-cta.png",
+      "label": "Germany packing list",
+      "line": "The full list — with shopping links — is in the Germany guide",
+      "url": "gfgoneglobal.com/countries/germany",
+      "sub": "Link in bio"
+    },
+    {
+      "type": "map-end-card",
+      "out": "gfgoneglobal-germany-end-card.png",
+      "map": "instagram/map-assets/germany-map.png",
+      "mapPos": "50% 50%",
+      "ratios": []
+    }
+  ]
+}
