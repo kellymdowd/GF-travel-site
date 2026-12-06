@@ -1,0 +1,109 @@
+{
+  "slug": "christmas-markets",
+  "country": "germany",
+  "city": "Christmas Markets",
+  "guide": "countries/germany/cologne.html",
+  "handoff": "instagram/handoff/christmas-markets/MANIFEST.md",
+  "slides": [
+    {
+      "type": "photo",
+      "out": "gfgoneglobal-germany-christmas-markets-cover.png",
+      "photo": "photos/germany/cologne/cologne-cathedral/IMG_3876.jpeg",
+      "label": "Germany &amp; Austria",
+      "title": "Christmas Markets<br>as a Celiac",
+      "subtitle": "What I ate (not much) and what I drank (plenty)",
+      "bgPos": "center 55%"
+    },
+    {
+      "type": "photo-pair",
+      "out": "gfgoneglobal-germany-christmas-markets-cologne.png",
+      "split": 0.5,
+      "photos": [
+        {
+          "photo": "photos/germany/cologne/cologne-cathedral/IMG_3880.jpeg",
+          "bgPos": "center 30%"
+        },
+        {
+          "photo": "photos/germany/cologne/old-market/IMG_3852.jpeg",
+          "bgPos": "center 40%"
+        }
+      ],
+      "label": "Cologne, Germany",
+      "title": "Cologne’s Christmas Markets",
+      "subtitle": "GF food at the stalls is very limited, so eat before you go or bring snacks."
+    },
+    {
+      "type": "photo",
+      "out": "gfgoneglobal-germany-christmas-markets-book.png",
+      "photo": "photos/germany/cologne/cologne-central-station/IMG_3889.jpeg",
+      "label": "Spotted in Cologne",
+      "title": "Required Reading",
+      "subtitle": "“How to Be Gluten Frei and Keep Your Friends” in a station shop",
+      "bgPos": "center 45%"
+    },
+    {
+      "type": "photo",
+      "out": "gfgoneglobal-germany-christmas-markets-drinks.png",
+      "photo": "photos/germany/cologne/old-market/IMG_3850.jpeg",
+      "label": "What I Drank",
+      "title": "Glühwein &amp;<br>Hot Apple Cider",
+      "subtitle": "Glühwein is usually naturally GF (still worth a quick check). The mugs are half the fun.",
+      "bgPos": "center 45%"
+    },
+    {
+      "type": "tip",
+      "out": "gfgoneglobal-germany-christmas-markets-tip.png",
+      "label": "GF Travel Tip · Christmas Markets",
+      "title": "Eat First, Snack Later",
+      "body": [
+        "GF food at the stalls is rare to nonexistent, so eat a real meal before you go.",
+        "Pack GF snacks for the evening, and bring hand warmers. You’ll be outside longer than you think."
+      ],
+      "note": "The drinks are the easy part. The food is where you need a plan."
+    },
+    {
+      "type": "photo-pair",
+      "out": "gfgoneglobal-germany-christmas-markets-stuttgart.png",
+      "split": 0.5,
+      "photos": [
+        {
+          "photo": "photos/germany/stuttgart/markthalle-stuttgart/IMG_3819.jpeg",
+          "bgPos": "center 18%",
+          "pinBgPos": "center 4%"
+        },
+        {
+          "photo": "photos/germany/stuttgart/markthalle-stuttgart/IMG_3827.jpeg",
+          "bgPos": "center 58%",
+          "pinBgPos": "center 80%"
+        }
+      ],
+      "label": "Stuttgart, Germany",
+      "title": "Christmas Stalls in Stuttgart",
+      "subtitle": "The official 2021 market was cancelled, but some decorated stalls and a Ferris wheel were still up in mid-December."
+    },
+    {
+      "type": "photo",
+      "out": "gfgoneglobal-germany-christmas-markets-vienna.png",
+      "photo": "photos/austria/vienna/rathaus-der-stadt-wien/IMG_7964.jpeg",
+      "label": "Vienna, Austria",
+      "title": "Rathausplatz Christkindlmarkt",
+      "subtitle": "It happened to open its season the same weekend I was there.",
+      "bgPos": "center 40%"
+    },
+    {
+      "type": "photo",
+      "out": "gfgoneglobal-germany-christmas-markets-innsbruck.png",
+      "photo": "photos/austria/innsbruck/losteria/IMG_8462.jpeg",
+      "label": "Innsbruck, Austria",
+      "title": "Innsbruck at Christmas",
+      "subtitle": "Light-up reindeer on a rainy November night",
+      "bgPos": "center 55%"
+    },
+    {
+      "type": "map-end-card",
+      "out": "gfgoneglobal-germany-end-card.png",
+      "map": "instagram/map-assets/germany-map.png",
+      "mapPos": "50% 50%"
+    }
+  ]
+}
