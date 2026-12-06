@@ -8,12 +8,12 @@ Built from `specs/christmas-markets-carousel.md` (Moose, approved by Kelly 2026-
 
 | # | Slide | Filename (same in both folders) | 4:5 Size | Pinterest Size | Notes |
 |---|-------|----------|------|------|-------|
-| 1 | Cover: Christmas Markets as a Celiac | `gfgoneglobal-germany-christmas-markets-cover.png` | ~2.5 MB | ~2.5 MB | Cologne Cathedral market star gate at night (IMG_3876). Crowd is night silhouettes only. |
-| 2 | Cologne’s Christmas Markets | `gfgoneglobal-germany-christmas-markets-cologne.png` | ~2.5 MB | ~2.5 MB | Photo pair: Cathedral market lit canopy (IMG_3880) + Old Market chandelier arches (IMG_3852, cropped to the arches, crowd out of frame). Fact from the Cologne guide’s visited market card. |
+| 1 | Cover: Christmas Markets as a Celiac | `gfgoneglobal-germany-christmas-markets-cover.png` | ~2.5 MB | ~2.5 MB | Cologne Cathedral market star gate at night (IMG_3876), zoomed so the crane/scaffolding drop off the top (Kelly’s note). Crowd is night silhouettes only. |
+| 2 | Cologne’s Christmas Markets | `gfgoneglobal-germany-christmas-markets-cologne.png` | ~2.5 MB | ~2.5 MB | Photo pair, both daytime: cathedral spires over the “Weihnachtsmarkt am Kölner Dom” gate (IMG_3838, cropped above the crowd) + the Christmas pyramid (IMG_3840). Replaced the first lit-canopy/chandelier pair after Kelly’s review. Fact from the Cologne guide’s visited market card. |
 | 3 | Required Reading (the funny beat) | `gfgoneglobal-germany-christmas-markets-book.png` | ~2.5 MB | ~2.5 MB | “How to Be Gluten Frei and Keep Your Friends” in a Cologne station shop (IMG_3889). |
 | 4 | What I Drank: Glühwein & Hot Apple Cider | `gfgoneglobal-germany-christmas-markets-drinks.png` | ~2.5 MB | ~2.5 MB | Gnome Glühwein mug (IMG_3850). Glühwein hedged (“usually naturally GF, still worth a quick check”), matching the Cologne guide. |
 | 5 | Tip: Eat First, Snack Later | `gfgoneglobal-germany-christmas-markets-tip.png` | ~1.3 MB | ~1.4 MB | Cream tip card. Eat before, pack snacks, hand warmers — from the Germany page packing list. |
-| 6 | Christmas Stalls in Stuttgart | `gfgoneglobal-germany-christmas-markets-stuttgart.png` | ~2.5 MB | ~2.5 MB | Photo pair: lit deer stall roof (IMG_3819, cropped above the shoppers; Pinterest crop `pinBgPos` set so no faces) + Ferris wheel (IMG_3827). |
+| 6 | Christmas Stalls in Stuttgart | `gfgoneglobal-germany-christmas-markets-stuttgart.png` | ~2.5 MB | ~2.5 MB | Photo pair: lit deer stall roof (IMG_3820, cropped above the shoppers) + Ferris wheel (IMG_3827). IMG_3819 was blurry (Kelly’s note; edge-sharpness ~95 vs ~1,140 for 3820). |
 | 7 | Vienna: Rathausplatz Christkindlmarkt | `gfgoneglobal-germany-christmas-markets-vienna.png` | ~1.5 MB | ~1.5 MB | IMG_7964 (1200px source, renders clean). Distant crowd + two long shadows only. |
 | 8 | Innsbruck at Christmas | `gfgoneglobal-germany-christmas-markets-innsbruck.png` | ~2.5 MB | ~2.5 MB | Light-up reindeer (IMG_8462). No specific street named (photo was filed under a restaurant folder, so the exact spot isn’t confirmed). |
 | 9 | Germany map end card | `gfgoneglobal-germany-end-card.png` | ~0.5 MB | ~0.6 MB | NEW shared Germany end card; map asset `instagram/map-assets/germany-map.png` (screenshot of the Germany page map at 2×). Reuse for every Germany carousel. |
@@ -29,6 +29,7 @@ Built from `specs/christmas-markets-carousel.md` (Moose, approved by Kelly 2026-
 
 ## Photo issues found
 - **Spec’s cover pick (IMG_3836/3838 family):** I used IMG_3876 (same Cathedral-market gate, at night) — 3838 has foreground faces facing the camera, and the night shot is the stronger cover. Kelly can swap from the photo picker; one-line change in the spec.
+- **IMG_3819 (Stuttgart deer stall):** out of focus — replaced with IMG_3820.
 - **IMG_3874 (cathedral at night), IMG_3858 (Engelbar), IMG_3816 (Stuttgart stall):** now 400px site thumbnails after the photo-sync pipeline, too small to render — not used. Full-res alternatives used instead.
 - **Live-site photo fixes made earlier today (2026-12-06, already pushed):** the Cologne Cathedral card no longer shows Kelly + strangers; it uses the night cathedral shot.
 

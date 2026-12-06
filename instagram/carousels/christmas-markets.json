@@ -12,7 +12,10 @@
       "label": "Germany &amp; Austria",
       "title": "Christmas Markets<br>as a Celiac",
       "subtitle": "What I ate (not much) and what I drank (plenty)",
-      "bgPos": "center 55%"
+      "bgPos": "45% 92%",
+      "pinBgPos": "45% 95%",
+      "bgSize": "138%",
+      "pinBgSize": "auto 132%"
     },
     {
       "type": "photo-pair",
@@ -20,12 +23,14 @@
       "split": 0.5,
       "photos": [
         {
-          "photo": "photos/germany/cologne/cologne-cathedral/IMG_3880.jpeg",
-          "bgPos": "center 30%"
+          "photo": "photos/germany/cologne/cologne-cathedral/IMG_3838.jpeg",
+          "bgPos": "center 6%",
+          "pinBgPos": "center 4%"
         },
         {
-          "photo": "photos/germany/cologne/old-market/IMG_3852.jpeg",
-          "bgPos": "center 40%"
+          "photo": "photos/germany/cologne/cologne-cathedral/IMG_3840.jpeg",
+          "bgPos": "center 30%",
+          "pinBgPos": "center 30%"
         }
       ],
       "label": "Cologne, Germany",
@@ -67,9 +72,9 @@
       "split": 0.5,
       "photos": [
         {
-          "photo": "photos/germany/stuttgart/markthalle-stuttgart/IMG_3819.jpeg",
-          "bgPos": "center 18%",
-          "pinBgPos": "center 4%"
+          "photo": "photos/germany/stuttgart/markthalle-stuttgart/IMG_3820.jpeg",
+          "bgPos": "center 12%",
+          "pinBgPos": "center 0%"
         },
         {
           "photo": "photos/germany/stuttgart/markthalle-stuttgart/IMG_3827.jpeg",
