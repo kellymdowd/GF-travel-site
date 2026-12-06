@@ -2,7 +2,7 @@
 
 **Status: Caption NOT yet written. Not cleared to publish.** Slides are awaiting Kelly's review (preview: https://claude.ai/artifact/SRQWj6r9di3LPAHPQDEP36). Moose writes the caption from the Caption Playbook; Kelly approves before this goes out.
 
-Built from `specs/stuttgart-carousel.md` (Moose, 2026-12-06). Every fact was re-checked against the live `countries/germany/stuttgart.html` on 2026-12-06. Target slot: Tue Dec 15, ~6:30pm CT. 9 slides. Two complete sets, same filenames in each folder:
+Built from `specs/stuttgart-carousel.md` (Moose, 2026-12-06). Every fact was re-checked against the live `countries/germany/stuttgart.html` on 2026-12-06. Target slot: Tue Dec 15, ~6:30pm CT. 8 slides (Markthalle cut, see below). Two complete sets, same filenames in each folder:
 - **Instagram (4:5, 1080×1350):** `instagram/exports/`
 - **Pinterest (2:3, 1000×1500):** `instagram/exports/pinterest/` (true re-renders, not crops). No slide falls back to 4:5.
 
@@ -13,10 +13,9 @@ Built from `specs/stuttgart-carousel.md` (Moose, 2026-12-06). Every fact was re-
 | 3 | Hans im Glück (4/5) | `gfgoneglobal-germany-stuttgart-hans-im-glueck.png` | 1.3 MB | 1.3 MB | Cream text card with a "Went Here" badge (no photo exists). Copy from the guide's Safety Notes / What to Order. The fryer line is a plain heads-up, not a script. |
 | 4 | Christmas Stalls | `gfgoneglobal-germany-stuttgart-christmas-stalls.png` | 2.5 MB | 2.5 MB | Spec's optional slide 8, moved up to break up the text cards. Gravurhütte stall + tree (IMG_3817, not used in the Dec 8 post). People are seen from behind. Uses "stalls" wording; says the 2021 market was cancelled. |
 | 5 | Three 100% GF spots | `gfgoneglobal-germany-stuttgart-100-gf.png` | 1.3 MB | 1.3 MB | Cream checklist with the "Traveler Recommended" label: Isabella (bakery), Energetic Life (GF + vegan), Tacolega (Mexican), each 5/5. Menu items from the guide's What to Order. |
-| 6 | Markthalle Stuttgart | `gfgoneglobal-germany-stuttgart-markthalle.png` | 1.3 MB | 1.3 MB | Cream tip card, "Went Here". **No Markthalle photo exists** (see below). Copy is the guide's own; closes on "GF options inside are limited." Candidate to cut. |
-| 7 | Two Car Museums, One Day | `gfgoneglobal-germany-stuttgart-car-museums.png` | 1.3 MB | 1.3 MB | From the guide's museum cards + tips (2–3 hrs Mercedes-Benz, 1.5–2 hrs Porsche, S-Bahn between, StuttCard Plus). Doesn't claim Kelly went. |
-| 8 | Home of Germany's Celiac Association | `gfgoneglobal-germany-stuttgart-dzg.png` | 1.3 MB | 1.3 MB | DZG headquartered here, higher awareness, app tip. Guide wording. |
-| 9 | Germany map end card | `gfgoneglobal-germany-end-card.png` | (shared) | (shared) | Unchanged shared file. |
+| 6 | Two Car Museums, One Day | `gfgoneglobal-germany-stuttgart-car-museums.png` | 1.3 MB | 1.3 MB | From the guide's museum cards + tips (2–3 hrs Mercedes-Benz, 1.5–2 hrs Porsche, S-Bahn between, StuttCard Plus). Doesn't claim Kelly went. |
+| 7 | Fun Fact: Home of Germany's Celiac Association | `gfgoneglobal-germany-stuttgart-dzg.png` | 1.3 MB | 1.3 MB | HQ fact only + dzg-online.de (Kelly, 2026-12-06: "fact only, call it a fun fact"). Verified: DZG office is Kupferstraße 36, 70565 Stuttgart (Bundestag lobbying register R004759). **No app claim:** the DZG-App is a members-only GF product database, not a Stuttgart tool. |
+| 8 | Germany map end card | `gfgoneglobal-germany-end-card.png` | (shared) | (shared) | Unchanged shared file. |
 
 ## Card-type notes
 The spec's "GF Gem trio", "Practical (DZG)" and museum slides use existing templates (`checklist`, `tip`). No new template code was written.
@@ -25,13 +24,18 @@ The spec's "GF Gem trio", "Practical (DZG)" and museum slides use existing templ
 - **Reiskorn is 5/5 on the live guide**, so 4 restaurants score 5/5 (the spec only counted the three 100% GF ones). The overview shows both stats. Senzanome is 4/5. Neither gets its own slide.
 - **Spec says the cover must come from Kelly's Mac library because the repo is thumbnails.** Only IMG_3816 is a thumbnail; IMG_3817–3830 are full-res 3024×4032 in the repo. The numbering runs straight on into Cologne (IMG_3832), so the library has no other Stuttgart stills (IMG_3826 is a video).
 
+## Changes after Kelly's first review (2026-12-06)
+- **Markthalle slide cut.** Kelly didn't actually visit the Markthalle. The guide card is now "Traveler recommended", the travel tip was reworded so it doesn't read as firsthand, and a `travel_master.xlsx` row was added with actually_visited=0.
+- **DZG slide reduced to the verified fact.** The guide page also lost its two unsupported lines ("the DZG app is especially useful here", "awareness is higher than average") and now says "Fun fact", with a dzg-online.de link in the Local Tip.
+- **Caption note for Moose:** don't mention the DZG app or "higher GF awareness", and the Markthalle isn't a "went here".
+
 ## Photo issues found
 - **`markthalle-stuttgart/` is entirely misfiled:** all 15 files are outdoor Christmas stalls (3816–3820), Schillerplatz (3821–3822), a protest (3823–3825), the Schlossgarten Ferris wheel (3827–3828), and Schlossplatz (3829–3830). None show the Markthalle. The live guide only uses IMG_3816 on its Christmas Market card, which is correct, so there's no site bug.
 - **IMG_3821–3825 excluded:** anti-vaccine protest signs and a police van. Political content, and identifiable people.
 - **IMG_3818:** foreground shoppers' faces partly visible. Not used.
 
 ## Guardrails — all honored
-- Only Hans im Glück and the Markthalle are "Went Here" (both match the guide). The 100% GF trio is labeled "Traveler Recommended" with no visit implied.
+- Only Hans im Glück is "Went Here". The 100% GF trio is labeled "Traveler Recommended" with no visit implied.
 - Christmas wording is "stalls"; the cancelled 2021 market is stated.
 - No hotel slide (the guide has none).
 - No photos of Kelly, no stock photos; all photos checked by eye at both ratios.

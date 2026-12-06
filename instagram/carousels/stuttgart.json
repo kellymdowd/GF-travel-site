@@ -100,17 +100,6 @@
     },
     {
       "type": "tip",
-      "out": "gfgoneglobal-germany-stuttgart-markthalle.png",
-      "label": "Went Here · Stuttgart",
-      "title": "Markthalle Stuttgart",
-      "body": [
-        "A stunning Art Nouveau market hall from 1914, with fresh produce, international food stalls and specialty goods.",
-        "Worth visiting just for the building itself."
-      ],
-      "note": "GF options inside are limited, so go for the browsing."
-    },
-    {
-      "type": "tip",
       "out": "gfgoneglobal-germany-stuttgart-car-museums.png",
       "label": "Stuttgart · Best For",
       "title": "Two Car Museums, One Day",
@@ -123,12 +112,12 @@
     {
       "type": "tip",
       "out": "gfgoneglobal-germany-stuttgart-dzg.png",
-      "label": "GF Travel Tip · Stuttgart",
+      "label": "Fun Fact · Stuttgart",
       "title": "Home of Germany’s Celiac Association",
       "body": [
-        "The Deutsche Zöliakie-Gesellschaft (DZG) is headquartered in Stuttgart, and GF awareness here is higher than average.",
-        "Their app is especially useful while you’re in town."
-      ]
+        "The Deutsche Zöliakie-Gesellschaft (DZG), Germany’s celiac association, is headquartered in Stuttgart."
+      ],
+      "note": "dzg-online.de"
     },
     {
       "type": "map-end-card",
