@@ -1,4 +1,4 @@
-# Christmas Markets caption — DRAFT v2 (Moose, 2026-12-06; revised per Kelly's edits 2026-12-06; awaiting final approval)
+# Christmas Markets caption — APPROVED by Kelly 2026-12-06 (v2, her edits applied)
 # Post: Christmas Markets as a Celiac (Germany & Austria seasonal special), target Tue Dec 8 ~6:30pm CT
 # Link target: https://gfgoneglobal.com/countries/germany/cologne
 # Kelly's edits applied: book is NOT her "autobiography"; no "admired everyone else's dinner" — she lived vicariously through her friend; added her Vienna/Innsbruck line.
