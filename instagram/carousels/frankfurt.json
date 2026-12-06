@@ -1,0 +1,116 @@
+{
+  "slug": "frankfurt",
+  "country": "germany",
+  "city": "Frankfurt",
+  "guide": "countries/germany/frankfurt.html",
+  "handoff": "instagram/handoff/frankfurt/MANIFEST.md",
+  "slides": [
+    {
+      "type": "photo",
+      "out": "gfgoneglobal-germany-frankfurt-cover.png",
+      "photo": "photos/germany/frankfurt/frankfurter-romer/IMG_0074.jpeg",
+      "label": "Frankfurt, Germany",
+      "title": "Gluten-Free<br>Frankfurt",
+      "subtitle": "Land, hop on a train, and do the whole city without a car",
+      "bgPos": "center 30%"
+    },
+    {
+      "type": "overview",
+      "out": "gfgoneglobal-germany-frankfurt-overview.png",
+      "photo": "photos/germany/frankfurt/frankfurt-cathedral/IMG_0089.jpeg",
+      "bgPos": "center 40%",
+      "country": "Germany",
+      "city": "Frankfurt",
+      "stats": [
+        { "num": "6", "label": "GF Restaurants" },
+        { "num": "7/10", "label": "GF Safety Score" },
+        { "num": "1", "label": "100% Gluten-Free" },
+        { "num": "2", "label": "Scored 5/5 GF" },
+        { "num": "May–Sep", "label": "Best Months" },
+        { "num": "1–2", "label": "Ideal Stay (Days)" }
+      ]
+    },
+    {
+      "type": "tip",
+      "out": "gfgoneglobal-germany-frankfurt-getting-there.png",
+      "label": "Frankfurt · Getting There",
+      "title": "Fly In, Train Out, No Car Needed",
+      "body": [
+        "<b>Easy from the US.</b> Frankfurt Airport is one of Europe’s biggest hubs, so it’s a simple place to land.",
+        "<b>Train into the city.</b> The S8 or S9 gets you from the airport to the Hauptbahnhof in 10–15 minutes.",
+        "<b>Or keep going.</b> Trains from Frankfurt run to cities all over Germany and the rest of Europe."
+      ],
+      "note": "No rental car needed: the city is walkable, with trains and trams for the rest."
+    },
+    {
+      "type": "text-restaurant",
+      "out": "gfgoneglobal-germany-frankfurt-block-house.png",
+      "city": "Frankfurt, Germany",
+      "name": "Block House",
+      "cuisine": "Steakhouse",
+      "badge": "Went Here",
+      "quote": "Items marked with a “G” contain gluten, so anything without the marker is your safe list. Staff know their allergens, and the caprese salad and apps were great.",
+      "score": { "score": 5, "max": 5 }
+    },
+    {
+      "type": "text-restaurant",
+      "out": "gfgoneglobal-germany-frankfurt-hans-im-glueck.png",
+      "city": "Frankfurt, Germany",
+      "name": "Hans im Glück",
+      "cuisine": "Burgers",
+      "badge": "Went Here",
+      "quote": "GF buns for a small extra charge, plus a detailed allergen menu. Ask whether the fries share a fryer with anything breaded.",
+      "score": { "score": 4, "max": 5 }
+    },
+    {
+      "type": "text-restaurant",
+      "out": "gfgoneglobal-germany-frankfurt-isabella.png",
+      "city": "Frankfurt, Germany",
+      "name": "Isabella Glutenfreie Pâtisserie",
+      "cuisine": "Bakery & Café",
+      "badge": "100% GF · Traveler Recommended",
+      "quote": "A fully gluten-free pâtisserie in the Altstadt: cakes, tarts, macarons and fresh bread. Reviewers call it a safe bet for celiacs, if pricier than a regular bakery.",
+      "score": { "score": 5, "max": 5 }
+    },
+    {
+      "type": "photo",
+      "out": "gfgoneglobal-germany-frankfurt-hotel.png",
+      "photo": "photos/germany/frankfurt/hop-on-hop-off-stop-messe-frankfurt-sightseeing/IMG_0059.jpeg",
+      "label": "Where I Stayed",
+      "title": "Hampton by Hilton Frankfurt City Centre Messe",
+      "longTitle": true,
+      "subtitle": "Near Messe Frankfurt, an easy walk to the Hauptbahnhof. Good breakfast spread with GF options.",
+      "bgPos": "center 40%"
+    },
+    {
+      "type": "photo",
+      "out": "gfgoneglobal-germany-frankfurt-main-tower.png",
+      "photo": "photos/germany/frankfurt/main-tower/IMG_0064.jpeg",
+      "label": "Frankfurt · Went Here",
+      "title": "Main Tower",
+      "subtitle": "The only skyscraper in town with a public deck. 200 metres up, with the Main river below. Best at sunset.",
+      "bgSize": "auto 100%",
+      "bgPos": "60% center",
+      "pinBgSize": "auto 100%",
+      "pinBgPos": "60% center"
+    },
+    {
+      "type": "tip",
+      "out": "gfgoneglobal-germany-frankfurt-grocery.png",
+      "label": "Frankfurt · Groceries",
+      "title": "Four Supermarkets to Know",
+      "body": [
+        "<b>REWE</b> and <b>EDEKA</b> both carry gluten-free products.",
+        "<b>DM</b> stocks GF snacks and basics.",
+        "<b>Alnatura</b> is especially good for organic GF items."
+      ],
+      "note": "Good for stocking up before a train day."
+    },
+    {
+      "type": "map-end-card",
+      "out": "gfgoneglobal-germany-end-card.png",
+      "map": "instagram/map-assets/germany-map.png",
+      "mapPos": "50% 50%"
+    }
+  ]
+}

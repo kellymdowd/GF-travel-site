@@ -1,0 +1,43 @@
+# Handoff: Frankfurt city carousel (Germany run)
+
+**Status: Caption NOT yet written. Not cleared to publish.** Moose writes the caption from the Caption Playbook; Kelly approves before this goes out.
+
+Built from `specs/frankfurt-carousel.md` (Moose, 2026-12-06), plus one slide Kelly added (Getting There). Every fact was re-checked against the live `countries/germany/frankfurt.html` on 2026-12-06. Target slot: Tue Dec 22, ~6:30pm CT. 10 slides. Two complete sets, same filenames in each folder:
+- **Instagram (4:5, 1080×1350):** `instagram/exports/`
+- **Pinterest (2:3, 1000×1500):** `instagram/exports/pinterest/` (true re-renders, not crops). No slide falls back to 4:5.
+
+| # | Slide | Filename (same in both folders) | 4:5 | Pinterest | Notes |
+|---|-------|----------|------|------|-------|
+| 1 | Cover: Gluten-Free Frankfurt | `gfgoneglobal-germany-frankfurt-cover.png` | 1.1 MB | 1.1 MB | Römer stepped-gable facade with the German flag (IMG_0074). No people. Subtitle carries Kelly's no-car angle. |
+| 2 | Overview | `gfgoneglobal-germany-frankfurt-overview.png` | 0.7 MB | 0.7 MB | 6 GF restaurants · 7/10 · 1 is 100% GF · 2 scored 5/5 · May–Sep · 1–2 days. Strip: skyline over the Main (IMG_0089). |
+| 3 | Getting There: Fly In, Train Out, No Car Needed | `gfgoneglobal-germany-frankfurt-getting-there.png` | 1.4 MB | 1.4 MB | **Added by Kelly (2026-12-06):** easy to fly into from the US, train into the city or on to other European cities, no car needed. The S8/S9 10–15 min airport→Hauptbahnhof figure is from the guide's transport section. No first-person logistics claim beyond what Kelly said. |
+| 4 | Block House (5/5) | `gfgoneglobal-germany-frankfurt-block-house.png` | 1.4 MB | 1.4 MB | Cream text card, "Went Here". "G" = CONTAINS gluten (verified against guide). Her food is caprese + apps only; no steak implied. |
+| 5 | Hans im Glück (4/5) | `gfgoneglobal-germany-frankfurt-hans-im-glueck.png` | 1.3 MB | 1.3 MB | Cream text card, "Went Here". The only photo (IMG_0080) is an exterior of a half-timbered building, so per the restaurant-hero rule it's a text card. |
+| 6 | Isabella Glutenfreie Pâtisserie (5/5, 100% GF) | `gfgoneglobal-germany-frankfurt-isabella.png` | 1.4 MB | 1.4 MB | Cream text card, badge "100% GF · Traveler Recommended". Reviewer-attributed copy only. (GF Gem template isn't built yet.) |
+| 7 | Hotel: Hampton by Hilton Frankfurt City Centre Messe | `gfgoneglobal-germany-frankfurt-hotel.png` | 2.1 MB | 2.1 MB | "Where I Stayed" (per guide). Photo IMG_0059 is the street near Messe (same photo as the guide's hotel card), not the hotel building, and the card doesn't claim it is. |
+| 8 | Main Tower | `gfgoneglobal-germany-frankfurt-main-tower.png` | 1.8 MB | 1.7 MB | View down the Main from the deck (IMG_0064), overcast. Says "best at sunset" per the guide; doesn't claim this is a sunset shot. |
+| 9 | Grocery: Four Supermarkets to Know | `gfgoneglobal-germany-frankfurt-grocery.png` | 1.3 MB | 1.4 MB | REWE, EDEKA, DM, Alnatura per the guide FAQ. |
+| 10 | Germany map end card | `gfgoneglobal-germany-end-card.png` | (shared) | (shared) | Unchanged shared file. |
+
+## Spec corrections
+- **Restaurant count is 6, not 7.** The guide lists 7 cards, but VAPIANO is tagged "Looks to be Closed". The overview uses the open count (6). The live guide's meta/FAQ text still says "7 restaurants". Flagged to Kelly; not changed.
+- **EDEKA "frei von"** isn't on the live guide, so the grocery card doesn't use it.
+- **"Main Tower at sunset" Experience slide:** none of Kelly's photos are at sunset, so the card is a regular landmark slide that mentions sunset as the guide's tip.
+- **Cover:** spec offered Römer (IMG_0074/0076) or skyline (IMG_0062). Picked IMG_0074 (portrait facade, works at both ratios). Kelly can swap.
+- **MAREDO** (4/5, went here) left out to keep the deck at 10. Tacohaus and Lúa (researched) not featured. VAPIANO not mentioned anywhere.
+
+## Photo issues found (folder names vs. content)
+- `kleinmarkthalle/IMG_0096` is a Grüne Soße Festival drink, not the market.
+- `frankfurter-romer/IMG_0073` is flowers.
+- `domturm/IMG_0079` is a half-timbered house, not the cathedral tower.
+- `frankfurt-cathedral/IMG_0088`, `IMG_0089`, `IMG_0094` are skyline/river shots, not the cathedral.
+- `main-tower/IMG_0068`–`0070` are photos of Kelly. Excluded.
+- `rententurm/IMG_0090` shows the Iron Footbridge from a bus; `IMG_0095` is a street scene.
+
+## Hotel affiliate URL
+Hotels.com (awin, camref 1100l5QxCT), from the guide's `hotel-cta`: hampton-by-hilton-frankfurt-city-centre (ho546364).
+
+## Regenerate
+```
+node instagram/scripts/render.js frankfurt
+```
