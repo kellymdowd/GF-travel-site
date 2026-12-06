@@ -1,6 +1,6 @@
 # Handoff: Stuttgart city carousel (Germany run, post #3)
 
-**Status: Caption NOT yet written. Not cleared to publish.** Slides are awaiting Kelly's review (preview: https://claude.ai/artifact/SRQWj6r9di3LPAHPQDEP36). Moose writes the caption from the Caption Playbook; Kelly approves before this goes out.
+**Status: Caption NOT yet written. Not cleared to publish.** Kelly approved the cover and the stalls slide 2026-12-06; caption pending (preview: https://claude.ai/artifact/SRQWj6r9di3LPAHPQDEP36). Moose writes the caption from the Caption Playbook; Kelly approves before this goes out.
 
 Built from `specs/stuttgart-carousel.md` (Moose, 2026-12-06). Every fact was re-checked against the live `countries/germany/stuttgart.html` on 2026-12-06. Target slot: Tue Dec 15, ~6:30pm CT. 8 slides (Markthalle cut, see below). Two complete sets, same filenames in each folder:
 - **Instagram (4:5, 1080×1350):** `instagram/exports/`
@@ -8,10 +8,10 @@ Built from `specs/stuttgart-carousel.md` (Moose, 2026-12-06). Every fact was re-
 
 | # | Slide | Filename (same in both folders) | 4:5 | Pinterest | Notes |
 |---|-------|----------|------|------|-------|
-| 1 | Cover: Gluten-Free Stuttgart | `gfgoneglobal-germany-stuttgart-cover.png` | 2.5 MB | 2.5 MB | Schlossplatz at dusk, lit colonnade + Christmas tree (IMG_3829). Zoomed right to drop a lamppost. The building isn't named on the card. Mid-distance crowd sits under the title scrim. **Spec asked Kelly to pick the cover. This is my pick, pending her call.** |
+| 1 | Cover: Gluten-Free Stuttgart | `gfgoneglobal-germany-stuttgart-cover.png` | 2.5 MB | 2.5 MB | Schlossplatz at dusk, lit colonnade + Christmas tree (IMG_3829). Zoomed right to drop a lamppost. The building isn't named on the card. Mid-distance crowd sits under the title scrim. **Kelly approved this cover (2026-12-06).** |
 | 2 | Overview | `gfgoneglobal-germany-stuttgart-overview.png` | 1.1 MB | 1.1 MB | 6 GF restaurants · 7/10 · 3 are 100% GF · 4 scored 5/5 · May–Sep · 1–2 days. Strip: Ferris wheel (IMG_3828). "100% Gluten-Free" replaces the usual Landmarks stat, per the spec's headline. |
 | 3 | Hans im Glück (4/5) | `gfgoneglobal-germany-stuttgart-hans-im-glueck.png` | 1.3 MB | 1.3 MB | Cream text card with a "Went Here" badge (no photo exists). Copy from the guide's Safety Notes / What to Order. The fryer line is a plain heads-up, not a script. |
-| 4 | Christmas Stalls | `gfgoneglobal-germany-stuttgart-christmas-stalls.png` | 2.5 MB | 2.5 MB | Spec's optional slide 8, moved up to break up the text cards. Gravurhütte stall + tree (IMG_3817, not used in the Dec 8 post). People are seen from behind. Uses "stalls" wording; says the 2021 market was cancelled. |
+| 4 | Christmas Stalls | `gfgoneglobal-germany-stuttgart-christmas-stalls.png` | 2.5 MB | 2.5 MB | Kept by Kelly (2026-12-06). Spec's optional slide 8, moved up to break up the text cards. Gravurhütte stall + tree (IMG_3817, not used in the Dec 8 post). People are seen from behind. Uses "stalls" wording; says the 2021 market was cancelled. |
 | 5 | Three 100% GF spots | `gfgoneglobal-germany-stuttgart-100-gf.png` | 1.3 MB | 1.3 MB | Cream checklist with the "Traveler Recommended" label: Isabella (bakery), Energetic Life (GF + vegan), Tacolega (Mexican), each 5/5. Menu items from the guide's What to Order. |
 | 6 | Two Car Museums, One Day | `gfgoneglobal-germany-stuttgart-car-museums.png` | 1.3 MB | 1.3 MB | From the guide's museum cards + tips (2–3 hrs Mercedes-Benz, 1.5–2 hrs Porsche, S-Bahn between, StuttCard Plus). Doesn't claim Kelly went. |
 | 7 | Fun Fact: Home of Germany's Celiac Association | `gfgoneglobal-germany-stuttgart-dzg.png` | 1.3 MB | 1.3 MB | HQ fact only + dzg-online.de (Kelly, 2026-12-06: "fact only, call it a fun fact"). Verified: DZG office is Kupferstraße 36, 70565 Stuttgart (Bundestag lobbying register R004759). **No app claim:** the DZG-App is a members-only GF product database, not a Stuttgart tool. |
