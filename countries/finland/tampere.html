@@ -364,6 +364,10 @@
     .tip-item:last-child { border-bottom: none; }
     .tip-bullet { width: 4px; height: 4px; border-radius: 50%; background: var(--slate); flex-shrink: 0; opacity: 0.5; position: relative; top: 0.35rem; }
     .tip-text { font-family: 'Jost', sans-serif; font-size: 0.78rem; font-weight: 300; color: var(--ink-mid); line-height: 1.7; letter-spacing: 0.02em; }
+    .tip-text a { color: var(--slate); text-decoration: underline; text-decoration-color: rgba(42,32,24,0.3); text-underline-offset: 2px; transition: opacity 0.2s ease; }
+    .tip-text a:hover { opacity: 0.75; }
+    .tip-text a:focus-visible { outline: 1.5px solid var(--slate); outline-offset: 2px; border-radius: 2px; }
+    .tip-text a:active { opacity: 0.7; }
     .tips-hindsight { margin-top: 1.8rem; }
     .tips-hindsight-label { font-family: 'Jost', sans-serif; font-size: 0.54rem; font-weight: 400; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-light); margin-bottom: 0.8rem; padding-bottom: 0.5rem; border-bottom: 1px solid rgba(42, 32, 24, 0.06); }
     .hindsight-list { list-style: none; display: flex; flex-direction: column; gap: 0; }
@@ -1419,6 +1423,9 @@
         <span class="tip-bullet"></span>
         <span class="tip-text">The Tampere Market Hall is the best place to stock up on GF snacks and local specialties.</span>
       </li>
+      <li class="tip-item">
+        <span class="tip-bullet"></span>
+        <span class="tip-text">Weekday lunch, sorted: <a href="https://lunchmenu.fi/en/lunch-lists/tampere/today/?diet=G" target="_blank" rel="noopener">lunchmenu.fi</a> lists today&rsquo;s lunch menus for over 370 Tampere restaurants, filterable to gluten-free dishes only &mdash; no sign-up needed.</span></li>
       <li class="tip-item">
         <span class="tip-bullet"></span>
         <span class="tip-text">Thai &amp; Laos Restaurant is a rare gem &mdash; an entire menu that&rsquo;s GF and lactose-free.</span>
