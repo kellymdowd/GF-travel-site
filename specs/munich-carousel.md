@@ -34,7 +34,7 @@ Template v2, both ratios as true re-renders: 4:5 (1080×1350) Instagram + 2:3 (1
 7. **Germany end card** — new build (see above); do not reuse the Scotland map card.
 
 ## Conditional slides (include only if the guide supports them)
-- **Hotel:** Kelly confirmed 2026-12-05 she stayed at BOTH Roomers and Eden Hotel Wolff (separate trips) — the hotel slide RUNS with whichever she picks to feature; the other gets a pin-copy mention.
+- **Hotel:** Kelly confirmed 2026-12-05 she stayed at BOTH Roomers and Eden Hotel Wolff (separate trips) — the hotel slide features **Eden Hotel Wolff** (Kelly's pick, 2026-12-05); Roomers gets a mention in pin copy.
 - **Pizzesco:** fold into the overview or a combined "also tried" line rather than a separate slide, unless its photo is genuinely captivating — keep the deck at ~6–7 slides. Its score is narrowed to 4/5 (card + map + JSON-LD vs FAQ only) but still needs the guide FAQ fixed to 4/5 before rendering.
 - **Isabella Pâtisserie:** GF Gem slide only if a photo of Kelly's exists or as a text-only card; otherwise mention in the overview/pin copy only.
 
