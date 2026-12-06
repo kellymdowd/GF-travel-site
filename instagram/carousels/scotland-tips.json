@@ -11,7 +11,7 @@
       "photo": "photos/scotland/edinburgh/greyfriars-bobbys-grave/IMG_9547.jpeg",
       "label": "Gluten-Free in Scotland",
       "title": "Scotland Tips",
-      "subtitle": "Two things worth knowing before you order",
+      "subtitle": "A few things worth knowing before you order",
       "bgPos": "center 40%"
     },
     {
@@ -20,25 +20,10 @@
       "label": "GF Travel Tip · UK",
       "title": "Look for Coeliac UK Accreditation",
       "body": [
-        "It means verified gluten-free preparation processes, staff trained on coeliac disease specifically, and regular audits.",
-        "Not just a sticker. There are real requirements behind it."
+        "Coeliac is just the UK spelling of celiac, so that’s the word you’ll see on menus and allergen info.",
+        "Restaurants accredited by Coeliac UK have verified gluten-free preparation processes, staff trained on coeliac disease, and regular audits."
       ],
-      "askLabel": "Worth asking",
-      "ask": "“Are you Coeliac UK accredited?”",
-      "note": "Browns in Glasgow is accredited, and scored 5/5 on my GF scale."
-    },
-    {
-      "type": "tip",
-      "out": "gfgoneglobal-scotland-tips-say-coeliac.png",
-      "label": "GF Travel Tip · UK",
-      "title": "Say “Coeliac”",
-      "body": [
-        "In the UK it’s <em>coeliac</em>, not celiac.",
-        "Say coeliac when you order. It’s the word on menus and the one staff use."
-      ],
-      "note": "At Browns in Glasgow, they asked me straight out if I was coeliac.",
-      "askLabel": "When you order",
-      "ask": "“I’m coeliac.”"
+      "note": "Browns in Glasgow is accredited and scored 5/5 on my GF scale. They asked me straight out if I was coeliac."
     },
     {
       "type": "score-tiers",
