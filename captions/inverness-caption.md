@@ -1,5 +1,5 @@
 # Caption — Inverness carousel
-# Status: DRAFT — written by Moose 2026-12-05 from the handoff manifest + guide. Awaiting Kelly's approval. Do not post until Kelly approves.
+# Status: APPROVED by Kelly 2026-12-05 ("okay" in chat). Scheduled: Tue Dec 8 IG slot, pins Wed Dec 9 (pin copy in review).
 
 Inverness, timed for the Highland Games — giant blue tents, one very serious owl, and more gluten-free options than a city this size has any right to.
 
