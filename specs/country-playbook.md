@@ -22,17 +22,17 @@ Scotland is the reference set: 5 city carousels + Packing + Tips, completed 2026
 - Posting cadence: Tue/Fri ~6:30pm CT carousels, Wed/Sat ~9am CT pins. Stories only when Kelly says so for that post.
 
 ## 4. Germany run (country #2, started Dec 2026)
-7 cities + Packing + Tips = 9 posts:
-1. Christmas markets special (Tue Dec 8) — seasonal exception, Cologne-led
-2. Cologne
-3. Munich (after the holidays; guide score fixes land first)
-4. Stuttgart
-5. Germany Packing
-6. Frankfurt
-7. Düsseldorf
-8. Berlin
-9. Dinslaken-Duisburg
-10. Germany Tips (closes Germany)
+7 cities + Packing + Tips = 9 posts. Dated lineup approved by Kelly 2026-12-06:
+1. Christmas markets special — Tue Dec 8 (seasonal exception, Cologne-led; approved)
+2. Cologne — Fri Dec 11 (spec: specs/cologne-carousel.md)
+3. Stuttgart — Tue Dec 15 (spec: specs/stuttgart-carousel.md; seasonal fit beats Munich's traffic — December is Stuttgart's moment)
+4. Germany Packing — Fri Dec 18 (spec: specs/germany-packing.md)
+5. Frankfurt — Tue Dec 22 (spec: specs/frankfurt-carousel.md)
+6. Düsseldorf — Tue Dec 29 (spec: specs/dusseldorf-carousel.md)
+7. Munich — January, after the holidays (spec: specs/munich-carousel.md; Fritz JSON-LD fix still owed)
+8. Berlin — January
+9. Dinslaken-Duisburg — January
+10. Germany Tips — closes Germany (January)
 Then Austria.
 
 ## 5. Standing content rules (already in force — collected here)
