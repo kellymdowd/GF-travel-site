@@ -1,0 +1,140 @@
+{
+  "slug": "stuttgart",
+  "country": "germany",
+  "city": "Stuttgart",
+  "guide": "countries/germany/stuttgart.html",
+  "handoff": "instagram/handoff/stuttgart/MANIFEST.md",
+  "slides": [
+    {
+      "type": "photo",
+      "out": "gfgoneglobal-germany-stuttgart-cover.png",
+      "photo": "photos/germany/stuttgart/markthalle-stuttgart/IMG_3829.jpeg",
+      "label": "Stuttgart, Germany",
+      "title": "Gluten-Free<br>Stuttgart",
+      "subtitle": "Three 100% GF spots and the home of Germany’s celiac association",
+      "bgSize": "140%",
+      "bgPos": "92% 30%",
+      "pinBgSize": "auto 132%",
+      "pinBgPos": "92% 30%"
+    },
+    {
+      "type": "overview",
+      "out": "gfgoneglobal-germany-stuttgart-overview.png",
+      "photo": "photos/germany/stuttgart/markthalle-stuttgart/IMG_3828.jpeg",
+      "bgPos": "center 45%",
+      "country": "Germany",
+      "city": "Stuttgart",
+      "stats": [
+        {
+          "num": "6",
+          "label": "GF Restaurants"
+        },
+        {
+          "num": "7/10",
+          "label": "GF Safety Score"
+        },
+        {
+          "num": "3",
+          "label": "100% Gluten-Free"
+        },
+        {
+          "num": "4",
+          "label": "Scored 5/5 GF"
+        },
+        {
+          "num": "May–Sep",
+          "label": "Best Months"
+        },
+        {
+          "num": "1–2",
+          "label": "Ideal Stay (Days)"
+        }
+      ]
+    },
+    {
+      "type": "text-restaurant",
+      "out": "gfgoneglobal-germany-stuttgart-hans-im-glueck.png",
+      "city": "Stuttgart, Germany",
+      "name": "Hans im Glück",
+      "cuisine": "Burgers",
+      "badge": "Went Here",
+      "quote": "GF buns for a small extra charge, and the salads are genuinely great. The allergen menu is in German, and it’s worth checking whether the fries have their own fryer.",
+      "score": {
+        "score": 4,
+        "max": 5
+      }
+    },
+    {
+      "type": "photo",
+      "out": "gfgoneglobal-germany-stuttgart-christmas-stalls.png",
+      "photo": "photos/germany/stuttgart/markthalle-stuttgart/IMG_3817.jpeg",
+      "label": "Stuttgart · December 2021",
+      "title": "Christmas Stalls",
+      "subtitle": "The official 2021 market was cancelled, but some decorated stalls were still up. GF food at the stalls is very limited, so eat beforehand.",
+      "bgPos": "center 30%"
+    },
+    {
+      "type": "checklist",
+      "out": "gfgoneglobal-germany-stuttgart-100-gf.png",
+      "label": "Stuttgart · Traveler Recommended",
+      "title": "Three 100% Gluten-Free Spots",
+      "groups": [
+        {
+          "intro": "Everything on the menu is gluten-free at all three. Each scores 5/5.",
+          "items": [
+            {
+              "name": "Isabella Glutenfreie Pâtisserie",
+              "note": "Bakery: breads, croissants, macarons, cakes"
+            },
+            {
+              "name": "Energetic Life",
+              "note": "GF and vegan: acai bowls, tacos, veggie burgers"
+            },
+            {
+              "name": "Tacolega",
+              "note": "Mexican: tacos, taquitos, quesadillas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "out": "gfgoneglobal-germany-stuttgart-markthalle.png",
+      "label": "Went Here · Stuttgart",
+      "title": "Markthalle Stuttgart",
+      "body": [
+        "A stunning Art Nouveau market hall from 1914, with fresh produce, international food stalls and specialty goods.",
+        "Worth visiting just for the building itself."
+      ],
+      "note": "GF options inside are limited, so go for the browsing."
+    },
+    {
+      "type": "tip",
+      "out": "gfgoneglobal-germany-stuttgart-car-museums.png",
+      "label": "Stuttgart · Best For",
+      "title": "Two Car Museums, One Day",
+      "body": [
+        "<b>Mercedes-Benz Museum</b> · 2–3 hours, Bad Cannstatt. Nine floors, from the 1886 Patent-Motorwagen to F1 cars.",
+        "<b>Porsche Museum</b> · 1.5–2 hours, Zuffenhausen. Over 80 cars, plus S-Bahn time between the two."
+      ],
+      "note": "StuttCard Plus covers transit and museum discounts if you’re doing both."
+    },
+    {
+      "type": "tip",
+      "out": "gfgoneglobal-germany-stuttgart-dzg.png",
+      "label": "GF Travel Tip · Stuttgart",
+      "title": "Home of Germany’s Celiac Association",
+      "body": [
+        "The Deutsche Zöliakie-Gesellschaft (DZG) is headquartered in Stuttgart, and GF awareness here is higher than average.",
+        "Their app is especially useful while you’re in town."
+      ]
+    },
+    {
+      "type": "map-end-card",
+      "out": "gfgoneglobal-germany-end-card.png",
+      "map": "instagram/map-assets/germany-map.png",
+      "mapPos": "50% 50%"
+    }
+  ]
+}
