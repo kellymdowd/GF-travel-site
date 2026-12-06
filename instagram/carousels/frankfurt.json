@@ -8,7 +8,7 @@
     {
       "type": "photo",
       "out": "gfgoneglobal-germany-frankfurt-cover.png",
-      "photo": "photos/germany/frankfurt/frankfurter-romer/IMG_0074.jpeg",
+      "photo": "photos/germany/frankfurt/frankfurter-romer/IMG_0075.jpeg",
       "label": "Frankfurt, Germany",
       "title": "Gluten-Free<br>Frankfurt",
       "subtitle": "Land, hop on a train, and do the whole city without a car",
@@ -18,16 +18,34 @@
       "type": "overview",
       "out": "gfgoneglobal-germany-frankfurt-overview.png",
       "photo": "photos/germany/frankfurt/frankfurt-cathedral/IMG_0089.jpeg",
-      "bgPos": "center 40%",
+      "bgPos": "center 62%",
       "country": "Germany",
       "city": "Frankfurt",
       "stats": [
-        { "num": "6", "label": "GF Restaurants" },
-        { "num": "7/10", "label": "GF Safety Score" },
-        { "num": "1", "label": "100% Gluten-Free" },
-        { "num": "2", "label": "Scored 5/5 GF" },
-        { "num": "May–Sep", "label": "Best Months" },
-        { "num": "1–2", "label": "Ideal Stay (Days)" }
+        {
+          "num": "6",
+          "label": "GF Restaurants"
+        },
+        {
+          "num": "7/10",
+          "label": "GF Safety Score"
+        },
+        {
+          "num": "1",
+          "label": "100% Gluten-Free"
+        },
+        {
+          "num": "2",
+          "label": "Scored 5/5 GF"
+        },
+        {
+          "num": "May–Sep",
+          "label": "Best Months"
+        },
+        {
+          "num": "1–2",
+          "label": "Ideal Stay (Days)"
+        }
       ]
     },
     {
@@ -50,7 +68,10 @@
       "cuisine": "Steakhouse",
       "badge": "Went Here",
       "quote": "Items marked with a “G” contain gluten, so anything without the marker is your safe list. Staff know their allergens, and the caprese salad and apps were great.",
-      "score": { "score": 5, "max": 5 }
+      "score": {
+        "score": 5,
+        "max": 5
+      }
     },
     {
       "type": "text-restaurant",
@@ -60,7 +81,10 @@
       "cuisine": "Burgers",
       "badge": "Went Here",
       "quote": "GF buns for a small extra charge, plus a detailed allergen menu. Ask whether the fries share a fryer with anything breaded.",
-      "score": { "score": 4, "max": 5 }
+      "score": {
+        "score": 4,
+        "max": 5
+      }
     },
     {
       "type": "text-restaurant",
@@ -70,7 +94,10 @@
       "cuisine": "Bakery & Café",
       "badge": "100% GF · Traveler Recommended",
       "quote": "A fully gluten-free pâtisserie in the Altstadt: cakes, tarts, macarons and fresh bread. Reviewers call it a safe bet for celiacs, if pricier than a regular bakery.",
-      "score": { "score": 5, "max": 5 }
+      "score": {
+        "score": 5,
+        "max": 5
+      }
     },
     {
       "type": "photo",

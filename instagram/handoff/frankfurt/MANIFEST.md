@@ -8,8 +8,8 @@ Built from `specs/frankfurt-carousel.md` (Moose, 2026-12-06), plus one slide Kel
 
 | # | Slide | Filename (same in both folders) | 4:5 | Pinterest | Notes |
 |---|-------|----------|------|------|-------|
-| 1 | Cover: Gluten-Free Frankfurt | `gfgoneglobal-germany-frankfurt-cover.png` | 1.1 MB | 1.1 MB | Römer stepped-gable facade with the German flag (IMG_0074). No people. Subtitle carries Kelly's no-car angle. |
-| 2 | Overview | `gfgoneglobal-germany-frankfurt-overview.png` | 0.7 MB | 0.7 MB | 6 GF restaurants · 7/10 · 1 is 100% GF · 2 scored 5/5 · May–Sep · 1–2 days. Strip: skyline over the Main (IMG_0089). |
+| 1 | Cover: Gluten-Free Frankfurt | `gfgoneglobal-germany-frankfurt-cover.png` | 1.1 MB | 1.1 MB | Römer stepped-gable facade with the German flag (IMG_0075, full-res; IMG_0074 was a blurry 300×400 thumbnail). No people. **Kelly loves this cover (2026-12-06).** Subtitle carries Kelly's no-car angle. |
+| 2 | Overview | `gfgoneglobal-germany-frankfurt-overview.png` | 0.7 MB | 0.7 MB | 6 GF restaurants · 7/10 · 1 is 100% GF · 2 scored 5/5 · May–Sep · 1–2 days. Strip: skyline over the Main (IMG_0089), nudged up per Kelly. **Kelly approved the other slides (2026-12-06).** |
 | 3 | Getting There: Fly In, Train Out, No Car Needed | `gfgoneglobal-germany-frankfurt-getting-there.png` | 1.4 MB | 1.4 MB | **Added by Kelly (2026-12-06):** easy to fly into from the US, train into the city or on to other European cities, no car needed. The S8/S9 10–15 min airport→Hauptbahnhof figure is from the guide's transport section. No first-person logistics claim beyond what Kelly said. |
 | 4 | Block House (5/5) | `gfgoneglobal-germany-frankfurt-block-house.png` | 1.4 MB | 1.4 MB | Cream text card, "Went Here". "G" = CONTAINS gluten (verified against guide). Her food is caprese + apps only; no steak implied. |
 | 5 | Hans im Glück (4/5) | `gfgoneglobal-germany-frankfurt-hans-im-glueck.png` | 1.3 MB | 1.3 MB | Cream text card, "Went Here". The only photo (IMG_0080) is an exterior of a half-timbered building, so per the restaurant-hero rule it's a text card. |
@@ -20,10 +20,10 @@ Built from `specs/frankfurt-carousel.md` (Moose, 2026-12-06), plus one slide Kel
 | 10 | Germany map end card | `gfgoneglobal-germany-end-card.png` | (shared) | (shared) | Unchanged shared file. |
 
 ## Spec corrections
-- **Restaurant count is 6, not 7.** The guide lists 7 cards, but VAPIANO is tagged "Looks to be Closed". The overview uses the open count (6). The live guide's meta/FAQ text still says "7 restaurants". Flagged to Kelly; not changed.
+- **Restaurant count is 6, not 7.** The guide lists 7 cards, but VAPIANO is tagged "Looks to be Closed". The overview uses the open count (6). The live guide's meta/FAQ text still says "7 restaurants". Moose's brief corrected; the live guide text is unchanged.
 - **EDEKA "frei von"** isn't on the live guide, so the grocery card doesn't use it.
 - **"Main Tower at sunset" Experience slide:** none of Kelly's photos are at sunset, so the card is a regular landmark slide that mentions sunset as the guide's tip.
-- **Cover:** spec offered Römer (IMG_0074/0076) or skyline (IMG_0062). Picked IMG_0074 (portrait facade, works at both ratios). Kelly can swap.
+- **Cover:** spec offered Römer (IMG_0074/0076) or skyline (IMG_0062). Picked the Römer facade; Kelly approved.
 - **MAREDO** (4/5, went here) left out to keep the deck at 10. Tacohaus and Lúa (researched) not featured. VAPIANO not mentioned anywhere.
 
 ## Photo issues found (folder names vs. content)
