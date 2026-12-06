@@ -41,13 +41,31 @@
       "ask": "“I’m coeliac.”"
     },
     {
-      "type": "explainer",
-      "out": "gfgoneglobal-scotland-tips-explainer.png",
-      "bigNum": "9/10",
-      "cityNote": "Scotland",
-      "bigName": "Country Score",
-      "bigDesc": "How GF-friendly the whole country is — awareness, labeling laws, dining options, grocery access.",
-      "footer": "Every country, city &amp; restaurant scored — on the site"
+      "type": "score-tiers",
+      "out": "gfgoneglobal-scotland-tips-scores.png",
+      "label": "How to Read My GF Scores",
+      "title": "Three scores, three different jobs",
+      "tiers": [
+        {
+          "name": "Country Score",
+          "num": "9/10",
+          "example": "Scotland",
+          "desc": "How GF-friendly the whole country is: awareness, labeling laws, dining options, grocery access."
+        },
+        {
+          "name": "City Score",
+          "num": "10/10",
+          "example": "Edinburgh",
+          "desc": "How GF-friendly one destination is: density of options, staff awareness, dedicated kitchens."
+        },
+        {
+          "name": "Restaurant Score",
+          "dots": 5,
+          "example": "Browns, Glasgow",
+          "desc": "Just that one place: how safely I’d eat there as a celiac."
+        }
+      ],
+      "footer": "Every country, city &amp; restaurant scored on the site"
     },
     {
       "type": "map-end-card",

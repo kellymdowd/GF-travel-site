@@ -477,6 +477,40 @@ function tip(s, dims) {
     </div>`);
 }
 
+// ─── score-tiers: cream card explaining the three score tiers (country → city → restaurant) ───
+// tiers: [{ name, example, num? , dots? (filled of 5), desc }], label, title, footer
+function scoreTiers(s, dims) {
+  const css = slipCss(dims) + `
+    .tiers { width: 100%; max-width: 470px; margin-top: 1.9rem; display: flex; flex-direction: column; }
+    .tier { display: grid; grid-template-columns: 128px 1fr; align-items: center; column-gap: 1.4rem; padding: 1.15rem 0; border-bottom: 1px dotted rgba(200,113,122,0.4); }
+    .tier:first-child { border-top: 1px dotted rgba(200,113,122,0.4); }
+    .t-score { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; }
+    .t-num { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 2.6rem; line-height: 1; color: var(--rose); }
+    .t-dots { display: flex; gap: 5px; height: 2.6rem; align-items: center; }
+    .t-dots span { width: 13px; height: 13px; border-radius: 50%; background: var(--rose); opacity: 0.85; }
+    .t-dots span.off { background: rgba(42,32,24,0.14); opacity: 1; }
+    .t-ex { font-size: 0.5rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--tan); text-align: center; }
+    .t-name { font-size: 0.66rem; font-weight: 500; letter-spacing: 0.24em; text-transform: uppercase; color: var(--ink); }
+    .t-desc { font-size: 0.9rem; font-weight: 300; line-height: 1.6; color: var(--ink-mid); margin-top: 0.3rem; text-wrap: pretty; }`;
+  const tiers = s.tiers.map(t => `
+    <div class="tier">
+      <div class="t-score">
+        ${t.num ? `<div class="t-num">${t.num}</div>` : `<div class="t-dots">${[1,2,3,4,5].map(i => `<span${i > t.dots ? ' class="off"' : ''}></span>`).join('')}</div>`}
+        <div class="t-ex">${t.example}</div>
+      </div>
+      <div><div class="t-name">${t.name}</div><div class="t-desc">${t.desc}</div></div>
+    </div>`).join('');
+  return doc(css, `
+    <div class="card">
+      ${ornament()}
+      <div class="label">${s.label}</div>
+      <div class="title">${s.title}</div>
+      <div class="tiers">${tiers}</div>
+      ${s.footer ? `<div class="footer">${s.footer}</div>` : ''}
+      <div class="watermark">GF Gone Global</div>
+    </div>`);
+}
+
 function cta(s, dims) {
   return doc(slipCss(dims), `
     <div class="card">
@@ -493,6 +527,7 @@ const BUILDERS = {
   photo,
   'photo-pair': photoPair,
   tip,
+  'score-tiers': scoreTiers,
   'text-restaurant': textRestaurant,
   overview,
   'map-end-card': mapEndCard,
