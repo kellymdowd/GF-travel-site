@@ -4,7 +4,7 @@
 // them into file:// URLs.
 //
 // Card types: photo, text-restaurant, overview, map-end-card, explainer, packing,
-// checklist, cta
+// checklist, cta, photo-pair
 
 const path = require('path');
 
@@ -84,6 +84,42 @@ function photo(s, dims, pinterest) {
         <div class="${s.longTitle ? 'title long' : 'title'}">${s.title}</div>
         ${s.subtitle ? `<div class="subtitle">${s.subtitle}</div>` : ''}
         ${score}
+      </div>
+    </div>`);
+}
+
+// ─── photo-pair: two photos stacked (e.g. a wide scene over a close-up),
+// thin cream divider, label/title/subtitle over the bottom photo ───
+// photos: [{ photo, bgPos, bgSize, pinBgPos, pinBgSize }, { ... }], split = top share (0–1)
+function photoPair(s, dims, pinterest) {
+  const split = s.split || 0.5;
+  const pane = (p) => `background-image:url('${abs(p.photo)}'); background-position:${(pinterest && p.pinBgPos) || p.bgPos || 'center'}; background-size:${(pinterest && p.pinBgSize) || p.bgSize || 'cover'};`;
+  const css = `
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { width: ${dims.w}px; height: ${dims.h}px; overflow: hidden; background: #FFFCF9; }
+    .card { width: ${dims.w}px; height: ${dims.h}px; position: relative; display: flex; flex-direction: column; gap: 4px; }
+    .pane { position: relative; background-repeat: no-repeat; }
+    .top { height: calc(${split * 100}% - 2px); }
+    .bottom { flex: 1; }
+    .scrim { position: absolute; left: 0; right: 0; bottom: 0; height: 62%;
+      background: linear-gradient(to top, rgba(42,32,24,0.9) 0%, rgba(42,32,24,0.65) 35%, rgba(42,32,24,0) 100%); }
+    .content { position: absolute; left: 0; right: 0; bottom: 0; padding: 0 2.1rem 2.3rem; z-index: 2; }
+    .label { font-family: 'Jost', sans-serif; font-size: 0.5rem; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #D9979E; margin-bottom: 0.5rem; }
+    .title { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 2rem; letter-spacing: 0.05em; text-transform: uppercase; color: #fff; line-height: 1.12; }
+    .subtitle { font-family: 'Jost', sans-serif; font-weight: 300; font-size: 0.78rem; color: rgba(255,255,255,0.78); margin-top: 0.5rem; }
+    .watermark { position: absolute; top: 1.6rem; right: 1.8rem; z-index: 2; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 0.55rem;
+      letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255,255,255,0.7); text-shadow: 0 1px 4px rgba(0,0,0,0.5); }`;
+  const [a, b] = s.photos;
+  return doc(css, `
+    <div class="card">
+      <div class="pane top" style="${pane(a)}"><div class="watermark">GF Gone Global</div></div>
+      <div class="pane bottom" style="${pane(b)}">
+        <div class="scrim"></div>
+        <div class="content">
+          ${s.label ? `<div class="label">${s.label}</div>` : ''}
+          <div class="title">${s.title}</div>
+          ${s.subtitle ? `<div class="subtitle">${s.subtitle}</div>` : ''}
+        </div>
       </div>
     </div>`);
 }
@@ -430,6 +466,7 @@ function cta(s, dims) {
 
 const BUILDERS = {
   photo,
+  'photo-pair': photoPair,
   'text-restaurant': textRestaurant,
   overview,
   'map-end-card': mapEndCard,

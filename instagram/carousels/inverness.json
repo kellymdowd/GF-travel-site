@@ -27,13 +27,24 @@
       }
     },
     {
-      "type": "photo",
+      "type": "photo-pair",
       "out": "gfgoneglobal-scotland-inverness-highland-games.png",
-      "photo": "photos/scotland/inverness/bught-park-pitches-highland-games/IMG_9382-frame.jpg",
+      "split": 0.5,
+      "photos": [
+        {
+          "photo": "photos/scotland/inverness/bught-park-pitches-highland-games/IMG_9372.jpeg",
+          "bgSize": "260%",
+          "bgPos": "50% 44%"
+        },
+        {
+          "photo": "photos/scotland/inverness/bught-park-pitches-highland-games/owl-crop.jpg",
+          "bgPos": "45% 15%",
+          "pinBgPos": "45% 18%"
+        }
+      ],
       "label": "Inverness, Scotland",
       "title": "Inverness Highland Games",
-      "subtitle": "Pipe bands at Bught Park",
-      "bgPos": "center 47%"
+      "subtitle": "Bught Park · the big tents & a resident owl"
     },
     {
       "type": "text-restaurant",
@@ -43,6 +54,15 @@
       "cuisine": "Station Square · City Centre",
       "badge": "Where I Stayed",
       "quote": "Victorian railway hotel right next to Inverness train station. Walking distance to everything in the city centre."
+    },
+    {
+      "type": "photo",
+      "out": "gfgoneglobal-scotland-inverness-loch-ness.png",
+      "photo": "photos/scotland/inverness/loch-ness/IMG_9419.jpg",
+      "label": "Near Inverness, Scotland",
+      "title": "Loch Ness",
+      "subtitle": "By bike from Inverness",
+      "bgPos": "center center"
     },
     {
       "type": "photo",
