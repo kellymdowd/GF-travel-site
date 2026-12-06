@@ -23,7 +23,7 @@ Photo picker for Kelly: https://claude.ai/artifact/Ty8yqKbyuzXUMMiUphiytM (priva
 
 ## GF facts the guides already support (usable in slides and caption)
 - Cologne (visited market card): "very limited GF food options. Eat before you go or bring snacks." The Munich guide has the same generic tip.
-- **No Munich market experience.** There was no Munich Christmas market in 2021 (Kelly). The Munich guide's first-person "pack more snacks for Christmas market days" line was removed on 2026-12-06 because it was false, and the Germany page FAQ no longer lists Munich among the December market cities.
+- **No Munich market experience, but Munich *does* have markets.** Munich's Christmas markets run normally. The 2021 season was cancelled (COVID), which is why Kelly didn't see one. Copy must never suggest Munich has no market. Just don't claim a first-hand Munich market visit. The Munich guide's first-person "pack more snacks for Christmas market days" line was removed on 2026-12-06 because it was false, and the Germany page FAQ no longer lists Munich among the December market cities.
 - Munich, Düsseldorf: Glühwein (mulled wine) is naturally GF. Düsseldorf adds "be careful with food stalls".
 - **What Kelly actually drank (Kelly, 2026-12-06): "lots of Glühwein and Apfel cider."** Don't mention roasted chestnuts (she never ate them) or sausages (she doesn't eat meat). Hot apple cider is her own experience, not a GF claim from the guides.
 - Germany country page packing list: snacks are "close to mandatory around Christmas markets, where GF stalls are rare to nonexistent", and hand warmers are worth it "for a long evening browsing outdoor Christmas markets in Cologne or Munich".
