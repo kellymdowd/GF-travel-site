@@ -1,4 +1,4 @@
-# Stuttgart caption — DRAFT (Moose, 2026-12-06; awaiting Kelly's approval)
+# Stuttgart caption — APPROVED by Kelly 2026-12-06
 # Post: Stuttgart city carousel, target Tue Dec 15 ~6:30pm CT
 # Link target: https://gfgoneglobal.com/countries/germany/stuttgart
 # Manifest notes honored: no DZG app claim, no "higher awareness" claim, Markthalle is NOT a went-here (not mentioned), museums slide doesn't claim she went.
