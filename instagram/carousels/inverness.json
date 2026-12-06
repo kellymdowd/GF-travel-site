@@ -6,6 +6,26 @@
   "handoff": "instagram/handoff/inverness-carousel/MANIFEST.md",
   "slides": [
     {
+      "type": "photo-pair",
+      "out": "gfgoneglobal-scotland-inverness-highland-games.png",
+      "split": 0.5,
+      "photos": [
+        {
+          "photo": "photos/scotland/inverness/bught-park-pitches-highland-games/IMG_9372.jpeg",
+          "bgSize": "260%",
+          "bgPos": "50% 44%"
+        },
+        {
+          "photo": "photos/scotland/inverness/bught-park-pitches-highland-games/owl-crop.jpg",
+          "bgPos": "45% 15%",
+          "pinBgPos": "45% 18%"
+        }
+      ],
+      "label": "Inverness, Scotland",
+      "title": "Inverness Highland Games",
+      "subtitle": "Bught Park · the big tents & a resident owl"
+    },
+    {
       "type": "photo",
       "out": "gfgoneglobal-scotland-inverness-river-ness.png",
       "photo": "photos/scotland/inverness/prime-steak-seafood/IMG_9371.jpeg",
@@ -27,26 +47,6 @@
       }
     },
     {
-      "type": "photo-pair",
-      "out": "gfgoneglobal-scotland-inverness-highland-games.png",
-      "split": 0.5,
-      "photos": [
-        {
-          "photo": "photos/scotland/inverness/bught-park-pitches-highland-games/IMG_9372.jpeg",
-          "bgSize": "260%",
-          "bgPos": "50% 44%"
-        },
-        {
-          "photo": "photos/scotland/inverness/bught-park-pitches-highland-games/owl-crop.jpg",
-          "bgPos": "45% 15%",
-          "pinBgPos": "45% 18%"
-        }
-      ],
-      "label": "Inverness, Scotland",
-      "title": "Inverness Highland Games",
-      "subtitle": "Bught Park · the big tents & a resident owl"
-    },
-    {
       "type": "text-restaurant",
       "out": "gfgoneglobal-scotland-inverness-royal-highland-hotel.png",
       "city": "Inverness, Scotland",
@@ -58,7 +58,7 @@
     {
       "type": "photo",
       "out": "gfgoneglobal-scotland-inverness-loch-ness.png",
-      "photo": "photos/scotland/inverness/loch-ness/IMG_9419.jpg",
+      "photo": "photos/scotland/inverness/loch-ness/IMG_9419-carousel.jpg",
       "label": "Near Inverness, Scotland",
       "title": "Loch Ness",
       "subtitle": "By bike from Inverness",
