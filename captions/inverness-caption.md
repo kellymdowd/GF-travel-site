@@ -1,5 +1,5 @@
 # Caption — Inverness carousel
-# Status: APPROVED by Kelly 2026-12-05 ("okay" in chat). Snack line fixed same day per Claude's flag relayed by Kelly (photo shows a Tesco haul, not Morrisons). Scheduled: Tue Dec 8 IG slot, pins Wed Dec 9 (pin copy in review).
+# Status: POSTED Sun 2026-12-06 (Kelly moved it up from the Tue Dec 8 slot to finish Scotland early; no Story — Kelly skipped stories this time). https://www.instagram.com/p/DgnTSrWk23z/
 
 Inverness, timed for the Highland Games — giant blue tents, one very serious owl, and more gluten-free options than a city this size has any right to.
 
