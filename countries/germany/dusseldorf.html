@@ -417,6 +417,19 @@
     .nearby-name { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; color: var(--ink); }
     .nearby-card:hover .nearby-name, .nearby-card:focus-visible .nearby-name { color: var(--slate); }
     @media (max-width: 600px) { .nearby { padding-left: 1.2rem; padding-right: 1.2rem; } }
+    .neighborhoods { padding: 2.4rem 2.5rem 0; }
+    .neighborhoods-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 1.4rem; }
+    .neighborhoods-title { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(1.3rem, 2.5vw, 1.7rem); letter-spacing: 0.06em; color: var(--ink); line-height: 1; }
+    .neighborhoods-rule { height: 1px; background: rgba(42, 32, 24, 0.08); margin-bottom: 1.6rem; }
+    .neighborhood-list { display: flex; flex-direction: column; gap: 0; }
+    .neighborhood-item { display: grid; grid-template-columns: 140px 1fr; gap: 2rem; padding: 1.3rem 0; border-bottom: 1px solid rgba(42, 32, 24, 0.06); align-items: baseline; }
+    .neighborhood-item:first-child { padding-top: 0; }
+    .neighborhood-item:last-child { border-bottom: none; }
+    .neighborhood-name-col { display: flex; flex-direction: column; gap: 0.25rem; }
+    .neighborhood-name { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.15rem; letter-spacing: 0.02em; color: var(--ink); line-height: 1.2; }
+    .neighborhood-vibe { font-family: 'Jost', sans-serif; font-size: 0.62rem; font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-light); }
+    .neighborhood-desc { font-family: 'Jost', sans-serif; font-size: 0.74rem; font-weight: 300; color: var(--ink-mid); line-height: 1.7; letter-spacing: 0.02em; }
+    @media (max-width: 768px) { .neighborhood-item { grid-template-columns: 1fr; gap: 0.4rem; } }
   </style>
 
   <!-- Google Analytics (gtag.js) -->
@@ -609,7 +622,7 @@
           "name": "Is D\u00fcsseldorf safe for celiacs?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "D\u00fcsseldorf scores 7/10 for GF friendliness (GF Friendly). The city ranks #57 worldwide for GF dining with 11 dedicated places. Isabella Glutenfreie P\u00e2tisserie is a standout 100% dedicated GF bakery."
+            "text": "D\u00fcsseldorf scores 7/10 for GF friendliness (Easy). Isabella Glutenfreie P\u00e2tisserie is a standout 100% dedicated GF bakery."
           }
         },
         {
@@ -718,6 +731,7 @@
       <li class="toc-item"><a href="#gluten-free" class="toc-link"><svg class="toc-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M3 1.5L7 5L3 8.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Gluten-free survival guide</a></li>
       <li class="toc-item"><a href="#restaurants" class="toc-link"><svg class="toc-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M3 1.5L7 5L3 8.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Restaurants</a></li>
       <li class="toc-item"><a href="#landmarks" class="toc-link"><svg class="toc-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M3 1.5L7 5L3 8.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Landmarks &amp; must-see spots</a></li>
+      <li class="toc-item"><a href="#neighborhoods" class="toc-link"><svg class="toc-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M3 1.5L7 5L3 8.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Neighborhoods</a></li>
       <li class="toc-item"><a href="#things-to-do" class="toc-link"><svg class="toc-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M3 1.5L7 5L3 8.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Things to do</a></li>
       <li class="toc-item"><a href="#getting-around" class="toc-link"><svg class="toc-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M3 1.5L7 5L3 8.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Getting around</a></li>
       <li class="toc-item"><a href="../germany#packing" class="toc-link"><svg class="toc-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M3 1.5L7 5L3 8.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>What to pack</a></li>
@@ -753,13 +767,12 @@
 
         <div class="hotel-why">
           <div class="hotel-why-label">Why Stay Here</div>
-          <div class="hotel-why-text">Central location steps from K&ouml;nigsallee shopping. Free breakfast included with a 10/10 guest rating. Walking distance to Isabella GF bakery and the Christmas markets.</div>
+          <div class="hotel-why-text">Central location steps from K&ouml;nigsallee shopping. Free breakfast included. Walking distance to Isabella GF bakery and the Christmas markets.</div>
         </div>
 
         <div class="hotel-features">
           <span class="hotel-feature"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1"/><path d="M4 6.2L5.4 7.5L8 4.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg> City Centre</span>
           <span class="hotel-feature"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1"/><path d="M4 6.2L5.4 7.5L8 4.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg> Free Breakfast</span>
-          <span class="hotel-feature"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1"/><path d="M4 6.2L5.4 7.5L8 4.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg> 10/10 Rating</span>
         </div>
 
         <a href="https://www.hotels.com/affiliate?landingPage=https%3A%2F%2Fwww.hotels.com%2Fho596273632%2Fcarathotel-dusseldorf-city-dusseldorf-germany%2F&camref=1100l5QxCT&creativeref=1011l66481" class="hotel-cta" target="_blank" rel="noopener sponsored">
@@ -807,7 +820,7 @@
         </div>
         <div class="gf-info-group">
           <div class="gf-info-label">City GF Scene</div>
-          <div class="gf-info-value">D&uuml;sseldorf ranks #57 worldwide for GF dining with 11 dedicated places. Beyond Isabella, try Ruthis Caf&eacute; &amp; Bistro (100% GF) and Backbr&uuml;der (100% GF bakery). Isabella has locations in Oberkassel and K&ouml;-Galerie.</div>
+          <div class="gf-info-value">Beyond Isabella, try Ruthis Caf&eacute; &amp; Bistro (100% GF) and Backbr&uuml;der (100% GF bakery). Isabella has locations in Oberkassel and K&ouml;-Galerie.</div>
         </div>
       </div>
       <div class="gf-score-section">
@@ -847,9 +860,47 @@
   <section class="restaurants" id="restaurants">
     <div class="restaurants-header">
       <h2 class="restaurants-title">GF Friendly Restaurants</h2>
-      <span class="restaurants-count">7 spots</span>
+      <span class="restaurants-count">5 spots</span>
     </div>
     <div class="restaurants-rule"></div>
+
+    <div id="gf-map" style="width:100%; min-height:420px; border-radius:4px; border:1px solid rgba(42,32,24,0.08); margin-bottom:1.6rem;"></div>
+    <div style="display:flex; align-items:center; gap:1.2rem; flex-wrap:wrap; margin-bottom:2.4rem; font-family:'Jost',sans-serif; font-size:0.58rem; font-weight:400; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-light);">
+      <span>GF Score</span>
+      <span style="display:inline-flex;align-items:center;gap:0.3rem;"><span style="width:10px;height:10px;border-radius:50%;background:#3d6e40;"></span> 5/5</span>
+      <span style="display:inline-flex;align-items:center;gap:0.3rem;"><span style="width:10px;height:10px;border-radius:50%;background:#6a9a40;"></span> 4/5</span>
+      <span style="display:inline-flex;align-items:center;gap:0.3rem;"><span style="width:10px;height:10px;border-radius:50%;background:#b48c3c;"></span> 3/5</span>
+      <span style="display:inline-flex;align-items:center;gap:0.3rem;"><span style="width:10px;height:10px;border-radius:50%;background:#c87a50;"></span> 2/5</span>
+      <span style="display:inline-flex;align-items:center;gap:0.3rem;"><span style="width:10px;height:10px;border-radius:50%;background:#2A2018;"></span> Hotel</span>
+    </div>
+    <script>
+    (function(){
+      var map = L.map('gf-map', { scrollWheelZoom: false });
+      L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', { maxNativeZoom: 16,
+        attribution: 'Tiles &copy; Esri', maxZoom: 18
+      }).addTo(map);
+      var colors = { 5:'#3d6e40', 4:'#6a9a40', 3:'#b48c3c', 2:'#c87a50', 1:'#b4463c', 0:'#9a9a9a' };
+      var restaurants = [
+        { name:'Isabella Glutenfreie P\u00e2tisserie (Oberkassel)', score:5, label:'100% GF', lat:51.23199, lng:6.751361 },
+        { name:'Isabella Glutenfreie P\u00e2tisserie (K\u00f6-Galerie)', score:5, label:'100% GF', lat:51.222196, lng:6.779545 },
+        { name:'Ruthis Caf\u00e9 & Bistro', score:5, label:'100% GF', lat:51.161638, lng:6.874529 },
+        { name:'Backbr\u00fcder', score:5, label:'100% GF', lat:51.235321, lng:6.782649 },
+        { name:'Bistro Erminig', score:4, label:'GF Options', lat:51.227054, lng:6.776022 },
+        { name:'Casita Mexicana (Golzheim)', score:3, label:'GF Options', lat:51.249574, lng:6.764976 }
+      ];
+      var pts = [];
+      var hotelIcon = L.divIcon({ className: '', html: '<div style="width:22px;height:22px;display:flex;align-items:center;justify-content:center;background:#2A2018;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,0.25);"><svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="M3 21V7a2 2 0 012-2h14a2 2 0 012 2v14" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 21V13h6v8" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M1 21h22" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><rect x="7" y="8" width="3" height="3" rx="0.5" fill="#fff"/><rect x="14" y="8" width="3" height="3" rx="0.5" fill="#fff"/></svg></div>', iconSize: [22, 22], iconAnchor: [11, 11] });
+      L.marker([51.219561, 6.783843], { icon: hotelIcon }).addTo(map).bindPopup('<div style="font-family:Jost,sans-serif;font-size:13px;line-height:1.4;"><strong style="font-family:Cormorant Garamond,serif;font-size:15px;">carathotel D\u00fcsseldorf City</strong><br><span style="font-size:11px;color:#5A5048;">Where I stayed</span></div>', { closeButton: false });
+      pts.push([51.219561, 6.783843]);
+      restaurants.forEach(function(r) {
+        var icon = L.divIcon({ className: '', html: '<div style="width:14px;height:14px;border-radius:50%;background:'+colors[r.score]+';border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,0.2);"></div>', iconSize: [14, 14], iconAnchor: [7, 7] });
+        L.marker([r.lat, r.lng], { icon: icon }).addTo(map).bindPopup('<div style="font-family:Jost,sans-serif;font-size:13px;line-height:1.4;"><strong style="font-family:Cormorant Garamond,serif;font-size:15px;">'+r.name+'</strong><br><span style="font-size:11px;color:#5A5048;">'+r.label+' \u00b7 GF Score: '+r.score+'/5</span></div>', { closeButton: false });
+        pts.push([r.lat, r.lng]);
+      });
+      map.fitBounds(pts, { padding: [20, 20], maxZoom: 15 });
+    })();
+    </script>
+
 
     <div class="restaurants-grid">
 
@@ -908,7 +959,7 @@
         </div>
         <div class="restaurant-detail">
           <div class="restaurant-detail-label">What to Order</div>
-          <div class="restaurant-detail-value">Full bistro menu &mdash; everything is safe. Near Schloss Benrath. Opening days are limited, so check before you go.</div>
+          <div class="restaurant-detail-value">Full bistro menu &mdash; everything is gluten-free. Near Schloss Benrath. Opening days are limited, so check before you go.</div>
         </div>
         <div class="restaurant-detail restaurant-location">
           <div class="restaurant-detail-label">Location</div>
@@ -957,35 +1008,6 @@
     </div>
 
     <!-- RESEARCHED -->
-    <div class="restaurant-card">
-      <div class="restaurant-top">
-        <h3 class="restaurant-name">Da Noi</h3>
-        <div class="restaurant-tags"><span class="restaurant-tag restaurant-tag-options">GF Options</span></div>
-      </div>
-      <div class="restaurant-cuisine">Italian Pizzeria</div>
-      <div class="restaurant-source restaurant-source-researched"><span class="restaurant-source-dot"></span> Traveler recommended</div>
-      <div class="restaurant-gf-score">
-        <span class="restaurant-gf-score-label">GF Score</span>
-        <div data-gf="10111" class="restaurant-gf-pips"><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip"></span></div>
-      </div>
-      <div class="restaurant-details">
-        <div class="restaurant-detail">
-          <div class="restaurant-detail-label">Safety Notes</div>
-          <div class="restaurant-detail-value">Dedicated GF pizza prep area. GF bases sourced from Isabella bakery. 30+ pizza varieties available GF with a small upcharge.</div>
-        </div>
-        <div class="restaurant-detail">
-          <div class="restaurant-detail-label">What to Order</div>
-          <div class="restaurant-detail-value">Any pizza on a GF base &mdash; the huge selection means you won&rsquo;t feel limited. Great authentic Italian spot.</div>
-        </div>
-      </div>
-      <div class="restaurant-fmgf">
-        <a href="https://www.findmeglutenfree.com/biz/restaurant-da-noi/6473136608509952" class="restaurant-fmgf-link" target="_blank" rel="noopener">
-          See reviews on Find Me Gluten Free
-          <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M4.5 2H2.5C1.95 2 1.5 2.45 1.5 3V9.5C1.5 10.05 1.95 10.5 2.5 10.5H9C9.55 10.5 10 10.05 10 9.5V7.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><path d="M7.5 1.5H10.5V4.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 7L10.5 1.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
-        </a>
-      </div>
-    </div>
-
     <!-- RESEARCHED -->
     <div class="restaurant-card">
       <div class="restaurant-top">
@@ -1001,11 +1023,11 @@
       <div class="restaurant-details">
         <div class="restaurant-detail">
           <div class="restaurant-detail-label">Safety Notes</div>
-          <div class="restaurant-detail-value">GF galettes made with buckwheat flour (naturally gluten-free). Located in the Altstadt. Caters well to celiac diners.</div>
+          <div class="restaurant-detail-value">GF galettes made with buckwheat flour (naturally gluten-free). Located in the Altstadt. Galettes are usually cooked on the same griddles as wheat cr&ecirc;pes, so ask how they handle that.</div>
         </div>
         <div class="restaurant-detail">
           <div class="restaurant-detail-label">What to Order</div>
-          <div class="restaurant-detail-value">Buckwheat galettes &mdash; savory French cr&ecirc;pes that are naturally GF. A lovely Altstadt dining experience.</div>
+          <div class="restaurant-detail-value">Buckwheat galettes &mdash; savory French cr&ecirc;pes that are naturally GF.</div>
         </div>
       </div>
       <div class="restaurant-fmgf">
@@ -1026,50 +1048,20 @@
       <div class="restaurant-source restaurant-source-researched"><span class="restaurant-source-dot"></span> Traveler recommended</div>
       <div class="restaurant-gf-score">
         <span class="restaurant-gf-score-label">GF Score</span>
-        <div data-gf="11101" class="restaurant-gf-pips"><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip"></span></div>
+        <div data-gf="10101" class="restaurant-gf-pips"><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip"></span><span class="restaurant-gf-pip"></span></div>
       </div>
       <div class="restaurant-details">
         <div class="restaurant-detail">
           <div class="restaurant-detail-label">Safety Notes</div>
-          <div class="restaurant-detail-value">GF items clearly marked on the menu. Multiple locations across D&uuml;sseldorf. Good cocktails too.</div>
+          <div class="restaurant-detail-value">Several D&uuml;sseldorf locations. Reviewers say GF dishes are possible if you arrange it ahead, but one branch is reported not to have a GF menu, so check with the location you&rsquo;re visiting.</div>
         </div>
         <div class="restaurant-detail">
           <div class="restaurant-detail-label">What to Order</div>
-          <div class="restaurant-detail-value">Tacos, quesadillas, and bowls marked as GF. Stick to corn-based items for the safest options.</div>
+          <div class="restaurant-detail-value">Corn-based tacos and bowls, once staff confirm they can make them GF.</div>
         </div>
       </div>
       <div class="restaurant-fmgf">
         <a href="https://www.findmeglutenfree.com/biz/casita-mexicana-pempelfort/6117144584912896" class="restaurant-fmgf-link" target="_blank" rel="noopener">
-          See reviews on Find Me Gluten Free
-          <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M4.5 2H2.5C1.95 2 1.5 2.45 1.5 3V9.5C1.5 10.05 1.95 10.5 2.5 10.5H9C9.55 10.5 10 10.05 10 9.5V7.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><path d="M7.5 1.5H10.5V4.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 7L10.5 1.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
-        </a>
-      </div>
-    </div>
-
-    <!-- RESEARCHED -->
-    <div class="restaurant-card">
-      <div class="restaurant-top">
-        <h3 class="restaurant-name">Pasta Bar Em Brass</h3>
-        <div class="restaurant-tags"><span class="restaurant-tag restaurant-tag-options">GF Options</span></div>
-      </div>
-      <div class="restaurant-cuisine">Italian Pasta</div>
-      <div class="restaurant-source restaurant-source-researched"><span class="restaurant-source-dot"></span> Traveler recommended</div>
-      <div class="restaurant-gf-score">
-        <span class="restaurant-gf-score-label">GF Score</span>
-        <div data-gf="10111" class="restaurant-gf-pips"><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip"></span></div>
-      </div>
-      <div class="restaurant-details">
-        <div class="restaurant-detail">
-          <div class="restaurant-detail-label">Safety Notes</div>
-          <div class="restaurant-detail-value">Can prepare all pasta dishes GF on request. Kitchen staff understand cross-contamination and cook GF pasta separately.</div>
-        </div>
-        <div class="restaurant-detail">
-          <div class="restaurant-detail-label">What to Order</div>
-          <div class="restaurant-detail-value">Any pasta dish &mdash; just ask for the GF version. A newer establishment with a good celiac-aware approach.</div>
-        </div>
-      </div>
-      <div class="restaurant-fmgf">
-        <a href="https://www.findmeglutenfree.com/biz/em-brass/6498332773580800" class="restaurant-fmgf-link" target="_blank" rel="noopener">
           See reviews on Find Me Gluten Free
           <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M4.5 2H2.5C1.95 2 1.5 2.45 1.5 3V9.5C1.5 10.05 1.95 10.5 2.5 10.5H9C9.55 10.5 10 10.05 10 9.5V7.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><path d="M7.5 1.5H10.5V4.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 7L10.5 1.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
         </a>
@@ -1108,6 +1100,44 @@
     </div>
   </section>
 
+
+  <!-- ═══════════════ NEIGHBORHOODS ═══════════════ -->
+  <section class="neighborhoods" id="neighborhoods">
+    <div class="neighborhoods-header"><h2 class="neighborhoods-title">Neighborhoods</h2></div>
+    <div class="neighborhoods-rule"></div>
+    <div id="neighborhoods-map" style="width:100%; min-height:460px; border-radius:4px; border:1px solid rgba(42,32,24,0.08); margin-bottom:2.4rem;"></div>
+    <script>
+    (function(){
+      var nMap = L.map('neighborhoods-map', { scrollWheelZoom: false });
+      L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', { maxNativeZoom: 16, attribution: 'Tiles &copy; Esri', maxZoom: 18 }).addTo(nMap);
+      var neighborhoods = [
+        { name: 'Altstadt', center: [51.2262, 6.7744], radius: 450, dx: 0, dy: 26 },
+        { name: 'K&ouml;nigsallee &amp; Stadtmitte', center: [51.223, 6.78], radius: 500, dx: -26, dy: -14 },
+        { name: 'MedienHafen', center: [51.2142, 6.7465], radius: 500, dx: 30, dy: -12 },
+        { name: 'Oberkassel', center: [51.2296, 6.7554], radius: 700, dx: 70, dy: 8 },
+        { name: 'Benrath', center: [51.161, 6.8702], radius: 800 }
+      ];
+      var pts = [];
+      neighborhoods.forEach(function(n) {
+        L.circle(n.center, { radius: n.radius, color: '#2A2018', weight: 1.2, fillColor: 'transparent', fillOpacity: 0, dashArray: '3 5', opacity: 0.35 }).addTo(nMap);
+        L.marker(n.center, { icon: L.divIcon({ className: '', html: '<div style="font-family:Jost,sans-serif;font-size:8.5px;font-weight:400;letter-spacing:0.2em;text-transform:uppercase;color:#2A2018;white-space:nowrap;text-align:center;opacity:0.6;">'+n.name+'</div>', iconSize: [0, 0], iconAnchor: [n.dx || 0, n.dy || 8] }), interactive: false }).addTo(nMap);
+        pts.push(n.center);
+      });
+      var hotelIcon = L.divIcon({ className: '', html: '<div style="width:22px;height:22px;display:flex;align-items:center;justify-content:center;background:#2A2018;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,0.25);"><svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="M3 21V7a2 2 0 012-2h14a2 2 0 012 2v14" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 21V13h6v8" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M1 21h22" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><rect x="7" y="8" width="3" height="3" rx="0.5" fill="#fff"/><rect x="14" y="8" width="3" height="3" rx="0.5" fill="#fff"/></svg></div>', iconSize: [22, 22], iconAnchor: [11, 11] });
+      L.marker([51.219561, 6.783843], { icon: hotelIcon }).addTo(nMap).bindPopup('<div style="font-family:Jost,sans-serif;font-size:13px;line-height:1.4;"><strong style="font-family:Cormorant Garamond,serif;font-size:15px;">carathotel D\u00fcsseldorf City</strong><br><span style="font-size:11px;color:#5A5048;">Where I stayed</span></div>', { closeButton: false });
+      pts.push([51.219561, 6.783843]);
+      nMap.fitBounds(pts, { padding: [40, 40], maxZoom: 14 });
+    })();
+    </script>
+    <div class="neighborhood-list">
+      <div class="neighborhood-item"><div class="neighborhood-name-col"><h3 class="neighborhood-name">Altstadt</h3><span class="neighborhood-vibe">Bars &amp; riverside</span></div><div class="neighborhood-desc">The &ldquo;longest bar in the world,&rdquo; packed with Altbier brewhouses, plus the Rhine promenade. Bistro Erminig is here.</div></div>
+      <div class="neighborhood-item"><div class="neighborhood-name-col"><h3 class="neighborhood-name">K&ouml;nigsallee &amp; Stadtmitte</h3><span class="neighborhood-vibe">Shopping &amp; elegant</span></div><div class="neighborhood-desc">The canal-lined K&ouml;, Isabella&rsquo;s K&ouml;-Galerie shop, and the main Christmas markets. Where I stayed (carathotel).</div></div>
+      <div class="neighborhood-item"><div class="neighborhood-name-col"><h3 class="neighborhood-name">MedienHafen</h3><span class="neighborhood-vibe">Modern architecture</span></div><div class="neighborhood-desc">The old harbour turned media district, with the Gehry buildings and the Rhine Tower.</div></div>
+      <div class="neighborhood-item"><div class="neighborhood-name-col"><h3 class="neighborhood-name">Oberkassel</h3><span class="neighborhood-vibe">Leafy &amp; residential</span></div><div class="neighborhood-desc">Across the Rhine, with tree-lined streets, Rhine meadows and Isabella&rsquo;s other shop.</div></div>
+      <div class="neighborhood-item"><div class="neighborhood-name-col"><h3 class="neighborhood-name">Benrath</h3><span class="neighborhood-vibe">Palace &amp; park</span></div><div class="neighborhood-desc">Schloss Benrath and its park in the far south of the city. Ruthis is nearby.</div></div>
+    </div>
+  </section>
+
   <!-- ═══════════════ THINGS TO DO ═══════════════ -->
   <section class="things-to-do" id="things-to-do">
     <div class="things-header">
@@ -1126,7 +1156,6 @@
           </div>
           <div class="thing-desc">D&uuml;sseldorf&rsquo;s iconic 240-metre telecommunications tower. The observation deck offers panoramic views over the Rhine, the Altstadt, and the MedienHafen.</div>
           <div class="thing-meta">
-            <span class="thing-detail">&euro;9&ndash;10</span>
           </div>
           <a href="https://www.rheinturm.de/en" class="thing-book" target="_blank" rel="noopener">
             Book Tickets <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M4.5 2H2.5C1.95 2 1.5 2.45 1.5 3V9.5C1.5 10.05 1.95 10.5 2.5 10.5H9C9.55 10.5 10 10.05 10 9.5V7.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><path d="M7.5 1.5H10.5V4.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 7L10.5 1.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
@@ -1141,7 +1170,6 @@
           <div class="thing-desc">A sprawling Balinese-inspired spa complex with indoor and outdoor saunas, pools, and relaxation areas. A perfect escape after walking the city in December cold.</div>
           <div class="thing-meta">
             <span class="thing-detail"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1"/><path d="M6 3.5V6.5L8 7.5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/></svg> 2h+ recommended</span>
-            <span class="thing-detail">2h &euro;27.50 &middot; Day &euro;51.50</span>
           </div>
           <a href="https://www.vabali.de/en/duesseldorf/reservation/" class="thing-book" target="_blank" rel="noopener">
             Book Spa <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M4.5 2H2.5C1.95 2 1.5 2.45 1.5 3V9.5C1.5 10.05 1.95 10.5 2.5 10.5H9C9.55 10.5 10 10.05 10 9.5V7.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><path d="M7.5 1.5H10.5V4.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 7L10.5 1.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
@@ -1168,7 +1196,7 @@
         <div class="transport-desc">Underground metro connecting key districts. Clean, punctual, and easy to navigate with English signage.</div>
         <div class="transport-detail">
           <svg width="8" height="8" viewBox="0 0 8 8" fill="currentColor"><circle cx="4" cy="4" r="3"/></svg>
-          Rheinbahn &middot; 24h single &euro;8
+          Rheinbahn network
         </div>
       </div>
 
@@ -1209,7 +1237,7 @@
       <svg class="transit-tip-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
       <div class="transit-tip-content">
         <div class="transit-tip-label">Good to know</div>
-        <div class="transit-tip-text">Doors on trams and trains don&rsquo;t open automatically &mdash; press the green button to open them. The D&uuml;sseldorfCard (&euro;12+) covers transit and includes museum discounts.</div>
+        <div class="transit-tip-text">Doors on trams and trains don&rsquo;t open automatically &mdash; press the green button to open them. The D&uuml;sseldorfCard covers transit and includes museum discounts.</div>
       </div>
     </div>
   </section>
@@ -1224,7 +1252,7 @@
           Is D&uuml;sseldorf safe for celiacs?
           <svg class="faq-q-icon" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1V13M1 7H13" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
         </button>
-        <div class="faq-a"><div class="faq-a-inner">D&uuml;sseldorf scores 7/10 for GF friendliness (GF Friendly). The city ranks #57 worldwide for GF dining with 11 dedicated places. Isabella Glutenfreie P&acirc;tisserie is a standout 100% dedicated GF bakery.</div></div>
+        <div class="faq-a"><div class="faq-a-inner">D&uuml;sseldorf scores 7/10 for GF friendliness (Easy). Isabella Glutenfreie P&acirc;tisserie is a standout 100% dedicated GF bakery.</div></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false">
@@ -1284,10 +1312,6 @@
           <svg class="hindsight-icon" width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M1 11L6 1L11 11H1Z" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/></svg>
           <span class="hindsight-text">I&rsquo;d visit in warmer months to enjoy the Rhine promenade and outdoor caf&eacute;s properly.</span>
         </li>
-        <li class="hindsight-item">
-          <svg class="hindsight-icon" width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M1 11L6 1L11 11H1Z" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/></svg>
-          <span class="hindsight-text">I&rsquo;d spend a full day exploring the MedienHafen area with its Gehry buildings &mdash; we only passed through briefly.</span>
-        </li>
       </ul>
     </div>
   </section>
@@ -1302,7 +1326,7 @@
         <span class="nearby-name">Duisburg &amp; Dinslaken →</span>
       </a>
       <a href="cologne" class="nearby-card">
-        <span class="nearby-eyebrow">Germany · 35 km away · GF 5/10</span>
+        <span class="nearby-eyebrow">Germany · 35 km away · GF 6/10</span>
         <span class="nearby-name">Cologne →</span>
       </a>
       <a href="../netherlands/nijmegen" class="nearby-card">
