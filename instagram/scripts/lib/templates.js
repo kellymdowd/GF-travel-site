@@ -342,6 +342,7 @@ function explainer(s, dims) {
       <div class="split">
         <div class="stat-block">
           <div class="big-num">7/10</div>
+          ${s.cityNote ? `<div style="font-size:0.62rem;letter-spacing:0.14em;text-transform:uppercase;color:#C8717A;margin:-0.2rem 0 0.35rem">${s.cityNote}</div>` : ''}
           <div class="stat-name">City Score</div>
           <div class="stat-desc">How GF-friendly the whole destination is — density, staff awareness, dedicated kitchens.</div>
         </div>
@@ -452,6 +453,30 @@ function checklist(s, dims) {
     </div>`);
 }
 
+// ─── tip: cream "printed card" GF travel tip (same frame/ornament as checklist) ───
+// fields: label, title, body (string or [paragraphs]), ask? (phrase to say, shown in a rose box),
+// askLabel?, note? (italic closing line, e.g. a real example from the guide)
+function tip(s, dims) {
+  const body = [].concat(s.body || []).map(b => `<p class="t-body">${b}</p>`).join('');
+  const css = slipCss(dims) + `
+    .t-body { max-width: 430px; font-size: 1.02rem; font-weight: 300; line-height: 1.7; color: var(--ink-mid); text-align: center; margin-top: 1.1rem; text-wrap: pretty; }
+    .t-body:first-of-type { margin-top: 1.5rem; }
+    .card .closing { text-wrap: balance; max-width: 400px; }
+    .ask { margin-top: 1.7rem; display: flex; flex-direction: column; align-items: center; gap: 0.55rem; }
+    .ask-label { font-size: 0.52rem; font-weight: 500; letter-spacing: 0.28em; text-transform: uppercase; color: var(--tan); }
+    .ask-phrase { padding: 0.75rem 1.4rem; border: 1px solid var(--rose); font-family: 'Cormorant Garamond', serif; font-size: 1.55rem; font-style: italic; color: var(--ink); text-align: center; }`;
+  return doc(css, `
+    <div class="card">
+      ${ornament()}
+      <div class="label">${s.label}</div>
+      <div class="title">${s.title}</div>
+      ${body}
+      ${s.ask ? `<div class="ask"><div class="ask-label">${s.askLabel || 'Ask'}</div><div class="ask-phrase">${s.ask}</div></div>` : ''}
+      ${s.note ? `<p class="closing">${s.note}</p>` : ''}
+      <div class="watermark">GF Gone Global</div>
+    </div>`);
+}
+
 function cta(s, dims) {
   return doc(slipCss(dims), `
     <div class="card">
@@ -467,6 +492,7 @@ function cta(s, dims) {
 const BUILDERS = {
   photo,
   'photo-pair': photoPair,
+  tip,
   'text-restaurant': textRestaurant,
   overview,
   'map-end-card': mapEndCard,

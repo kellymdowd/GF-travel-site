@@ -1,0 +1,55 @@
+{
+  "slug": "scotland-tips",
+  "country": "scotland",
+  "city": "Scotland",
+  "guide": "countries/scotland.html",
+  "handoff": "instagram/handoff/scotland-tips-carousel/MANIFEST.md",
+  "slides": [
+    {
+      "type": "photo",
+      "out": "gfgoneglobal-scotland-tips-cover.png",
+      "photo": "photos/scotland/edinburgh/greyfriars-bobbys-grave/IMG_9547.jpeg",
+      "label": "Gluten-Free in Scotland",
+      "title": "Scotland Tips",
+      "subtitle": "Two things worth knowing before you order",
+      "bgPos": "center 40%"
+    },
+    {
+      "type": "tip",
+      "out": "gfgoneglobal-scotland-tips-coeliac-uk.png",
+      "label": "GF Travel Tip · UK",
+      "title": "Look for Coeliac UK Accreditation",
+      "body": [
+        "It means verified gluten-free preparation processes, staff trained on coeliac disease specifically, and regular audits.",
+        "Not just a sticker. There are real requirements behind it."
+      ],
+      "askLabel": "Worth asking",
+      "ask": "“Are you Coeliac UK accredited?”",
+      "note": "Browns in Glasgow is accredited, and scored 5/5 on my GF scale."
+    },
+    {
+      "type": "tip",
+      "out": "gfgoneglobal-scotland-tips-say-coeliac.png",
+      "label": "GF Travel Tip · UK",
+      "title": "Say “Coeliac”",
+      "body": [
+        "In the UK it’s <em>coeliac</em>, not celiac.",
+        "Say coeliac when you order. It’s the word on menus and the one staff use."
+      ],
+      "note": "At Browns in Glasgow, they asked me straight out if I was coeliac.",
+      "askLabel": "When you order",
+      "ask": "“I’m coeliac.”"
+    },
+    {
+      "type": "explainer",
+      "out": "gfgoneglobal-scotland-tips-explainer.png",
+      "cityNote": "e.g. Fort William"
+    },
+    {
+      "type": "map-end-card",
+      "out": "gfgoneglobal-scotland-end-card.png",
+      "map": "instagram/map-assets/scotland-map.png",
+      "mapPos": "38% 55%"
+    }
+  ]
+}
