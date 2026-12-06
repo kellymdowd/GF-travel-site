@@ -9,8 +9,8 @@
       "type": "photo",
       "out": "gfgoneglobal-germany-christmas-markets-cover.png",
       "photo": "photos/germany/cologne/cologne-cathedral/IMG_3876.jpeg",
-      "label": "Germany &amp; Austria",
-      "title": "Christmas Markets<br>as a Celiac",
+      "label": "Seasonal Special",
+      "title": "Christmas Markets<br>as a Celiac in<br>Germany &amp; Austria",
       "subtitle": "What I ate (not much) and what I drank (plenty)",
       "bgPos": "45% 92%",
       "pinBgPos": "45% 95%",
@@ -18,24 +18,16 @@
       "pinBgSize": "auto 132%"
     },
     {
-      "type": "photo-pair",
+      "type": "photo",
       "out": "gfgoneglobal-germany-christmas-markets-cologne.png",
-      "split": 0.5,
-      "photos": [
-        {
-          "photo": "photos/germany/cologne/cologne-cathedral/IMG_3838.jpeg",
-          "bgPos": "center 6%",
-          "pinBgPos": "center 4%"
-        },
-        {
-          "photo": "photos/germany/cologne/cologne-cathedral/IMG_3840.jpeg",
-          "bgPos": "center 30%",
-          "pinBgPos": "center 30%"
-        }
-      ],
+      "photo": "photos/germany/cologne/cologne-cathedral/IMG_3838.jpeg",
       "label": "Cologne, Germany",
       "title": "Cologne’s Christmas Markets",
-      "subtitle": "GF food at the stalls is very limited, so eat before you go or bring snacks."
+      "subtitle": "GF food at the stalls is very limited, so eat before you go or bring snacks.",
+      "bgSize": "150%",
+      "bgPos": "50% 0%",
+      "pinBgSize": "auto 140%",
+      "pinBgPos": "50% 0%"
     },
     {
       "type": "photo",
