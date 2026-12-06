@@ -22,10 +22,10 @@ Photo picker for Kelly: https://claude.ai/artifact/Ty8yqKbyuzXUMMiUphiytM (priva
 | Düsseldorf, Frankfurt | Dec 2022 / Dec 2021 | None in the repo (Königsallee in winter, Römer without a market) | The guides mention markets in text only. |
 
 ## GF facts the guides already support (usable in slides and caption)
-- Munich, Cologne: "Christmas markets have very limited GF food. Eat before going / bring snacks."
-- Munich "What I'd Do Differently": "I'd pack more snacks for Christmas market days. There's almost nothing GF at the stalls and you get hungry fast in the cold." This is Kelly's own wording, a first-person line.
+- Cologne (visited market card): "very limited GF food options. Eat before you go or bring snacks." The Munich guide has the same generic tip.
+- **No Munich market experience.** There was no Munich Christmas market in 2021 (Kelly). The Munich guide's first-person "pack more snacks for Christmas market days" line was removed on 2026-12-06 because it was false, and the Germany page FAQ no longer lists Munich among the December market cities.
 - Munich, Düsseldorf: Glühwein (mulled wine) is naturally GF. Düsseldorf adds "be careful with food stalls".
-- Salzburg: roasted chestnuts (Maroni) and Glühwein are the safer stall options. Skip the guide's "plain grilled sausages" because Kelly doesn't eat meat.
+- **What Kelly actually drank (Kelly, 2026-12-06): "lots of Glühwein and Apfel cider."** Don't mention roasted chestnuts (she never ate them) or sausages (she doesn't eat meat). Hot apple cider is her own experience, not a GF claim from the guides.
 - Germany country page packing list: snacks are "close to mandatory around Christmas markets, where GF stalls are rare to nonexistent", and hand warmers are worth it "for a long evening browsing outdoor Christmas markets in Cologne or Munich".
 - Austria country page: November means the markets "were just getting underway in Vienna and Salzburg".
 - Vienna guide: Rathausplatz is the biggest market. Spittelberg (7th district) is "cozier and more charming". That's from research; it's a Traveler-recommended card.
@@ -41,7 +41,12 @@ Photo picker for Kelly: https://claude.ai/artifact/Ty8yqKbyuzXUMMiUphiytM (priva
   - Roomers is closed and rebranded as The Dean Munich, so the "Recommended" listing and its affiliate link are stale.
 - Claude can do the two score fixes on request. Roomers needs Kelly's call: remove it, or note "formerly Roomers" (she stayed at Roomers, never The Dean). Any replacement affiliate link has to come from Kelly.
 
-## Decisions for Kelly and Moose
+## Kelly's answers (2026-12-06)
+- No unexported Munich/Düsseldorf market photos ("there was no 2021 market in Munich").
+- Roomers is labeled "The Dean Munich (formerly Roomers)" on the guide, done 2026-12-06. Same Hotels.com property, so the existing link still works.
+- Proposed schedule: **Scotland Tips today/tomorrow, Christmas markets Tue Dec 8.** That's the slot planned for Inverness, so Moose needs to re-slot Inverness.
+
+## Decisions for Kelly and Moose (original)
 1. Christmas markets now (multi-city or Cologne-only), and Munich after the holidays?
 2. Slot: to land while markets are open, the market post probably needs to go **before Scotland Tips** (Tips is evergreen and can move). Moose owns the calendar.
 3. Kelly's photo picks from the picker.
