@@ -1,6 +1,6 @@
 # Handoff: Germany Packing List (celiac edition)
 
-**Status: Caption NOT yet written. Not cleared to publish.** Slides are awaiting Kelly's review (preview: https://claude.ai/artifact/8J19aPgRhad1LnZaD5UdXj). Moose writes the caption from the Caption Playbook; Kelly approves before this goes out.
+**Status: CLEARED TO PUBLISH (Fri Dec 18).** Caption written by Moose (`captions/germany-packing-caption.md`) and approved by Kelly, confirmed directly to Claude 2026-12-06.
 
 Built from `specs/germany-packing.md` (Moose, 2026-12-06), following the Scotland Packing pattern (cream checklist cards, no product photos). Every item traces to the live `countries/germany.html` What to Pack section (checked 2026-12-06). Target slot: Fri Dec 18, ~6:30pm CT. 7 slides. Two complete sets, same filenames in each folder:
 - **Instagram (4:5, 1080×1350):** `instagram/exports/`

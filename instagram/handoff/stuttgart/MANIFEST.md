@@ -1,6 +1,6 @@
 # Handoff: Stuttgart city carousel (Germany run, post #3)
 
-**Status: Caption NOT yet written. Not cleared to publish.** Kelly approved the cover and the stalls slide 2026-12-06; caption pending (preview: https://claude.ai/artifact/SRQWj6r9di3LPAHPQDEP36). Moose writes the caption from the Caption Playbook; Kelly approves before this goes out.
+**Status: CLEARED TO PUBLISH (Tue Dec 15).** Caption written by Moose (`captions/stuttgart-caption.md`) and approved by Kelly, confirmed directly to Claude 2026-12-06.
 
 Built from `specs/stuttgart-carousel.md` (Moose, 2026-12-06). Every fact was re-checked against the live `countries/germany/stuttgart.html` on 2026-12-06. Target slot: Tue Dec 15, ~6:30pm CT. 8 slides (Markthalle cut, see below). Two complete sets, same filenames in each folder:
 - **Instagram (4:5, 1080×1350):** `instagram/exports/`
