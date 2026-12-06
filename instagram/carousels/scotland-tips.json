@@ -43,7 +43,11 @@
     {
       "type": "explainer",
       "out": "gfgoneglobal-scotland-tips-explainer.png",
-      "cityNote": "e.g. Fort William"
+      "bigNum": "9/10",
+      "cityNote": "Scotland",
+      "bigName": "Country Score",
+      "bigDesc": "How GF-friendly the whole country is — awareness, labeling laws, dining options, grocery access.",
+      "footer": "Every country, city &amp; restaurant scored — on the site"
     },
     {
       "type": "map-end-card",

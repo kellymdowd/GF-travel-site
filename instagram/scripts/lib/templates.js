@@ -341,10 +341,10 @@ function explainer(s, dims) {
       </div>
       <div class="split">
         <div class="stat-block">
-          <div class="big-num">7/10</div>
+          <div class="big-num">${s.bigNum || '7/10'}</div>
           ${s.cityNote ? `<div style="font-size:0.62rem;letter-spacing:0.14em;text-transform:uppercase;color:#C8717A;margin:-0.2rem 0 0.35rem">${s.cityNote}</div>` : ''}
-          <div class="stat-name">City Score</div>
-          <div class="stat-desc">How GF-friendly the whole destination is — density, staff awareness, dedicated kitchens.</div>
+          <div class="stat-name">${s.bigName || 'City Score'}</div>
+          <div class="stat-desc">${s.bigDesc || 'How GF-friendly the whole destination is — density, staff awareness, dedicated kitchens.'}</div>
         </div>
         <div class="divider"></div>
         <div class="stat-block">
@@ -353,7 +353,7 @@ function explainer(s, dims) {
           <div class="stat-desc">Just for that one place — how safely I’d eat there as a celiac.</div>
         </div>
       </div>
-      <div class="footer-note">Both scores, every city — on the site</div>
+      <div class="footer-note">${s.footer || 'Both scores, every city — on the site'}</div>
       <div class="watermark">GF Gone Global</div>
     </div>`);
 }
