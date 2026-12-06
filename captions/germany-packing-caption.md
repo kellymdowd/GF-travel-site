@@ -1,4 +1,4 @@
-# Germany Packing caption — DRAFT (Moose, 2026-12-06; awaiting Kelly's approval)
+# Germany Packing caption — APPROVED by Kelly 2026-12-06
 # Post: Germany Packing (celiac edition), target Fri Dec 18 ~6:30pm CT
 # Link target: https://gfgoneglobal.com/countries/germany#packing
 # Manifest note honored: Kelly rarely uses a celiac card — the caption does not tell anyone to bring one.
