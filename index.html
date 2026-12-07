@@ -231,6 +231,23 @@
       color: var(--ink-light);
     }
 
+    .footer { flex-wrap: wrap; }
+    .footer-feature {
+      margin-left: auto;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.05rem;
+      font-weight: 400;
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--slate);
+      padding-bottom: 1px;
+      transition: color 0.2s ease, opacity 0.2s ease;
+    }
+    .footer-feature:hover { color: var(--slate); }
+    .footer-feature:focus-visible { outline: 1.5px solid var(--slate); outline-offset: 3px; border-radius: 2px; }
+    .footer-feature:active { opacity: 0.6; }
+    @media (max-width: 600px) { .footer-feature { margin-left: 0; flex-basis: 100%; } }
+
     /* ─── Animations ─────────────────────────────────────────── */
 
     @keyframes revealDown {
@@ -651,6 +668,7 @@
     <footer class="footer">
       <div class="footer-dot"></div>
       <span class="footer-note">Click a highlighted country to explore</span>
+      <a href="best-gluten-free-cities-europe" class="footer-feature">Best gluten-free cities in Europe, ranked</a>
     </footer>
 
   </div>

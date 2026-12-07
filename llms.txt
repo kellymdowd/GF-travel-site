@@ -1,6 +1,6 @@
 # GF Gone Global
 
-> First-hand gluten-free and celiac travel guides from one celiac traveler (diagnosed 2009): 74 city guides across 28 countries, with restaurants rated for celiac safety, hotels, things to do, maps, and day-by-day trip itineraries.
+> First-hand gluten-free and celiac travel guides from one celiac traveler (diagnosed 2009): 74 city guides across 28 countries, with restaurants rated for celiac safety, hotels, things to do, maps, and day-by-day trip itineraries, plus a ranking of the best gluten-free cities in Europe.
 
 How to read the site:
 
@@ -30,6 +30,8 @@ How to read the site:
 - [4 Days in Tokyo: A Gluten-Free Itinerary](https://gfgoneglobal.com/itineraries/tokyo-4-days): A first-hand, day-by-day gluten-free itinerary for 4 days in Tokyo — split across the start and end of a longer Japan trip — including where I ate, stayed, and the flagship gluten-free omakase lunch worth booking twice. Visited March 2025.
 
 ## Country and city guides
+
+- [The Best Gluten-Free Cities in Europe, Ranked by a Celiac](https://gfgoneglobal.com/best-gluten-free-cities-europe): Every European city I've visited, ranked by the same first-hand GF score out of 10, with each city's open rated-restaurant count and a link to its full guide.
 
 ### Austria
 
