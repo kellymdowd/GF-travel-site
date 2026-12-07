@@ -685,7 +685,7 @@
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "Is Hallstatt safe for celiacs?", "acceptedAnswer": { "@type": "Answer", "text": "Hallstatt scores 4/10 for GF friendliness. Austria has excellent allergen labeling (Allergen A = gluten), but Hallstatt is a tiny village with very limited dining options. Grilled lake fish is your safest bet. Stock up on GF groceries before arriving." } },
-        { "@type": "Question", "name": "What are the best gluten-free restaurants in Hallstatt?", "acceptedAnswer": { "@type": "Answer", "text": "Bräugasthof is the standout option — a historic lakeside inn with knowledgeable staff who can modify dishes. Order grilled Reinanke or Saibling (lake fish) with potatoes and salad. Zum Bader Gastwirtschaft is a backup worth knowing about, though it's not a dedicated GF kitchen and the menu doesn't mark gluten, so confirm with the kitchen before ordering." } },
+        { "@type": "Question", "name": "What are the best gluten-free restaurants in Hallstatt?", "acceptedAnswer": { "@type": "Answer", "text": "Bräugasthof is the best-documented option — a family-run lakeside inn where reviewers report staff who can modify dishes. Order grilled Reinanke or Saibling (lake fish) with potatoes and salad. Zum Bader Gastwirtschaft is a backup worth knowing about, though it's not a dedicated GF kitchen and the menu doesn't mark gluten, so confirm with the kitchen before ordering." } },
         { "@type": "Question", "name": "Can you find gluten-free food in Hallstatt supermarkets?", "acceptedAnswer": { "@type": "Answer", "text": "There is a small SPAR on Seestraße with a modest free-from shelf (SPAR free from brand and Schär products). For better selection, stock up at BILLA, SPAR, or Hofer in Bad Ischl or Salzburg before arriving." } }
       ]
     }
@@ -895,6 +895,43 @@
     </div>
     <div class="restaurants-rule"></div>
 
+    <!-- ─── Restaurant Map ─── -->
+    <div id="gf-map" style="width:100%; min-height:260px; border-radius:4px; border:1px solid rgba(42,32,24,0.08); margin-bottom:1.6rem;"></div>
+    <div style="display:flex; align-items:center; gap:1.2rem; flex-wrap:wrap; margin-bottom:2.4rem; font-family:'Jost',sans-serif; font-size:0.58rem; font-weight:400; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-light);">
+      <span>GF Score</span>
+      <span style="display:inline-flex;align-items:center;gap:0.3rem;"><span style="width:10px;height:10px;border-radius:50%;background:#6a9a40;"></span> 4/5</span>
+      <span style="display:inline-flex;align-items:center;gap:0.3rem;"><span style="width:10px;height:10px;border-radius:50%;background:#b48c3c;"></span> 3/5</span>
+    </div>
+    <script>
+    (function(){
+      var map = L.map('gf-map', { scrollWheelZoom: false }).setView([47.5615, 13.6485], 16);
+      L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', { maxNativeZoom: 16,
+        attribution: 'Tiles &copy; Esri',
+        maxZoom: 18
+      }).addTo(map);
+
+      var colors = { 5:'#3d6e40', 4:'#6a9a40', 3:'#b48c3c', 2:'#c87a50', 1:'#b4463c', 0:'#9a9a9a' };
+
+      var restaurants = [
+        { name:'Br\u00e4ugasthof', score:4, tag:'GF Options', lat:47.560565, lng:13.647928 },
+        { name:'Zum Bader Gastwirtschaft', score:3, tag:'GF Options', lat:47.562400, lng:13.648600 }
+      ];
+
+      restaurants.forEach(function(r) {
+        var color = colors[r.score];
+        var icon = L.divIcon({
+          className: '',
+          html: '<div style="width:14px;height:14px;border-radius:50%;background:'+color+';border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,0.2);"></div>',
+          iconSize: [14, 14],
+          iconAnchor: [7, 7]
+        });
+        L.marker([r.lat, r.lng], { icon: icon })
+          .addTo(map)
+          .bindPopup('<div style="font-family:Jost,sans-serif;font-size:13px;line-height:1.4;"><strong style="font-family:Cormorant Garamond,serif;font-size:15px;">'+r.name+'</strong><br><span style="font-size:11px;color:#5A5048;">'+r.tag+' \u00b7 GF Score: '+r.score+'/5</span></div>', { closeButton: false });
+      });
+    })();
+    </script>
+
     <div class="restaurants-grid">
 
     <div class="restaurant-card">
@@ -907,7 +944,7 @@
             </div>
           </div>
           <div class="restaurant-cuisine">Traditional Austrian &middot; Lakeside</div>
-          <div class="restaurant-source restaurant-source-visited"><span class="restaurant-source-dot"></span> Went here</div>
+          <div class="restaurant-source restaurant-source-researched"><span class="restaurant-source-dot"></span> Traveler recommended</div>
           <div class="restaurant-gf-score">
             <span class="restaurant-gf-score-label">GF Score</span>
             <div data-gf="11011" class="restaurant-gf-pips"><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip"></span></div>
@@ -930,7 +967,7 @@
             </div>
             <div class="restaurant-detail">
               <div class="restaurant-detail-label">Note</div>
-              <div class="restaurant-detail-value">Historic inn since 1472</div>
+              <div class="restaurant-detail-value">Family-run lakeside inn (terrace open in the warmer months)</div>
             </div>
           </div>
           <div class="restaurant-fmgf">
@@ -969,12 +1006,8 @@
           <div class="restaurant-detail-label">Location</div>
           <div class="restaurant-detail-value restaurant-location-value">
             <svg width="10" height="12" viewBox="0 0 10 12" fill="none"><path d="M5 0C2.24 0 0 2.24 0 5C0 8.5 5 12 5 12C5 12 10 8.5 10 5C10 2.24 7.76 0 5 0ZM5 6.75C4.04 6.75 3.25 5.96 3.25 5C3.25 4.04 4.04 3.25 5 3.25C5.96 3.25 6.75 4.04 6.75 5C6.75 5.96 5.96 6.75 5 6.75Z" fill="currentColor"/></svg>
-            <span class="restaurant-detail-value">Badergraben, Hallstatt &middot; Small, intimate dining room</span>
+            <span class="restaurant-detail-value">Wolfengasse 57, near the market square &middot; Small, intimate dining room</span>
           </div>
-        </div>
-        <div class="restaurant-detail">
-          <div class="restaurant-detail-label">Note</div>
-          <div class="restaurant-detail-value">Seats about 25 &mdash; no reservations taken</div>
         </div>
       </div>
     </div>
@@ -998,7 +1031,7 @@
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="14" rx="2"/><path d="M4 10h16"/><circle cx="8" cy="20" r="1.5"/><circle cx="16" cy="20" r="1.5"/><path d="M8 17v1.5"/><path d="M16 17v1.5"/></svg>
         </div>
         <div class="transport-name">Train + Ferry</div>
-        <div class="transport-desc">Salzburg &rarr; Attnang-Puchheim (Railjet, 47 min) &rarr; Hallstatt station (regional, ~1h15). Ferry across lake from station (~15 min, &euro;3.50 cash only).</div>
+        <div class="transport-desc">Salzburg &rarr; Attnang-Puchheim (Railjet, 47 min) &rarr; Hallstatt station (regional, ~1h15). Ferry across lake from station (~15 min, cash only).</div>
         <div class="transport-detail">
           <svg width="8" height="8" viewBox="0 0 8 8" fill="currentColor"><circle cx="4" cy="4" r="3"/></svg>
           Ferry departs shortly after each train arrival
@@ -1020,7 +1053,7 @@
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14V9.6a2 2 0 00-.4-1.2L16 5H8L5.4 8.4A2 2 0 005 9.6V17z"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/><path d="M5 10h14"/></svg>
         </div>
         <div class="transport-name">Car</div>
-        <div class="transport-desc">Parking P1&ndash;P4 with electronic availability. &euro;5/hr up to &euro;18/24hrs. Lots fill by mid-morning.</div>
+        <div class="transport-desc">Parking P1&ndash;P4 with electronic availability. Lots fill by mid-morning.</div>
         <div class="transport-detail">
           <svg width="8" height="8" viewBox="0 0 8 8" fill="currentColor"><circle cx="4" cy="4" r="3"/></svg>
           Park in Obertraun if Hallstatt lots full
@@ -1042,7 +1075,7 @@
       <svg class="transit-tip-icon" width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 1C4.13 1 1 4.13 1 8s3.13 7 7 7 7-3.13 7-7-3.13-7-7-7zm0 11.5a.75.75 0 1 1 0-1.5.75.75 0 0 1 0 1.5zM8.75 9.5h-1.5V4.75h1.5V9.5z" fill="currentColor"/></svg>
       <div class="transit-tip-content">
         <div class="transit-tip-label">Local Tip</div>
-        <div class="transit-tip-text">The classic way to arrive is by train + ferry across the lake &mdash; the approach gives you the postcard view of Hallstatt. Buy train tickets on the &Ouml;BB app (from &euro;9.90 with Sparschiene advance fares).</div>
+        <div class="transit-tip-text">The classic way to arrive is by train + ferry across the lake &mdash; the approach gives you the postcard view of Hallstatt. Buy train tickets on the &Ouml;BB app (Sparschiene advance fares are cheapest).</div>
       </div>
     </div>
 
@@ -1090,8 +1123,6 @@
             </div>
             <div class="landmark-source landmark-source-researched"><span class="restaurant-source-dot"></span> Traveler recommended</div>
           </div>
-          <!-- Photo: Andrew Bossi, Wikimedia Commons, CC BY-SA 2.5 -->
-          <img src="../../photos/austria/hallstatt/hallstattweg-hiking-area/hallstattersee-panorama.jpeg" alt="Hallstätttersee panorama along the Hallstattweg" class="landmark-photo" loading="lazy">
         </div>
       </div>
 
@@ -1109,8 +1140,7 @@
             </div>
             <div class="landmark-source landmark-source-visited"><span class="restaurant-source-dot"></span> Went here</div>
           </div>
-          <!-- Photo: David Kernan, Wikimedia Commons, CC BY 4.0 -->
-          <img src="../../photos/austria/hallstatt/panoramablick-hallstattersee/hallstatt-village-from-lake.jpeg" alt="Panoramic view of Hallstatt village from the lake" class="landmark-photo" loading="lazy">
+          <img src="../../photos/austria/hallstatt/panoramablick-hallstattersee/IMG_8262.jpeg" alt="Hallstatt village reflected in the lake from the southern shore" class="landmark-photo" loading="lazy">
         </div>
       </div>
 
@@ -1136,10 +1166,9 @@
           <!-- RESEARCHED -->
           <div class="thing-card-inner">
             <div class="thing-card-content">
-              <div class="thing-desc">The world&rsquo;s oldest salt mine (7,000 years!) with underground tours through illuminated caverns, a subterranean salt lake, and the legendary 64-meter miners&rsquo; slide. An absolute must-do &mdash; SO much fun! Dress warmly, sturdy shoes required. Children 4+ only. <!-- RESEARCHED --> <strong>Note:</strong> Currently closed for renovation until June 30, 2026. <!-- RESEARCHED --></div>
+              <div class="thing-desc">The world&rsquo;s oldest salt mine (7,000 years!) with underground tours through illuminated caverns, a subterranean salt lake, and the legendary 64-meter miners&rsquo; slide. An absolute must-do &mdash; SO much fun! Dress warmly, sturdy shoes required. Children 4+ only. Reopened in 2026 with a new funicular. <!-- RESEARCHED --></div>
               <div class="thing-meta">
                 <span class="thing-detail"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1"/><path d="M6 3.5V6.5L8 7.5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/></svg> ~1.5 hours</span>
-                <span class="thing-detail"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1" stroke-linecap="round"/></svg> ~&euro;40 adults / &euro;20 children (combo with funicular)</span>
                 <!-- RESEARCHED -->
               </div>
               <a href="https://www.getyourguide.com/hallstatt-salt-mine-l168203/?partner_id=OGRO2UJ&utm_medium=online_publisher" class="thing-book" target="_blank" rel="noopener sponsored">
@@ -1159,10 +1188,9 @@
           <!-- RESEARCHED -->
           <div class="thing-card-inner">
             <div class="thing-card-content">
-              <div class="thing-desc">A 3-minute funicular ride up to the salt mine and Skywalk viewing platform. The Salzbergbahn climbs through autumn-colored forest and offers increasingly dramatic views of the lake below. <!-- RESEARCHED --></div>
+              <div class="thing-desc">A short funicular ride (rebuilt in 2026) up to the salt mine and Skywalk viewing platform. The Salzbergbahn climbs through autumn-colored forest and offers increasingly dramatic views of the lake below. <!-- RESEARCHED --></div>
               <div class="thing-meta">
                 <span class="thing-detail"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1"/><path d="M6 3.5V6.5L8 7.5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/></svg> 3 min each way</span>
-                <span class="thing-detail"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1" stroke-linecap="round"/></svg> &euro;29 adults / &euro;14 children (round trip)</span>
                 <!-- RESEARCHED -->
               </div>
               <a href="https://www.salzwelten.at/en/hallstatt" class="thing-visit" target="_blank" rel="noopener">
@@ -1196,10 +1224,9 @@
             <span class="thing-tag thing-tag-paid">Paid</span>
           </div>
           <!-- RESEARCHED -->
-          <div class="thing-desc">A small ossuary in St. Michael&rsquo;s Chapel with over 1,200 skulls, ~600 hand-painted with floral and ivy motifs &mdash; a tradition since 1720. A unique and slightly eerie glimpse into Hallstatt&rsquo;s history. &euro;2 adults, cash only. No photography allowed inside. <!-- RESEARCHED --></div>
+          <div class="thing-desc">A small ossuary in St. Michael&rsquo;s Chapel with over 1,200 skulls, ~600 hand-painted with floral and ivy motifs &mdash; a tradition since 1720. A unique and slightly eerie glimpse into Hallstatt&rsquo;s history. Small cash-only entry fee. No photography allowed inside. <!-- RESEARCHED --></div>
           <div class="thing-meta">
             <span class="thing-detail"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1"/><path d="M6 3.5V6.5L8 7.5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/></svg> 15&ndash;20 min</span>
-            <span class="thing-detail"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1" stroke-linecap="round"/></svg> &euro;2 adults</span>
           </div>
         </div>
 
@@ -1209,10 +1236,9 @@
             <span class="thing-tag thing-tag-paid">Paid</span>
           </div>
           <!-- RESEARCHED -->
-          <div class="thing-desc">Scenic boat cruises on the Hallst&auml;ttersee. The Hemetsberger family has run the ferry since 1967 &mdash; their panoramic round trip via Obertraun takes ~50 minutes (May&ndash;October). Also available: handcrafted Navia Zille flat-bottom boat tours (~30 min, from &euro;15). <!-- RESEARCHED --></div>
+          <div class="thing-desc">Scenic boat cruises on the Hallst&auml;ttersee. The Hemetsberger family has run the ferry since 1967 &mdash; their panoramic round trip via Obertraun takes ~50 minutes (May&ndash;October). Also available: handcrafted Navia Zille flat-bottom boat tours (~30 min). <!-- RESEARCHED --></div>
           <div class="thing-meta">
             <span class="thing-detail"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1"/><path d="M6 3.5V6.5L8 7.5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/></svg> 30&ndash;50 min</span>
-            <span class="thing-detail"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1" stroke-linecap="round"/></svg> From &euro;11&ndash;17</span>
             <!-- RESEARCHED -->
           </div>
           <a href="https://hallstattschifffahrt.at/en" class="thing-visit" target="_blank" rel="noopener">
@@ -1242,7 +1268,7 @@
           What are the best gluten-free restaurants in Hallstatt?
           <svg class="faq-q-icon" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1V13M1 7H13" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
         </button>
-        <div class="faq-a"><div class="faq-a-inner">Bräugasthof is the standout option — a historic lakeside inn with knowledgeable staff who can modify dishes. Order grilled Reinanke or Saibling (lake fish) with potatoes and salad. Zum Bader Gastwirtschaft is a backup worth knowing about, though it's not a dedicated GF kitchen and the menu doesn't mark gluten, so confirm with the kitchen before ordering.</div></div>
+        <div class="faq-a"><div class="faq-a-inner">Bräugasthof is the best-documented option — a family-run lakeside inn where reviewers report staff who can modify dishes. Order grilled Reinanke or Saibling (lake fish) with potatoes and salad. Zum Bader Gastwirtschaft is a backup worth knowing about, though it's not a dedicated GF kitchen and the menu doesn't mark gluten, so confirm with the kitchen before ordering.</div></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false">
@@ -1316,7 +1342,7 @@
     <div class="nearby-label">Nearby Cities</div>
     <div class="nearby-grid">
       <a href="salzburg" class="nearby-card">
-        <span class="nearby-eyebrow">Austria · 50 km away · GF 6/10</span>
+        <span class="nearby-eyebrow">Austria · 50 km away · GF 5/10</span>
         <span class="nearby-name">Salzburg →</span>
       </a>
       <a href="../slovenia/kranjska-gora" class="nearby-card">
