@@ -1573,3 +1573,5 @@ itineraries/*.jpeg
 
 # Country content-review tracker (internal; managed by the country-content-review skill)
 content-review-status.json
+
+!photos/austria/hallstatt/panoramablick-hallstattersee/IMG_8262.jpeg
