@@ -12,7 +12,7 @@ How to read the site:
 
 ## About
 
-- [About](https://gfgoneglobal.com/about): I was diagnosed with celiac disease in 2009. This is my travel journal: 28 countries and 76 cities, with notes on where I've eaten gluten-free.
+- [About](https://gfgoneglobal.com/about): I was diagnosed with celiac disease in 2009. This is my travel journal: 28 countries and 74 cities, with notes on where I've eaten gluten-free.
 - [How Things Are Scored](https://gfgoneglobal.com/gf-scoring): How GF Gone Global scores countries, cities, and restaurants for gluten-free and celiac travelers, starting from my own meals and research.
 - [Privacy Policy](https://gfgoneglobal.com/privacy): What GF Gone Global collects (not much), the analytics and affiliate partners it uses, and how to opt out.
 

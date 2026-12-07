@@ -52,6 +52,13 @@ Companion docs: `brand_assets/voice-and-tone.md` (voice), `specs/scoring-rubric.
 - Each photo shows the place it claims to. Stock photos credited, never presented as Kelly's.
 - Only email on the site: gfgoneglobal@gmail.com.
 
+## 7. Site counts and description (standing rule, Kelly 2026-12-06)
+
+- **Counts rule:** whenever a city guide, country page, or itinerary is added or removed, the same commit updates the counts in `llms.txt` (header + About blurb), the About page (meta/og descriptions + stats block), and the homepage meta/og descriptions. No separate "fix the numbers" commits.
+- **Description rule:** when the site's scope materially changes (new region, new content type like the Europe roundup), the About page + `llms.txt` descriptions get a same-commit refresh.
+- Verified baseline 2026-12-06: **74 city guides / 28 countries / 9 itineraries** (116 sitemap URLs; llms.txt lists 115 — the homepage itself is the only one not listed, by design).
+- Quick check: `ls countries/*/*.html | wc -l`, `ls countries/*.html | wc -l`, `ls itineraries/*.html | grep -v index | wc -l`.
+
 ## How to check
 
 - Put each card's copy side by side with that place's `notes` from `travel_master.xlsx` (via `data/[country]/[city].json`) and check direction/strength of every claim.
