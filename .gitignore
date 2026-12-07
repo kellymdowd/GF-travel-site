@@ -1563,3 +1563,10 @@ photos/finland/helsinki/sushibar-wine-city/*
 !photos/germany/frankfurt/frankfurter-romer/IMG_0074.jpeg
 !photos/germany/munich/frauenkirche/IMG_0492.jpeg
 !photos/scotland/portree/chargrill-restaurant-portree-at-marmalade-hotel/IMG_9116.jpeg
+# Personal trip-planning source docs (private — never publish). Untracked 2026-12-06.
+itineraries/*.pdf
+itineraries/*.docx
+itineraries/*.doc
+itineraries/*.png
+itineraries/*.jpg
+itineraries/*.jpeg
