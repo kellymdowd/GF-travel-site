@@ -1570,3 +1570,6 @@ itineraries/*.doc
 itineraries/*.png
 itineraries/*.jpg
 itineraries/*.jpeg
+
+# Country content-review tracker (internal; managed by the country-content-review skill)
+content-review-status.json
