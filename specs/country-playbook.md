@@ -19,7 +19,7 @@ Scotland is the reference set: 5 city carousels + Packing + Tips, completed 2026
 - Cities run highest-traffic first (GA/Search Console), seasonal fit second.
 - **Packing** runs mid-country (after the 2nd–3rd city).
 - **Tips closes the country** — it's the recap that points back to every guide.
-- Posting cadence: Tue/Fri ~6:30pm CT carousels, Wed/Sat ~9am CT pins. Stories only when Kelly says so for that post.
+- Posting cadence: Tue/Fri ~6:30pm CT carousels, pins the SAME NIGHT ~7:30pm CT (Kelly, 2026-12-07 — pins follow their carousel; previously Wed/Sat 9am). Stories only when Kelly says so for that post.
 
 ## 4. Germany run (country #2, started Dec 2026)
 7 cities + Packing + Tips = 9 posts. Dated lineup approved by Kelly 2026-12-06:
