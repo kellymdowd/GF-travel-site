@@ -28,6 +28,7 @@
     :root {
       --cream:       #FFFFFF;
       --slate:       #C8717A;
+      --slate-bg: #FBF0F1;
       --slate-dark:  #AD5D65;
       --rose:        #B8907A;
       --land:        #D4D4D4;
@@ -390,6 +391,104 @@
     /* ─── Footer ──────────────────────────────────────────── */
     .page-footer { padding: 2rem 2.5rem 2.5rem; text-align: center; }
     .page-disclosure { font-family: 'Jost', sans-serif; font-size: 0.56rem; font-weight: 300; color: var(--ink-light); opacity: 0.5; letter-spacing: 0.03em; }
+    /* ─── Trip itinerary callout ───────────────────────────── */
+    .trip-callout { margin: 1.1rem 2.5rem 0; border: 1px solid rgba(154, 144, 122, 0.35); background: var(--cream); padding: 1.1rem 1.4rem 1.2rem; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.2rem 2rem; align-items: end; opacity: 0; animation: fadeIn 0.8s ease 0.5s forwards; }
+    .tc-kicker { grid-column: 1 / -1; font-family: 'Jost', sans-serif; font-size: 0.64rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--slate-dark); font-weight: 400; }
+    .tc-title { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 400; font-size: clamp(1.3rem, 2.2vw, 1.65rem); line-height: 1.2; letter-spacing: -0.01em; margin: 0; color: var(--ink); text-wrap: balance; }
+    .trip-callout.compact .tc-title { font-size: clamp(1.05rem, 1.7vw, 1.25rem); }
+    .tc-when { font-family: 'Jost', sans-serif; font-size: 0.78rem; color: var(--ink-light); margin: 0.15rem 0 0; }
+    .tc-cta { grid-row: 2 / span 2; grid-column: 2; align-self: center; display: inline-flex; align-items: center; gap: 0.55rem; white-space: nowrap; font-family: 'Jost', sans-serif; font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 400; color: var(--slate-dark); background: var(--cream); border: 1px solid var(--slate); padding: 0.6rem 1rem; text-decoration: none; transition: background-color 0.2s ease, color 0.2s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1); }
+    .trip-callout.compact .tc-cta { grid-row: 1; }
+    .tc-cta:hover { background: var(--slate); color: #FFFFFF; transform: translateY(-1px); }
+    .tc-cta:active { transform: translateY(0); }
+    .tc-cta:focus-visible { outline: 2px solid var(--slate-dark); outline-offset: 3px; }
+    .tc-cta svg { transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1); }
+    .tc-cta:hover svg { transform: translateX(3px); }
+    .tc-route { grid-column: 1 / -1; list-style: none; margin: 1rem 0 0; padding: 0; display: flex; position: relative; }
+    .trip-callout.compact { padding: 0.85rem 1.2rem 0.9rem; }
+    .trip-callout.compact .tc-route { margin-top: 0.75rem; }
+    .tc-route::before { content: ""; position: absolute; left: 0; right: 0; top: 5px; height: 1px; background: repeating-linear-gradient(to right, var(--ink-light) 0 4px, transparent 4px 8px); opacity: 0.55; }
+    .tc-route li { flex: 1 1 0; min-width: 0; position: relative; display: grid; justify-items: center; gap: 0.35rem; font-family: 'Jost', sans-serif; font-size: 0.74rem; color: var(--ink-light); text-align: center; line-height: 1.25; }
+    .tc-route li:first-child { justify-items: start; text-align: left; }
+    .tc-route li:last-child { justify-items: end; text-align: right; }
+    .tc-dot { width: 11px; height: 11px; border-radius: 50%; background: var(--cream); border: 1.5px solid var(--ink-light); }
+    .tc-route .here { color: var(--ink); font-weight: 400; }
+    .tc-route .here .tc-dot { background: var(--slate); border-color: var(--cream); box-shadow: 0 0 0 1.5px var(--slate); }
+    .tc-route .now { color: var(--slate-dark); font-weight: 500; }
+    .tc-route .now .tc-dot { width: 15px; height: 15px; margin-top: -2px; }
+    @media (max-width: 640px) {
+      .trip-callout { margin: 1rem 1.2rem 0; grid-template-columns: minmax(0, 1fr); padding: 1rem 1.1rem 1.1rem; }
+      .tc-cta, .trip-callout.compact .tc-cta { grid-row: auto; grid-column: 1; justify-self: start; margin-top: 0.9rem; }
+      .tc-route { display: block; margin-top: 0.6rem; }
+      .tc-route::before, .tc-dot { display: none; }
+      .tc-route li { display: inline; font-size: 0.8rem; }
+      .tc-route li + li::before { content: "\2013"; margin: 0 0.35rem; color: var(--ink-light); font-weight: 300; }
+    }
+    @media (prefers-reduced-motion: reduce) { .tc-cta, .tc-cta svg { transition: none; } }
+
+    /* ─── Packing teaser ───────────────────────────────────── */
+    .pack-teaser { margin: 1rem 2.5rem 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.8rem 2rem; align-items: center; padding: 1.2rem 1.4rem; background: var(--slate-bg); border: 1px solid rgba(200, 113, 122, 0.18); opacity: 0; animation: fadeIn 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.6s forwards; }
+    .pt-title { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.25rem; line-height: 1.2; margin: 0; letter-spacing: -0.01em; color: var(--ink); }
+    .pt-items { font-family: 'Jost', sans-serif; margin: 0.2rem 0 0; font-size: 0.85rem; color: var(--ink-mid); line-height: 1.6; max-width: 60ch; }
+    .pt-link { display: inline-flex; align-items: center; gap: 0.55rem; white-space: nowrap; font-family: 'Jost', sans-serif; font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 400; color: #FFFFFF; background: var(--slate); padding: 0.7rem 1.1rem; text-decoration: none; transition: background-color 0.2s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1); }
+    .pt-link:hover { background: var(--slate-dark); transform: translateY(-1px); }
+    .pt-link svg { transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1); }
+    .pt-link:hover svg { transform: translateX(3px); }
+    .pt-link:active { transform: translateY(0); }
+    .pt-link:focus-visible { outline: 2px solid var(--slate-dark); outline-offset: 3px; }
+    @media (max-width: 640px) { .pack-teaser { margin-left: 1.2rem; margin-right: 1.2rem; grid-template-columns: minmax(0, 1fr); padding: 1.1rem; } .pt-link { justify-self: start; } }
+    @media (prefers-reduced-motion: reduce) { .pt-link { transition: none; } }
+
+    /* ─── Country hero: map left, trip + packing right ──────── */
+    .country-hero { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(280px, 1fr); gap: 1.6rem; align-items: start; padding: 1.2rem 2.5rem 0.4rem; }
+    .country-hero .map-section { padding: 0; }
+    .hero-side { display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
+    .trip-callout.vertical { margin: 0; grid-template-columns: minmax(0, 1fr); align-items: start; padding: 1.1rem 1.3rem 1.2rem; }
+    .trip-callout.vertical .tc-title { font-size: clamp(1.2rem, 1.6vw, 1.45rem); }
+    .trip-callout.vertical .tc-cta { grid-row: auto; grid-column: 1; justify-self: start; margin-top: 1rem; }
+    .trip-callout.vertical .tc-route { display: grid; gap: 0.4rem; margin-top: 0.9rem; }
+    .trip-callout.vertical .tc-route::before { left: 5px; right: auto; top: 8px; bottom: 8px; width: 1px; height: auto; background: repeating-linear-gradient(to bottom, var(--ink-light) 0 4px, transparent 4px 8px); }
+    .trip-callout.vertical .tc-route li { display: flex; align-items: center; gap: 0.75rem; text-align: left; font-size: 0.8rem; }
+    .trip-callout.vertical .tc-dot { flex: none; position: relative; }
+    .hero-side .pack-teaser { margin: 0; grid-template-columns: minmax(0, 1fr); padding: 1.1rem 1.3rem 1.2rem; }
+    .hero-side .pt-link { justify-self: start; }
+        @media (max-width: 600px) { .country-hero { padding-left: 1.2rem; padding-right: 1.2rem; } }
+
+    /* ─── Last traveled / Last updated ─────────────────────── */
+    .page-dates { display: flex; flex-direction: column; align-items: flex-end; gap: 0.1rem; padding-bottom: 0.2rem; }
+    .page-dates > span { padding-bottom: 0; }
+    @media (max-width: 600px) { .page-dates { align-items: flex-start; } }
+    /* ─── City chips row under the title ───────────────────── */
+    .cities-section { display: flex; justify-content: space-between; align-items: center; gap: 0.8rem 1.5rem; flex-wrap: wrap; padding: 1.2rem 2.5rem 0; animation-delay: 0.3s; }
+    .cities-section .overview-btn { flex: none; }
+    /* ─── Hero: side column exactly matches map height ─────── */
+    .country-hero { align-items: stretch; }
+    .country-hero { padding-bottom: 2.4rem; }
+    .country-hero .map-section { position: relative; min-width: 0; }
+    .country-hero .map-section::before { content: ""; display: block; padding-top: 64.583%; } /* 620/960: map's natural height, column can grow taller */
+    .country-hero #country-map { position: absolute; inset: 0; }
+    .country-hero #country-map svg { width: 100%; height: 100%; }
+    .hero-side { justify-content: stretch; }
+    .hero-side .trip-callout { flex: 1 1 auto; }
+    @media (max-width: 1100px) {
+      .country-hero { grid-template-columns: minmax(0, 1fr); }
+      .hero-side { order: -1; }
+    }
+    @media (max-width: 600px) { .cities-section { padding-left: 1.2rem; padding-right: 1.2rem; } }
+    /* ─── Side column extras ───────────────────────────────── */
+    .trip-callout.vertical { align-content: start; }
+    .hero-links { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+    .hero-links a { display: flex; justify-content: center; align-items: center; font-family: "Jost", sans-serif; font-size: 0.68rem; font-weight: 400; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-mid); text-decoration: none; border: 1px solid rgba(154, 144, 122, 0.35); padding: 0.7rem 1rem; background: var(--cream); transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease; }
+    .hero-links a:hover { color: var(--slate-dark); border-color: var(--slate); background: rgba(200, 113, 122, 0.05); }
+    .hero-links a:active { background: rgba(200, 113, 122, 0.1); }
+    .hero-links a:focus-visible { outline: 2px solid var(--slate-dark); outline-offset: 3px; }
+    #gf-score, #packing, #faq { scroll-margin-top: 68px; }
+    @media (max-width: 1399px) {
+      .trip-callout.vertical .tc-route { display: block; margin-top: 0.8rem; }
+      .trip-callout.vertical .tc-route::before, .trip-callout.vertical .tc-dot { display: none; }
+      .trip-callout.vertical .tc-route li { display: inline; font-size: 0.8rem; }
+      .trip-callout.vertical .tc-route li + li::before { content: "\2013"; margin: 0 0.35rem; color: var(--ink-light); font-weight: 300; }
+    }
   </style>
 
   <!-- Google Analytics (gtag.js) -->
@@ -508,11 +607,12 @@
 
   <header class="header">
     <h1 class="country-name">Germany</h1>
-    <span class="trip-dates">May 2018 &middot; December 2021 &middot; December 2022</span>
+    <div class="page-dates"><span class="trip-dates">Last traveled &middot; December 2022</span><span class="trip-dates">Last updated &middot; December 2026</span></div>
   </header>
   <div class="header-rule"></div>
 
-  <div class="overview-section">
+  <section class="cities-section" id="cities">
+    <div class="cities-grid" id="city-chips"></div>
     <a class="overview-btn" href="https://www.google.com/maps/d/u/0/edit?mid=122m95pOPPMB6PgTpUPST5GPnXRGhEL0&usp=sharing" target="_blank" rel="noopener">
       <svg width="13" height="13" viewBox="0 0 13 13" fill="none">
         <path d="M6.5 1.5C4 1.5 2 3.5 2 6s2 4.5 4.5 4.5S11 8.5 11 6 9 1.5 6.5 1.5Z" stroke="currentColor" stroke-width="1.2"/>
@@ -520,19 +620,33 @@
       </svg>
       Open Google Map
     </a>
+  </section>
+
+  <div class="country-hero">
+    <section class="map-section">
+      <div id="country-map"></div>
+    </section>
+    <div class="hero-side">
+      <aside class="trip-callout vertical" aria-label="Trip itinerary">
+        <span class="tc-kicker">My trip itinerary</span>
+        <h2 class="tc-title">2 Weeks Across Germany, Czech Republic &amp; Italy</h2>
+        <p class="tc-when">May 10–23, 2018, with 3 stops in Germany</p>
+        <a class="tc-cta" href="../itineraries/germany-czech-italy-2018">Read the itinerary <svg width="12" height="10" viewBox="0 0 12 10" fill="none" aria-hidden="true"><path d="M1 5h10M7 1l4 4-4 4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <ol class="tc-route" aria-label="Trip route"><li class="here"><span class="tc-dot"></span>Frankfurt</li><li class="here"><span class="tc-dot"></span>Berlin</li><li><span class="tc-dot"></span>Prague</li><li class="here"><span class="tc-dot"></span>Munich</li><li><span class="tc-dot"></span>Florence</li><li><span class="tc-dot"></span>Rome</li></ol>
+      </aside>
+      <aside class="pack-teaser" aria-label="Packing list">
+        <div>
+          <h2 class="pt-title">Packing for Germany?</h2>
+          <p class="pt-items">My full list covers the Type C/F power adapter, warm winter layers, and GF snacks for long days out.</p>
+        </div>
+        <a class="pt-link" href="#packing">See my packing list <svg width="12" height="10" viewBox="0 0 12 10" fill="none" aria-hidden="true"><path d="M1 5h10M7 1l4 4-4 4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </aside>
+      <nav class="hero-links" aria-label="More on this page"><a href="#gf-score">GF Friendliness</a><a href="#faq">FAQ</a></nav>
+    </div>
   </div>
 
-  <section class="map-section">
-    <div id="country-map"></div>
-  </section>
-
-  <section class="cities-section">
-    <div class="cities-rule"></div>
-    <div class="cities-grid" id="city-chips"></div>
-  </section>
-
   <!-- ═══════════════ GF FRIENDLINESS ═══════════════ -->
-  <section class="gf-section">
+  <section class="gf-section" id="gf-score">
     <div class="gf-section-header">
       <h2 class="gf-section-title">GF Friendliness</h2>
       <span class="gf-verdict-tag gf-verdict-easy"><span class="gf-verdict-dot"></span>GF Friendly</span>
@@ -1250,7 +1364,7 @@
     const svg = d3.select('#country-map')
       .append('svg')
       .attr('viewBox', `0 0 ${W} ${H}`)
-      .attr('preserveAspectRatio', 'xMidYMid meet');
+      .attr('preserveAspectRatio', 'xMidYMid slice');
 
     const projection = d3.geoMercator();
     const path = d3.geoPath().projection(projection);
