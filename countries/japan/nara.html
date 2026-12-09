@@ -25,7 +25,7 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <style>
-    :root { --cream: #FFFFFF; --slate: #C8717A; --slate-bg: #FBF0F1; --rose: #B8907A; --ink: #2A2018; --ink-mid: #5A5048; --ink-light: #9A907A; }
+    :root { --cream: #FFFFFF; --slate: #C8717A; --slate-dark: #AD5D65; --slate-bg: #FBF0F1; --rose: #B8907A; --ink: #2A2018; --ink-mid: #5A5048; --ink-light: #9A907A; }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html, body { height: 100%; }
     body { background: var(--cream); color: var(--ink); font-family: 'Jost', sans-serif; font-weight: 300; min-height: 100vh; padding-top: 52px; display: flex; flex-direction: column; }
@@ -379,6 +379,57 @@
     .nearby-name { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; color: var(--ink); }
     .nearby-card:hover .nearby-name, .nearby-card:focus-visible .nearby-name { color: var(--slate); }
     @media (max-width: 600px) { .nearby { padding-left: 1.2rem; padding-right: 1.2rem; } }
+    /* ─── Trip itinerary callout ───────────────────────────── */
+    .trip-callout { margin: 1.1rem 2.5rem 0; border: 1px solid rgba(154, 144, 122, 0.35); background: var(--cream); padding: 1.1rem 1.4rem 1.2rem; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.2rem 2rem; align-items: end; opacity: 0; animation: fadeIn 0.8s ease 0.5s forwards; }
+    .tc-kicker { grid-column: 1 / -1; font-family: 'Jost', sans-serif; font-size: 0.64rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--slate-dark); font-weight: 400; }
+    .tc-title { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 400; font-size: clamp(1.3rem, 2.2vw, 1.65rem); line-height: 1.2; letter-spacing: -0.01em; margin: 0; color: var(--ink); text-wrap: balance; }
+    .trip-callout.compact .tc-title { font-size: clamp(1.05rem, 1.7vw, 1.25rem); }
+    .tc-when { font-family: 'Jost', sans-serif; font-size: 0.78rem; color: var(--ink-light); margin: 0.15rem 0 0; }
+    .tc-cta { grid-row: 2 / span 2; grid-column: 2; align-self: center; display: inline-flex; align-items: center; gap: 0.55rem; white-space: nowrap; font-family: 'Jost', sans-serif; font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 400; color: var(--slate-dark); background: var(--cream); border: 1px solid var(--slate); padding: 0.6rem 1rem; text-decoration: none; transition: background-color 0.2s ease, color 0.2s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1); }
+    .trip-callout.compact .tc-cta { grid-row: 1; }
+    .tc-cta:hover { background: var(--slate); color: #FFFFFF; transform: translateY(-1px); }
+    .tc-cta:active { transform: translateY(0); }
+    .tc-cta:focus-visible { outline: 2px solid var(--slate-dark); outline-offset: 3px; }
+    .tc-cta svg { transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1); }
+    .tc-cta:hover svg { transform: translateX(3px); }
+    .tc-route { grid-column: 1 / -1; list-style: none; margin: 1rem 0 0; padding: 0; display: flex; position: relative; }
+    .trip-callout.compact { padding: 0.85rem 1.2rem 0.9rem; margin-top: 1rem; }
+    .trip-callout.compact .tc-route { margin-top: 0.75rem; }
+    .tc-route::before { content: ""; position: absolute; left: 0; right: 0; top: 5px; height: 1px; background: repeating-linear-gradient(to right, var(--ink-light) 0 4px, transparent 4px 8px); opacity: 0.55; }
+    .tc-route li { flex: 1 1 0; min-width: 0; position: relative; display: grid; justify-items: center; gap: 0.35rem; font-family: 'Jost', sans-serif; font-size: 0.74rem; color: var(--ink-light); text-align: center; line-height: 1.25; }
+    .tc-route li:first-child { justify-items: start; text-align: left; }
+    .tc-route li:last-child { justify-items: end; text-align: right; }
+    .tc-dot { width: 11px; height: 11px; border-radius: 50%; background: var(--cream); border: 1.5px solid var(--ink-light); }
+    .tc-route .here { color: var(--ink); font-weight: 400; }
+    .tc-route .here .tc-dot { background: var(--slate); border-color: var(--cream); box-shadow: 0 0 0 1.5px var(--slate); }
+    .tc-route .now { color: var(--slate-dark); font-weight: 500; }
+    .tc-route .now .tc-dot { width: 15px; height: 15px; margin-top: -2px; }
+    @media (max-width: 640px) {
+      .trip-callout { margin: 1rem 1.2rem 0; grid-template-columns: minmax(0, 1fr); padding: 1rem 1.1rem 1.1rem; }
+      .tc-cta, .trip-callout.compact .tc-cta { grid-row: auto; grid-column: 1; justify-self: start; margin-top: 0.9rem; }
+      .tc-route { display: block; margin-top: 0.6rem; }
+      .tc-route::before, .tc-dot { display: none; }
+      .tc-route li { display: inline; font-size: 0.8rem; }
+      .tc-route li + li::before { content: "\2013"; margin: 0 0.35rem; color: var(--ink-light); font-weight: 300; }
+    }
+    @media (prefers-reduced-motion: reduce) { .tc-cta, .tc-cta svg { transition: none; } }
+
+    /* ─── Packing teaser ───────────────────────────────────── */
+    .pack-teaser { margin: 1.6rem 2.5rem 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.8rem 2rem; align-items: center; padding: 1.2rem 1.4rem; background: var(--slate-bg); border: 1px solid rgba(200, 113, 122, 0.18); opacity: 0; animation: fadeIn 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.6s forwards; }
+    .pt-title { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.25rem; line-height: 1.2; margin: 0; letter-spacing: -0.01em; color: var(--ink); }
+    .pt-items { font-family: 'Jost', sans-serif; margin: 0.2rem 0 0; font-size: 0.85rem; color: var(--ink-mid); line-height: 1.6; max-width: 60ch; }
+    .pt-link { display: inline-flex; align-items: center; gap: 0.55rem; white-space: nowrap; font-family: 'Jost', sans-serif; font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 400; color: #FFFFFF; background: var(--slate); padding: 0.7rem 1.1rem; text-decoration: none; transition: background-color 0.2s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1); }
+    .pt-link:hover { background: var(--slate-dark); transform: translateY(-1px); }
+    .pt-link svg { transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1); }
+    .pt-link:hover svg { transform: translateX(3px); }
+    .pt-link:active { transform: translateY(0); }
+    .pt-link:focus-visible { outline: 2px solid var(--slate-dark); outline-offset: 3px; }
+    @media (max-width: 640px) { .pack-teaser { margin-left: 1.2rem; margin-right: 1.2rem; grid-template-columns: minmax(0, 1fr); padding: 1.1rem; } .pt-link { justify-self: start; } }
+    @media (prefers-reduced-motion: reduce) { .pt-link { transition: none; } }
+    /* ─── Last traveled / Last updated ─────────────────────── */
+    .page-dates { display: flex; flex-direction: column; align-items: flex-end; gap: 0.1rem; padding-bottom: 0.2rem; }
+    .page-dates > span { padding-bottom: 0; }
+    @media (max-width: 600px) { .page-dates { align-items: flex-start; } }
   </style>
 
   <!-- Google Analytics (gtag.js) -->
@@ -754,7 +805,7 @@
       <span class="country-label">Japan</span>
       <h1 class="city-name">Nara</h1>
     </div>
-    <span class="trip-date">Last traveled &middot; March 2025</span>
+    <div class="page-dates"><span class="trip-date">Last traveled &middot; March 2025</span><span class="trip-date">Last updated &middot; October 2026</span></div>
   </header>
   <div class="header-rule"></div>
 
@@ -801,6 +852,20 @@
       </div>
     </div>
   </section>
+
+  <aside class="pack-teaser" aria-label="Packing list">
+    <div>
+      <h2 class="pt-title">Packing for Japan?</h2>
+      <p class="pt-items">My full list covers the Type A/B power adapter, an IC card like Suica or Pasmo for the trains, and GF snacks and condiment packets.</p>
+    </div>
+    <a class="pt-link" href="../japan#packing">See my Japan packing list <svg width="12" height="10" viewBox="0 0 12 10" fill="none" aria-hidden="true"><path d="M1 5h10M7 1l4 4-4 4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </aside>
+
+  <aside class="trip-callout compact" aria-label="Trip itinerary">
+    <h2 class="tc-title">Nara was a day trip from Osaka on my 2-week Japan trip</h2>
+    <a class="tc-cta" href="../../itineraries/japan-2025">See the full itinerary <svg width="12" height="10" viewBox="0 0 12 10" fill="none" aria-hidden="true"><path d="M1 5h10M7 1l4 4-4 4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <ol class="tc-route" aria-label="Trip route"><li><span class="tc-dot"></span>Tokyo</li><li><span class="tc-dot"></span>Hakone</li><li><span class="tc-dot"></span>Kyoto</li><li class="here now"><span class="tc-dot"></span>Osaka</li><li><span class="tc-dot"></span>Tokyo</li></ol>
+  </aside>
 
   <!-- ═══════════════ TABLE OF CONTENTS ═══════════════ -->
   <nav class="toc">
