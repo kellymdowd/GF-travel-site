@@ -1,5 +1,8 @@
 # CLAUDE.md — Frontend Website Rules
 
+Shared rules for every agent (roles, handoffs, commit attribution, content rules) live in AGENTS.md and apply here too:
+@AGENTS.md
+
 ## Always Do First
 - **Invoke the `frontend-design` skill** only when designing new UI components or pages from scratch (e.g. new page layouts, new card designs, new sections). Skip it for data-driven builds using existing templates (city pages, country pages), photo updates, validation, or content edits.
 
@@ -16,12 +19,8 @@
 - **Python venv:** `.venv/` — Python 3.13 virtual environment with `osxphotos` installed. Activate with `source .venv/bin/activate`. Note: `osxphotos` requires Full Disk Access; use AppleScript as fallback for Photos access.
 - **Node.js:** `/opt/homebrew/bin/node` — always set PATH before running Node scripts.
 
-## Commit Attribution (every agent, every commit)
-Kelly, Claude Code and Moose all push through Kelly's GitHub account, so every commit must say who made it.
-- **Author:** commit with your own author identity — Claude Code: `--author="Claude Code <noreply@anthropic.com>"`; Moose: `--author="Moose <moose@agents.invalid>"`; Kelly: her normal git identity. GitHub then shows "[agent] authored, kellymdowd committed".
-- **Trailer:** the commit message must end with exactly one of `Agent: Claude Code`, `Agent: Moose`, `Agent: Kelly` (on its own line, before any `Co-Authored-By:` line). This applies to the pre-authorized photo commit above too.
-- **Enforced:** `.githooks/commit-msg` rejects commits without the trailer (`git config core.hooksPath .githooks` — already set in Kelly's clone; run it once in any new clone). Never bypass it with `--no-verify`.
-- `main` is branch-protected: force-pushes and deletions are blocked. If a push is rejected because the remote is ahead, `git pull --rebase` and push normally.
+## Commit Attribution
+See AGENTS.md → "Commits and pushes". Claude Code: `--author="Claude Code <noreply@anthropic.com>"` and end every message with `Agent: Claude Code` (before `Co-Authored-By:`), including the pre-authorized photo commit above.
 
 ## Visited vs. Researched Places
 - The `actually_visited` column in the spreadsheet tracks whether a place was visited (1), not visited (0), or unknown (empty).
