@@ -119,7 +119,7 @@ function validateCountry(filePath) {
   }
 
   // 2e. GF Friendliness section
-  const gfSectionMatch = html.match(/<section class="gf-section">([\s\S]*?)<\/section>/);
+  const gfSectionMatch = html.match(/<section class="gf-section"[^>]*>([\s\S]*?)<\/section>/);
   if (!gfSectionMatch) {
     issues.push({ severity: 'Error', category: 'GF Score Consistency', text: 'No GF Friendliness section found (see also: known Netherlands stub issue)' });
   } else {
