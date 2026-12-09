@@ -1,0 +1,10 @@
+#!/bin/sh
+# Every commit must say who made it, because Kelly, Claude Code and Moose all
+# push through Kelly's GitHub account. See "Commit Attribution" in CLAUDE.md.
+# Required trailer line (exact spelling):  Agent: Kelly | Agent: Claude Code | Agent: Moose
+if ! grep -qE '^Agent: (Kelly|Claude Code|Moose)[[:space:]]*$' "$1"; then
+  echo "Commit rejected: add a line saying who made this commit:" >&2
+  echo "  Agent: Kelly   |   Agent: Claude Code   |   Agent: Moose" >&2
+  echo "(see 'Commit Attribution' in CLAUDE.md)" >&2
+  exit 1
+fi
