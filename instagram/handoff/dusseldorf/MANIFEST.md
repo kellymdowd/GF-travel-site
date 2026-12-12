@@ -42,15 +42,16 @@ It leads with Kelly's cover pick (the Kö at dusk with the lit Christmas arch), 
 
 **Standard pin set** (ready, so Dec 29 isn't blocked): the 8 slides in `instagram/exports/pinterest/`, all except the end card. The spec asked for 7 pins including the Rhine Tower. Moose picks which 7; the overview is the easiest to drop.
 
-**Artistic pin concepts (pilot for `specs/pinterest-pin-design.md`), for Kelly's verdict. Not cleared to post.** These are in `instagram/pin-concepts/dusseldorf/` (PNG 1000×1500, HTML source next to each; regenerate with `node instagram/pin-concepts/render-concepts.js dusseldorf`):
+**Artistic pins: Kelly's verdict 2026-12-12: A and B approved as designs. C (illustrated Rhine Tower route) rejected and deleted.** Files in `instagram/pin-concepts/dusseldorf/` (PNG 1000×1500, HTML source next to each; regenerate with `node instagram/pin-concepts/render-concepts.js dusseldorf`):
 
-| Concept | File | Idea | Facts used |
+| Pin | File | Design | Facts used |
 |---|---|---|---|
-| A. Stacked tickets | `a-stacked-tickets.png` | List / cheat-sheet pin: Kö arch photo on top, all 5 restaurants as a pile of ticket stubs with scores, "100% GF" stamps, and Went here vs. Traveler recommended on each. | All scores and tags from the guide. Casita "arrange GF ahead" is from its Safety Notes. |
-| B. Annotated Kö | `b-annotated-ko.png` | Monument as field-guide diagram: the dusk Kö photo cut into an arch shape echoing the lit arch, with 4 callouts. | Canal + boutiques, December stalls, Isabella in the Kö-Galerie (5/5), carathotel steps away. All from the guide. |
-| C. Rhine Tower route | `c-rhine-tower-route.png` | No Rhine Tower photo, so the tower is **illustrated** and becomes the spine of a 6-stop walk: Isabella → Kö → Altstadt → Rhine promenade → MedienHafen → Rhine Tower. | 240 m from the guide. It's framed as a route, not as Kelly's own day, and "Altbier isn't GF" is flagged. |
+| A. Stacked tickets | `a-stacked-tickets.png` | List / cheat-sheet pin: Kö arch photo on top, all 5 restaurants as **straight** ticket stubs (Kelly asked for straight) with scores, "100% GF" stamps, and Went here vs. Traveler recommended on each. | All scores and tags from the guide. Casita "arrange GF ahead" is from its Safety Notes. |
+| B. Annotated Kö | `b-annotated-ko.png` | Monument as field-guide diagram: the dusk Kö photo cut into an arch, 4 callouts. | Canal + boutiques, December stalls, Isabella in the Kö-Galerie (5/5), carathotel steps away. All from the guide. |
 
-If Kelly picks a concept, it swaps in for some of the standard pins, and the design becomes a template for the next country. If not, the standard set posts.
+Kelly wanted restaurant photos on A's tickets where they exist. **None exist for Düsseldorf**, so A stays text-only here. For later cities, the ticket can take a small photo of the restaurant when Kelly has one.
+
+Moose: A and B can go out with the standard pins on Dec 29 once Kelly approves the post (same UTM link). Next country: use A and B as the templates; no illustrated-route pins.
 
 ## Supporting data
 - **Caption:** DRAFT in `captions/dusseldorf-caption.md` (Claude, 2026-12-12). Moose finishes it.
