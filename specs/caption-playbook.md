@@ -26,6 +26,8 @@ Moose's single reference for drafting captions and pin copy. Built from Kelly's 
 - **2026-12-06 — Don't invent a generic crowd experience.** "I admired everyone else's dinner" was wrong twice over: invented, and not what happened. What happened: she lived vicariously through **her friend** and what her friend tried. Ground the line in who was actually there.
 - **2026-12-06 — Reader-facing generosity is in-voice.** Her own added line: "Vienna and Innsbruck also have some great markets if Austria is on your list!" Helpful pointers aimed at the reader's trip land well; keep room for one.
 
+- **2026-12-11 — No Vabali / nude-spa content; no green-button tip.** Kelly cut both from the Düsseldorf draft ("ew I hate this" on the tram-door line; Vabali is a completely nude spa and people she works with know the site). Keep brand content workplace-safe; don't feature transit-door mechanics as a tip.
+
 ## Process
 1. Moose drafts from the verified build manifest + guide facts only.
 2. Kelly edits/approves — nothing posts on a draft.
