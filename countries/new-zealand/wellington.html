@@ -257,6 +257,9 @@
     .thing-card:nth-last-child(1):nth-child(even) ~ .thing-card { border-bottom: none; }
     .thing-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem; margin-bottom: 0.3rem; }
     .thing-name { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.1rem; letter-spacing: 0.02em; color: var(--ink); line-height: 1.2; }
+    .thing-source { display: inline-flex; align-items: center; gap: 0.35rem; font-family: 'Jost', sans-serif; font-size: 0.54rem; font-weight: 400; letter-spacing: 0.08em; margin-top: 0.5rem; }
+    .thing-source-visited { color: var(--rose); }
+    .thing-source-visited .restaurant-source-dot { background: var(--rose); }
     .thing-tag { display: inline-block; padding: 0.18rem 0.5rem; border-radius: 100px; font-family: 'Jost', sans-serif; font-size: 0.5rem; font-weight: 400; letter-spacing: 0.12em; text-transform: uppercase; white-space: nowrap; flex-shrink: 0; }
     .thing-tag-free { background: rgba(76, 140, 80, 0.08); color: #3d6e40; }
     .thing-tag-paid { background: rgba(42, 32, 24, 0.04); color: var(--ink-mid); }
@@ -544,7 +547,7 @@
     {
       "@type": "Article",
       "headline": "Gluten-Free Wellington, New Zealand: Celiac Restaurant Guide",
-      "description": "First-hand celiac travel guide to Wellington with 8 GF-rated restaurants, 8/10 GF friendliness score. Visited December 2025.",
+      "description": "Celiac guide to Wellington with 8 GF-rated restaurants and an 8/10 GF friendliness score, researched for my December 2025 stopover.",
       "author": { "@type": "Person", "name": "GF Gone Global" },
       "publisher": { "@type": "Organization", "name": "GF Gone Global" },
       "about": { "@type": "City", "name": "Wellington", "containedInPlace": { "@type": "Country", "name": "New Zealand" } }
@@ -554,21 +557,21 @@
       "name": "MISS KANGSTA - Korean Gluten Free Restaurant",
       "address": { "@type": "PostalAddress", "addressLocality": "Wellington", "addressCountry": "NZ" },
       "servesCuisine": "Korean",
-      "review": { "@type": "Review", "author": { "@type": "Person", "name": "GF Gone Global" }, "reviewRating": { "@type": "Rating", "ratingValue": 5, "bestRating": 5, "worstRating": 0 }, "reviewBody": "100% dedicated gluten-free Korean restaurant. Everything on the menu is safe for celiacs. Takeaway-focused with delivery on Uber Eats." }
+      "review": { "@type": "Review", "author": { "@type": "Person", "name": "GF Gone Global" }, "reviewRating": { "@type": "Rating", "ratingValue": 5, "bestRating": 5, "worstRating": 0 }, "reviewBody": "100% gluten-free kitchen, so the whole menu is GF. Takeaway-focused with delivery on Uber Eats." }
     },
     {
       "@type": "Restaurant",
       "name": "Half Baked Catering Co",
       "address": { "@type": "PostalAddress", "addressLocality": "Wellington", "addressCountry": "NZ" },
       "servesCuisine": "Bakery / Vegan",
-      "review": { "@type": "Review", "author": { "@type": "Person", "name": "GF Gone Global" }, "reviewRating": { "@type": "Rating", "ratingValue": 5, "bestRating": 5, "worstRating": 0 }, "reviewBody": "Dedicated gluten-free, vegan, and refined sugar-free bakery. Entire menu is safe for celiacs. Cakes, cookies, and desserts in a light, airy cafe." }
+      "review": { "@type": "Review", "author": { "@type": "Person", "name": "GF Gone Global" }, "reviewRating": { "@type": "Rating", "ratingValue": 5, "bestRating": 5, "worstRating": 0 }, "reviewBody": "Dedicated gluten-free, vegan, and refined sugar-free bakery. Everything here is gluten-free. Cakes, cookies, and desserts in a light, airy cafe." }
     },
     {
       "@type": "Restaurant",
       "name": "Neo Cafe & Eatery",
       "address": { "@type": "PostalAddress", "addressLocality": "Wellington", "addressCountry": "NZ" },
       "servesCuisine": "Cafe / Brunch",
-      "review": { "@type": "Review", "author": { "@type": "Person", "name": "GF Gone Global" }, "reviewRating": { "@type": "Rating", "ratingValue": 5, "bestRating": 5, "worstRating": 0 }, "reviewBody": "Owner is celiac, so the kitchen takes cross-contamination seriously. Extensive GF menu including pancakes, burgers, toast, and baked goods." }
+      "review": { "@type": "Review", "author": { "@type": "Person", "name": "GF Gone Global" }, "reviewRating": { "@type": "Rating", "ratingValue": 5, "bestRating": 5, "worstRating": 0 }, "reviewBody": "Separate GF menu and in-house GF baking, including pancakes, burgers, toast, and baked goods. Reviewers say staff are knowledgeable and put them at ease." }
     },
     {
       "@type": "Restaurant",
@@ -613,9 +616,9 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "Is Wellington safe for celiacs?", "acceptedAnswer": { "@type": "Answer", "text": "Wellington scores 8/10 for GF friendliness (Easy). There are 8 restaurants with GF options, including a 100% dedicated GF Korean restaurant and a dedicated GF bakery. Staff awareness is generally high across the city." } },
-        { "@type": "Question", "name": "What are the best gluten-free restaurants in Wellington?", "acceptedAnswer": { "@type": "Answer", "text": "MISS KANGSTA (5/5 GF score, 100% dedicated GF Korean); Half Baked Catering Co (5/5 GF score, dedicated GF bakery); Neo Cafe & Eatery (5/5 GF score, celiac owner)." } },
-        { "@type": "Question", "name": "Can you find gluten-free food in Wellington supermarkets?", "acceptedAnswer": { "@type": "Answer", "text": "New World and Countdown supermarkets in Wellington carry extensive free-from ranges. New Zealand has strong allergen labeling laws, making grocery shopping straightforward for celiacs." } }
+        { "@type": "Question", "name": "Is Wellington safe for celiacs?", "acceptedAnswer": { "@type": "Answer", "text": "Wellington scores 8/10 for GF friendliness (Easy). This guide lists 8 restaurants with GF options, including a 100% GF Korean restaurant and a dedicated GF bakery." } },
+        { "@type": "Question", "name": "What are the best gluten-free restaurants in Wellington?", "acceptedAnswer": { "@type": "Answer", "text": "MISS KANGSTA (5/5 GF score, 100% dedicated GF Korean); Half Baked Catering Co (5/5 GF score, dedicated GF bakery); Neo Cafe & Eatery (5/5 GF score, separate GF menu)." } },
+        { "@type": "Question", "name": "Can you find gluten-free food in Wellington supermarkets?", "acceptedAnswer": { "@type": "Answer", "text": "New World and Woolworths (formerly Countdown) supermarkets in Wellington carry extensive free-from ranges. New Zealand has strong allergen labeling laws, making grocery shopping straightforward for celiacs." } }
       ]
     }
   ]
@@ -727,6 +730,7 @@
         <!-- Photo: Frozen-Coke-Rocks, Wikimedia Commons, Public Domain -->
         <img src="../../photos/new-zealand/wellington/wellington-cityscape/wellington-harbour.jpeg" alt="Wellington harbour and skyline" class="hotel-image" loading="lazy">
         <div class="hotel-image-overlay"></div>
+        <span class="photo-credit" style="position:absolute; right:0.6rem; bottom:0.45rem; z-index:3; font-family:'Jost',sans-serif; font-size:0.55rem; letter-spacing:0.04em; color:rgba(255,255,255,0.9); text-shadow:0 1px 3px rgba(0,0,0,0.6); pointer-events:none;">Photo: Frozen-Coke-Rocks / Wikimedia Commons, Public Domain</span>
         <div class="hotel-badge">
           <span class="hotel-badge-dot"></span>
           Where I stayed
@@ -783,7 +787,7 @@
           <div class="gf-info-label">Grocery Stores</div>
           <ul class="gf-list">
             <li><!-- RESEARCHED -->New World &mdash; excellent free-from range, multiple Wellington locations</li>
-            <li><!-- RESEARCHED -->Countdown &mdash; dedicated free-from section with good variety</li>
+            <li><!-- RESEARCHED -->Woolworths (formerly Countdown) &mdash; dedicated free-from section with good variety</li>
             <li><!-- RESEARCHED -->Commonsense Organics &mdash; specialty health store with extensive GF range in Cuba Street</li>
           </ul>
         </div>
@@ -907,11 +911,11 @@
       <div class="restaurant-details">
         <div class="restaurant-detail">
           <div class="restaurant-detail-label">Safety Notes</div>
-          <div class="restaurant-detail-value"><!-- RESEARCHED -->100% dedicated gluten-free Korean restaurant. Everything on the menu is safe for celiacs &mdash; no cross-contamination risk. Takeaway-focused with delivery available on Uber Eats.</div>
+          <div class="restaurant-detail-value"><!-- RESEARCHED -->100% gluten-free kitchen, so the whole menu is GF. Takeaway-focused with delivery available on Uber Eats.</div>
         </div>
         <div class="restaurant-detail">
           <div class="restaurant-detail-label">What to Order</div>
-          <div class="restaurant-detail-value"><!-- RESEARCHED -->Crispy popcorn chicken, bibimbap, dumplings, fried brie sticks, halloumi salad. Everything is safe &mdash; order freely.</div>
+          <div class="restaurant-detail-value"><!-- RESEARCHED -->Crispy popcorn chicken, bibimbap, dumplings, fried brie sticks, halloumi salad. Everything here is gluten-free.</div>
         </div>
         <div class="restaurant-detail restaurant-location">
           <div class="restaurant-detail-label">Location</div>
@@ -979,7 +983,7 @@
       <div class="restaurant-details">
         <div class="restaurant-detail">
           <div class="restaurant-detail-label">Safety Notes</div>
-          <div class="restaurant-detail-value"><!-- RESEARCHED -->The owner is celiac, so the kitchen takes cross-contamination seriously. Staff are knowledgeable and ease any worries. Extensive GF menu &mdash; almost everything can be adapted.</div>
+          <div class="restaurant-detail-value"><!-- RESEARCHED -->Separate GF menu and in-house GF baking. Reviewers say staff are knowledgeable and put them at ease.</div>
         </div>
         <div class="restaurant-detail">
           <div class="restaurant-detail-label">What to Order</div>
@@ -1133,7 +1137,7 @@
           <div class="restaurant-detail-label">Location</div>
           <div class="restaurant-detail-value restaurant-location-value">
             <svg width="10" height="12" viewBox="0 0 10 12" fill="none"><path d="M5 0C2.24 0 0 2.24 0 5C0 8.5 5 12 5 12C5 12 10 8.5 10 5C10 2.24 7.76 0 5 0ZM5 6.75C4.04 6.75 3.25 5.96 3.25 5C3.25 4.04 4.04 3.25 5 3.25C5.96 3.25 6.75 4.04 6.75 5C6.75 5.96 5.96 6.75 5 6.75Z" fill="currentColor"/></svg>
-            <span class="restaurant-detail-value">Cuba Street &middot; Willis Lane</span>
+            <span class="restaurant-detail-value">Cuba Street &middot; 168 Cuba St</span>
           </div>
         </div>
       </div>
@@ -1207,7 +1211,7 @@
         <div class="transport-desc"><!-- RESEARCHED -->Metlink runs Wellington's bus network. Snapper card (contactless) for cheaper fares. Most routes connect through the central hub at Lambton Quay.</div>
         <div class="transport-detail">
           <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1"/><path d="M6 3.5V6.5L8 7.5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/></svg>
-          Frequent services 6am&ndash;11pm
+          Frequent services
         </div>
       </div>
 
@@ -1216,10 +1220,10 @@
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M4 19V5l8-3 8 3v14l-8-3-8 3z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 2v16" stroke="currentColor" stroke-width="1.5"/></svg>
         </div>
         <h3 class="transport-name">Cable Car</h3>
-        <div class="transport-desc"><!-- RESEARCHED -->5-minute ride from Lambton Quay to the Kelburn lookout. $9 NZD return for adults. Connects to Botanic Garden and Zealandia shuttle.</div>
+        <div class="transport-desc"><!-- RESEARCHED -->5-minute ride from Lambton Quay to the Kelburn lookout. Connects to Botanic Garden and Zealandia shuttle.</div>
         <div class="transport-detail">
           <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1"/><path d="M6 3.5V6.5L8 7.5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/></svg>
-          Every 10 min, 7am&ndash;10pm
+          Runs every 10 minutes
         </div>
       </div>
 
@@ -1240,7 +1244,7 @@
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M2 16l3-8h14l3 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 16h20v3H2z" stroke="currentColor" stroke-width="1.5"/><path d="M12 4v4M8 6l4-2 4 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </div>
         <h3 class="transport-name">Airport</h3>
-        <div class="transport-desc"><!-- RESEARCHED -->Wellington Airport (WLG) is only 8 km from the CBD. Airport Express bus #91 runs every 10&ndash;20 minutes. Taxi or rideshare takes about 15 minutes.</div>
+        <div class="transport-desc"><!-- RESEARCHED -->Wellington Airport (WLG) is only 8 km from the CBD. The Airport Express bus runs every 10&ndash;20 minutes. Taxi or rideshare takes about 15 minutes.</div>
         <div class="transport-detail">
           <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1"/><path d="M6 3.5V6.5L8 7.5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/></svg>
           ~15 min to CBD
@@ -1252,7 +1256,7 @@
       <svg class="transit-tip-icon" width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" stroke="currentColor" stroke-width="1.2"/><path d="M7 4v3.5M7 9.5v.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
       <div class="transit-tip-content">
         <div class="transit-tip-label">Pro Tip</div>
-        <div class="transit-tip-text">Wellington is famously windy &mdash; hold onto hats and scarves on the waterfront. The wind is part of the charm, but it can catch you off guard, especially crossing the harbour bridge.</div>
+        <div class="transit-tip-text">Wellington is famously windy &mdash; hold onto hats and scarves on the waterfront. The wind is part of the charm, but it can catch you off guard, especially along the waterfront.</div>
       </div>
     </div>
   </section>
@@ -1261,30 +1265,11 @@
   <section class="landmarks" id="landmarks">
     <div class="landmarks-header">
       <h2 class="landmarks-title">Landmarks &amp; Must-See Spots</h2>
-      <span class="landmarks-count">4 spots</span>
+      <span class="landmarks-count">2 spots</span>
     </div>
     <div class="landmarks-rule"></div>
 
     <div class="landmarks-grid">
-      <div class="landmark-card">
-        <div class="landmark-card-inner">
-          <div class="landmark-card-content">
-            <div class="landmark-top">
-              <h3 class="landmark-name">Wellington Cable Car Lookout</h3>
-              <span class="landmark-type landmark-type-walk">Viewpoint</span>
-            </div>
-            <div class="landmark-desc"><!-- RESEARCHED -->Take the cable car from Lambton Quay to the top for 360-degree views of the harbour, CBD, and hills. Free Cable Car Museum at the top, plus easy access to the Botanic Garden. $9 NZD return.</div>
-            <div class="landmark-location">
-              <svg width="10" height="12" viewBox="0 0 10 12" fill="none"><path d="M5 0C2.24 0 0 2.24 0 5C0 8.5 5 12 5 12C5 12 10 8.5 10 5C10 2.24 7.76 0 5 0ZM5 6.75C4.04 6.75 3.25 5.96 3.25 5C3.25 4.04 4.04 3.25 5 3.25C5.96 3.25 6.75 4.04 6.75 5C6.75 5.96 5.96 6.75 5 6.75Z" fill="currentColor"/></svg>
-              Kelburn &middot; Cable Car Lane
-            </div>
-            <div class="landmark-source landmark-source-researched"><span class="restaurant-source-dot"></span> Researched</div>
-          </div>
-          <!-- Photo: Jorge Royan, Wikimedia Commons, CC BY-SA 3.0 -->
-          <img src="../../photos/new-zealand/wellington/cable-car/cable-car.jpeg" alt="Wellington Cable Car" class="landmark-photo" loading="lazy">
-        </div>
-      </div>
-
       <div class="landmark-card">
         <div class="landmark-card-inner">
           <div class="landmark-card-content">
@@ -1296,26 +1281,6 @@
             <div class="landmark-location">
               <svg width="10" height="12" viewBox="0 0 10 12" fill="none"><path d="M5 0C2.24 0 0 2.24 0 5C0 8.5 5 12 5 12C5 12 10 8.5 10 5C10 2.24 7.76 0 5 0ZM5 6.75C4.04 6.75 3.25 5.96 3.25 5C3.25 4.04 4.04 3.25 5 3.25C5.96 3.25 6.75 4.04 6.75 5C6.75 5.96 5.96 6.75 5 6.75Z" fill="currentColor"/></svg>
               CBD &middot; Queens Wharf to Oriental Bay
-            </div>
-            <div class="landmark-source landmark-source-researched"><span class="restaurant-source-dot"></span> Researched</div>
-          </div>
-          <div class="landmark-photo-placeholder">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="3" stroke="currentColor" stroke-width="1.5"/><circle cx="8.5" cy="8.5" r="2" stroke="currentColor" stroke-width="1.5"/><path d="M2 17l5-5 4 4 3-3 8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </div>
-        </div>
-      </div>
-
-      <div class="landmark-card">
-        <div class="landmark-card-inner">
-          <div class="landmark-card-content">
-            <div class="landmark-top">
-              <h3 class="landmark-name">Te Papa Tongarewa</h3>
-              <span class="landmark-type landmark-type-historic">Museum</span>
-            </div>
-            <div class="landmark-desc"><!-- RESEARCHED -->New Zealand's national museum, right on the waterfront. Free general admission. World-class exhibits on Maori culture, natural history, and New Zealand art. Allow at least 2&ndash;3 hours.</div>
-            <div class="landmark-location">
-              <svg width="10" height="12" viewBox="0 0 10 12" fill="none"><path d="M5 0C2.24 0 0 2.24 0 5C0 8.5 5 12 5 12C5 12 10 8.5 10 5C10 2.24 7.76 0 5 0ZM5 6.75C4.04 6.75 3.25 5.96 3.25 5C3.25 4.04 4.04 3.25 5 3.25C5.96 3.25 6.75 4.04 6.75 5C6.75 5.96 5.96 6.75 5 6.75Z" fill="currentColor"/></svg>
-              Waterfront &middot; 55 Cable St
             </div>
             <div class="landmark-source landmark-source-researched"><span class="restaurant-source-dot"></span> Researched</div>
           </div>
@@ -1363,11 +1328,12 @@
             <h3 class="thing-name">Bluebridge Cook Strait Ferry</h3>
             <span class="thing-tag thing-tag-paid">Ticketed</span>
           </div>
-          <div class="thing-desc"><!-- RESEARCHED -->Scenic ferry crossing from Wellington to Picton through the Marlborough Sounds. About 3.5 hours one way. Book in advance during summer &mdash; sailings fill up. Onboard cafe with some GF options.</div>
+          <div class="thing-desc">Scenic ferry crossing from Wellington to Picton through the Marlborough Sounds. About 3.5 hours one way. I took it to Picton, then the train to Blenheim. Book in advance during summer, as sailings fill up.</div>
           <div class="thing-meta">
             <span class="thing-detail"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1"/><path d="M6 3.5V6.5L8 7.5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/></svg> 3.5 hours</span>
             <span class="thing-detail"><svg width="10" height="12" viewBox="0 0 10 12" fill="none"><path d="M5 0C2.24 0 0 2.24 0 5C0 8.5 5 12 5 12C5 12 10 8.5 10 5C10 2.24 7.76 0 5 0ZM5 6.75C4.04 6.75 3.25 5.96 3.25 5C3.25 4.04 4.04 3.25 5 3.25C5.96 3.25 6.75 4.04 6.75 5C6.75 5.96 5.96 6.75 5 6.75Z" fill="currentColor"/></svg> Waterfront Terminal</span>
           </div>
+          <div class="thing-source thing-source-visited"><span class="restaurant-source-dot"></span> Went here</div>
           <a href="https://www.bluebridge.co.nz/" class="thing-book" target="_blank" rel="noopener">
             Book Tickets <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M4.5 2H2.5C1.95 2 1.5 2.45 1.5 3V9.5C1.5 10.05 1.95 10.5 2.5 10.5H9C9.55 10.5 10 10.05 10 9.5V7.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><path d="M7.5 1.5H10.5V4.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 7L10.5 1.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
           </a>
@@ -1378,11 +1344,10 @@
             <h3 class="thing-name">Wellington Cable Car</h3>
             <span class="thing-tag thing-tag-paid">Ticketed</span>
           </div>
-          <div class="thing-desc"><!-- RESEARCHED -->Iconic funicular from Lambton Quay to the Kelburn lookout. $9 NZD return. Connects to the Botanic Garden, Cable Car Museum (free), and Zealandia shuttle. Runs every 10 minutes.</div>
+          <div class="thing-desc"><!-- RESEARCHED -->Iconic funicular from Lambton Quay to the Kelburn lookout. Connects to the Botanic Garden, Cable Car Museum (free), and Zealandia shuttle. Runs every 10 minutes.</div>
           <div class="thing-meta">
             <span class="thing-detail"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1"/><path d="M6 3.5V6.5L8 7.5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/></svg> 30 min</span>
             <span class="thing-detail"><svg width="10" height="12" viewBox="0 0 10 12" fill="none"><path d="M5 0C2.24 0 0 2.24 0 5C0 8.5 5 12 5 12C5 12 10 8.5 10 5C10 2.24 7.76 0 5 0ZM5 6.75C4.04 6.75 3.25 5.96 3.25 5C3.25 4.04 4.04 3.25 5 3.25C5.96 3.25 6.75 4.04 6.75 5C6.75 5.96 5.96 6.75 5 6.75Z" fill="currentColor"/></svg> Lambton Quay</span>
-            <span class="thing-detail">~$9 NZD</span>
           </div>
           <a href="https://www.getyourguide.com/wellington-l943/wellington-one-way-or-return-cable-car-ticket-t387248/?partner_id=OGRO2UJ&utm_medium=online_publisher" class="thing-book" target="_blank" rel="noopener">
             Book Tickets <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M4.5 2H2.5C1.95 2 1.5 2.45 1.5 3V9.5C1.5 10.05 1.95 10.5 2.5 10.5H9C9.55 10.5 10 10.05 10 9.5V7.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><path d="M7.5 1.5H10.5V4.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 7L10.5 1.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
@@ -1425,21 +1390,21 @@
           Is Wellington safe for celiacs?
           <svg class="faq-q-icon" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1V13M1 7H13" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
         </button>
-        <div class="faq-a"><div class="faq-a-inner">Wellington scores 8/10 for GF friendliness (Easy). There are 8 restaurants with GF options, including a 100% dedicated GF Korean restaurant and a dedicated GF bakery. Staff awareness is generally high across the city.</div></div>
+        <div class="faq-a"><div class="faq-a-inner">Wellington scores 8/10 for GF friendliness (Easy). This guide lists 8 restaurants with GF options, including a 100% GF Korean restaurant and a dedicated GF bakery.</div></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false">
           What are the best gluten-free restaurants in Wellington?
           <svg class="faq-q-icon" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1V13M1 7H13" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
         </button>
-        <div class="faq-a"><div class="faq-a-inner">MISS KANGSTA (5/5 GF score, 100% dedicated GF Korean); Half Baked Catering Co (5/5 GF score, dedicated GF bakery); Neo Cafe &amp; Eatery (5/5 GF score, celiac owner).</div></div>
+        <div class="faq-a"><div class="faq-a-inner">MISS KANGSTA (5/5 GF score, 100% dedicated GF Korean); Half Baked Catering Co (5/5 GF score, dedicated GF bakery); Neo Cafe &amp; Eatery (5/5 GF score, separate GF menu).</div></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false">
           Can you find gluten-free food in Wellington supermarkets?
           <svg class="faq-q-icon" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1V13M1 7H13" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
         </button>
-        <div class="faq-a"><div class="faq-a-inner">New World and Countdown supermarkets in Wellington carry extensive free-from ranges. New Zealand has strong allergen labeling laws, making grocery shopping straightforward for celiacs.</div></div>
+        <div class="faq-a"><div class="faq-a-inner">New World and Woolworths (formerly Countdown) supermarkets in Wellington carry extensive free-from ranges. New Zealand has strong allergen labeling laws, making grocery shopping straightforward for celiacs.</div></div>
       </div>
     </div>
   </section>
@@ -1487,7 +1452,7 @@
         </li>
         <li class="hindsight-item">
           <svg class="hindsight-icon" width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M1 11L6 1L11 11H1Z" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/></svg>
-          <span class="hindsight-text">I'd spend an extra day to visit Zealandia &mdash; the eco-sanctuary with native birds and tuatara is supposed to be magical at dawn.</span>
+          <span class="hindsight-text">Wellington was basically a stopover for me. I'd have loved more time there.</span>
         </li>
       </ul>
     </div>
