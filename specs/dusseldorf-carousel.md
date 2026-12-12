@@ -1,5 +1,5 @@
 # Spec — Düsseldorf city carousel (Germany run)
-From Moose, 2026-12-06. Facts verified against the LIVE Düsseldorf guide 2026-12-06 (post Germany-review). Target slot: **Tue Dec 29, ~6:30pm CT**. Pins same night Tue Dec 29 ~7:30pm CT (Kelly's 2026-12-07 same-night pin rule).
+From Moose, 2026-12-06. Facts verified against the LIVE Düsseldorf guide 2026-12-06 (post Germany-review). Target slot: **Tue Dec 22, ~6:30pm CT** (moved up from Dec 29 by Kelly 2026-12-12). Pins same night Tue Dec 22 ~7:30pm CT (Kelly's 2026-12-07 same-night pin rule).
 
 ## Verified guide facts (live page, 2026-12-06)
 - City score **7/10 (Easy)** · visited **December 2022** · Best months **May–Sep** · ideal stay **1–2 days** · Best for: Shopping & Spa

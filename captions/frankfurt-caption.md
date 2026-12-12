@@ -1,5 +1,5 @@
 # Frankfurt caption — APPROVED by Kelly 2026-12-10
-# Post: Frankfurt city carousel, target Tue Dec 22 ~6:30pm CT, pins same night ~7:30pm CT
+# Post: Frankfurt city carousel, target Tue Dec 29 ~6:30pm CT (moved from Dec 22 by Kelly 2026-12-12), pins same night ~7:30pm CT
 # Link target: https://gfgoneglobal.com/countries/germany/frankfurt
 # Facts from repo instagram/handoff/frankfurt/MANIFEST.md + live guide check 2026-12-10:
 # 7/10, 6 open restaurants, 1 is 100% GF, 2 scored 5/5. Block House (5/5, went here,

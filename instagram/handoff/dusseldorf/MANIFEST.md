@@ -2,7 +2,7 @@
 
 **Status: Slides, cover framing and pins A + B APPROVED by Kelly 2026-12-12. Caption is a DRAFT (Claude, 2026-12-12) in `captions/dusseldorf-caption.md`. Not cleared to publish until the caption is APPROVED.** Moose finishes the caption (hook, hashtags, platform fit, no new facts) and takes it DRAFT → APPROVED with Kelly.
 
-Built from `specs/dusseldorf-carousel.md` (Moose, 2026-12-06/11) and `instagram/briefs/2026-12-dusseldorf.md` (Kelly's photo picks 2026-12-12). Every fact was re-checked against the live `countries/germany/dusseldorf.html` on 2026-12-12. Target slot: **Tue Dec 29**, ~6:30pm CT; pins the same night ~7:30pm CT.
+Built from `specs/dusseldorf-carousel.md` (Moose, 2026-12-06/11) and `instagram/briefs/2026-12-dusseldorf.md` (Kelly's photo picks 2026-12-12). Every fact was re-checked against the live `countries/germany/dusseldorf.html` on 2026-12-12. Target slot: **Tue Dec 22** (moved up from Dec 29 by Kelly 2026-12-12), ~6:30pm CT; pins the same night ~7:30pm CT.
 
 It leads with Kelly's cover pick (the Kö at dusk with the lit Christmas arch), then alternates photo and text cards because Düsseldorf has no restaurant photos. 9 slides. Two complete sets, same filenames in each folder:
 - **Instagram (4:5, 1080×1350):** `instagram/exports/`
@@ -42,7 +42,7 @@ It leads with Kelly's cover pick (the Kö at dusk with the lit Christmas arch), 
 - Pin A (tickets): `…&utm_content=tickets`
 - Pin B (annotated Kö): `…&utm_content=annotated`
 
-**Standard pin set** (ready, so Dec 29 isn't blocked): the 8 slides in `instagram/exports/pinterest/`, all except the end card. The spec asked for 7 pins including the Rhine Tower. Moose picks which 7; the overview is the easiest to drop.
+**Standard pin set** (ready, so Dec 22 isn't blocked): the 8 slides in `instagram/exports/pinterest/`, all except the end card. The spec asked for 7 pins including the Rhine Tower. Moose picks which 7; the overview is the easiest to drop.
 
 **Artistic pins: Kelly's verdict 2026-12-12: A and B approved as designs. C (illustrated Rhine Tower route) rejected and deleted.** Files in `instagram/pin-concepts/dusseldorf/` (PNG 1000×1500, HTML source next to each; regenerate with `node instagram/pin-concepts/render-concepts.js dusseldorf`):
 
@@ -59,7 +59,7 @@ Kelly wanted restaurant photos on A's tickets where they exist. **None exist for
 - **B's headline names the benefit and the search term:** "The Kö" became "Gluten-free on the Kö" (kicker "Gluten-free Düsseldorf").
 - **Kept, because the research supports them:** still images (better than video for outbound clicks per Pinterest), a number in A's title, one message per pin, 2:3, and the site URL on the pin. Both headlines checked at feed size (236 px wide).
 
-Moose: A and B can go out with the standard pins on Dec 29 once Kelly approves the post. Suggested pin titles, keyword first (yours to finalize): A "Gluten-Free Düsseldorf: 5 Celiac-Friendly Spots, 3 Are 100% GF"; B "Gluten-Free on Königsallee, Düsseldorf: Where to Eat and Stay". Next country: use A and B as the templates; no illustrated-route pins.
+Moose: A and B can go out with the standard pins on Dec 22 once Kelly approves the post. Suggested pin titles, keyword first (yours to finalize): A "Gluten-Free Düsseldorf: 5 Celiac-Friendly Spots, 3 Are 100% GF"; B "Gluten-Free on Königsallee, Düsseldorf: Where to Eat and Stay". Next country: use A and B as the templates; no illustrated-route pins.
 
 ## Supporting data
 - **Caption:** DRAFT in `captions/dusseldorf-caption.md` (Claude, 2026-12-12). Moose finishes it.

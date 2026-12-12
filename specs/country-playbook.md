@@ -27,8 +27,8 @@ Scotland is the reference set: 5 city carousels + Packing + Tips, completed 2026
 2. Cologne — Fri Dec 11 (spec: specs/cologne-carousel.md)
 3. Stuttgart — Tue Dec 15 (spec: specs/stuttgart-carousel.md; seasonal fit beats Munich's traffic — December is Stuttgart's moment)
 4. Germany Packing — Fri Dec 18 (spec: specs/germany-packing.md)
-5. Frankfurt — Tue Dec 22 (spec: specs/frankfurt-carousel.md)
-6. Düsseldorf — Tue Dec 29 (spec: specs/dusseldorf-carousel.md)
+5. Düsseldorf — Tue Dec 22 (spec: specs/dusseldorf-carousel.md; swapped with Frankfurt by Kelly 2026-12-12)
+6. Frankfurt — Tue Dec 29 (spec: specs/frankfurt-carousel.md)
 7. Munich — January, after the holidays (spec: specs/munich-carousel.md; Fritz JSON-LD fix still owed)
 8. Berlin — January
 9. Dinslaken-Duisburg — January

@@ -1,5 +1,5 @@
 # Düsseldorf caption — APPROVED by Kelly 2026-12-12 (drafted by Claude, finished by Moose)
-# Post: Düsseldorf city carousel, target Tue Dec 29 ~6:30pm CT, pins same night ~7:30pm CT
+# Post: Düsseldorf city carousel, target Tue Dec 22 ~6:30pm CT (moved from Dec 29 by Kelly 2026-12-12), pins same night ~7:30pm CT
 # Link target: https://gfgoneglobal.com/countries/germany/dusseldorf
 # Facts from instagram/briefs/2026-12-dusseldorf.md + live guide check 2026-12-12:
 # 7/10, 5 restaurants, 3 are 100% GF (Isabella, Ruthis, Backbrüder), 3 scored 5/5.

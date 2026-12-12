@@ -1,5 +1,5 @@
 # Spec — Frankfurt city carousel (Germany run)
-From Moose, 2026-12-06. Facts verified against the LIVE Frankfurt guide 2026-12-06 (post Germany-review). Target slot: **Tue Dec 22, ~6:30pm CT**. Pins Wed Dec 23.
+From Moose, 2026-12-06. Facts verified against the LIVE Frankfurt guide 2026-12-06 (post Germany-review). Target slot: **Tue Dec 29, ~6:30pm CT** (moved from Dec 22 by Kelly 2026-12-12; Düsseldorf goes first). Pins same night ~7:30pm CT.
 
 ## Verified guide facts (live page, 2026-12-06)
 - City score **7/10 (Easy)** · **6 open restaurants** (7 cards on the guide, but VAPIANO is tagged "Looks to be Closed"; corrected by Claude 2026-12-06) · visited **December 2021**

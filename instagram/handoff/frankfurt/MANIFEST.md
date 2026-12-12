@@ -2,7 +2,7 @@
 
 **Status: Caption NOT yet written. Not cleared to publish.** Moose writes the caption from the Caption Playbook; Kelly approves before this goes out.
 
-Built from `specs/frankfurt-carousel.md` (Moose, 2026-12-06), plus one slide Kelly added (Getting There). Every fact was re-checked against the live `countries/germany/frankfurt.html` on 2026-12-06. Target slot: Tue Dec 22, ~6:30pm CT. 10 slides. Two complete sets, same filenames in each folder:
+Built from `specs/frankfurt-carousel.md` (Moose, 2026-12-06), plus one slide Kelly added (Getting There). Every fact was re-checked against the live `countries/germany/frankfurt.html` on 2026-12-06. Target slot: Tue Dec 29, ~6:30pm CT (moved from Dec 22 by Kelly 2026-12-12; Düsseldorf goes first). 10 slides. Two complete sets, same filenames in each folder:
 - **Instagram (4:5, 1080×1350):** `instagram/exports/`
 - **Pinterest (2:3, 1000×1500):** `instagram/exports/pinterest/` (true re-renders, not crops). No slide falls back to 4:5.
 

@@ -2,7 +2,7 @@
 
 Prepared by Claude, 2026-12-11, for Moose and Kelly (workflow step 2; see `README.md`). Moose's spec (`specs/dusseldorf-carousel.md`) was written before this brief, so the brief checks it against the live guide and the photos that actually exist. **Decisions for Kelly and Moose are at the bottom.**
 
-Slot: **Tue Dec 29** (carousel ~6:30pm CT, pins ~7:30pm CT).
+Slot: **Tue Dec 22** (moved up from Dec 29 by Kelly 2026-12-12) (carousel ~6:30pm CT, pins ~7:30pm CT).
 
 ## Guide fixes done first (2026-12-11, local, not yet pushed)
 Removed from `countries/germany/dusseldorf.html` per Kelly's veto:
