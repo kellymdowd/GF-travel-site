@@ -1,5 +1,5 @@
 # Spec — Düsseldorf city carousel (Germany run)
-From Moose, 2026-12-06. Facts verified against the LIVE Düsseldorf guide 2026-12-06 (post Germany-review). Target slot: **Tue Dec 29, ~6:30pm CT**. Pins Wed Dec 30.
+From Moose, 2026-12-06. Facts verified against the LIVE Düsseldorf guide 2026-12-06 (post Germany-review). Target slot: **Tue Dec 29, ~6:30pm CT**. Pins same night Tue Dec 29 ~7:30pm CT (Kelly's 2026-12-07 same-night pin rule).
 
 ## Verified guide facts (live page, 2026-12-06)
 - City score **7/10 (Easy)** · visited **December 2022** · Best months **May–Sep** · ideal stay **1–2 days** · Best for: Shopping & Spa
@@ -12,20 +12,19 @@ From Moose, 2026-12-06. Facts verified against the LIVE Düsseldorf guide 2026-1
   - (Confirm Ruthis/Backbrüder/Erminig scores from the guide cards at build; the FAQ confirms Isabella 5/5 and the three 100% GF spots.)
 - Hotel: **carathotel Düsseldorf City** — "Where I stayed," Hotels.com link. Steps from Königsallee, free breakfast included, walking distance to Isabella and the Christmas markets. (Guide hero is the view from the carathotel, IMG_3952.)
 - Landmark: **Königsallee** (Went here — the "Kö": tree-lined canal, luxury boutiques; December market stalls along the waterfront; photo IMG_3943). Neighborhoods: Altstadt ("the longest bar in the world" — Altbier is NOT GF), MedienHafen (Gehry buildings, Rhine Tower), Oberkassel, Benrath (Schloss Benrath).
-- Experiences: **Rhine Tower observation deck** (240m, rheinturm.de) and **Vabali Spa** (Balinese spa; book in advance, esp. weekends; her guide tip calls it a perfect escape after walking the city in December cold).
-- Practical gold: **tram/train doors don't open automatically — press the green button** (the guide's own "Good to know"). Plus DüsseldorfCard for transit + discounts.
+- Experience: **Rhine Tower observation deck** (240m, rheinturm.de).
+- REMOVED by Kelly 2026-12-11: **Vabali Spa** (nude spa; coworkers know the site — no Vabali content in deck, caption, or pins) and the **green-button tram tip** (she does not want it as a featured tip). Do not build either slide.
 - Grocery: REWE (strong free-from aisle), EDEKA (Schär widely stocked), DM.
 
-## Deck (8–9 slides, template v2, both ratios as true re-renders)
+## Deck (8 slides, template v2, both ratios as true re-renders)
 1. **Cover** — Königsallee canal (IMG_3943) or the Johanneskirche sunset frame; Kelly picks. Title: "Gluten-Free Düsseldorf".
 2. **Overview** — 7/10, THREE 100% GF spots, Best Months May–Sep, Ideal Stay 1–2 days.
 3. **Restaurant hero — Isabella (5/5, 100% GF)** — Went here THIS time: the one Isabella city where she actually ate. Her honest take (pricey, worth it) is the slide's voice. Photo if one exists in her library; else text-led.
 4. **GF Gems — Ruthis + Backbrüder** — the other two dedicated spots, one card, traveler-recommended framing.
 5. **Bistro Erminig — the galette caveat** — naturally GF buckwheat, shared-griddle question. The celiac-realism slide. (Casita 3/5 folds into the overview or a line here; don't give it a full slide.)
 6. **Hotel — carathotel Düsseldorf City** — stayed; free breakfast + walk-to-Isabella detail.
-7. **Experience — Vabali Spa** (book ahead) with the Rhine Tower as the alternate/second frame.
-8. **Practical — the green button** — doors don't open automatically; press the green button. Small, true, and every Germany visitor needs it once.
-9. **End card** — Germany map end card (reuse).
+7. **Experience — Rhine Tower** observation deck.
+8. **End card** — Germany map end card (reuse).
 
 ## Copy guardrails (hard)
 - Isabella Düsseldorf = WENT HERE (unlike Cologne/Frankfurt/Stuttgart, where it's traveler-recommended). Keep the cities straight.
@@ -35,7 +34,10 @@ From Moose, 2026-12-06. Facts verified against the LIVE Düsseldorf guide 2026-1
 
 ## Links / pins
 - Caption link target: https://gfgoneglobal.com/countries/germany/dusseldorf
-- Pins → the Düsseldorf guide; boards: Germany Travel Guide, Gluten-Free Restaurants & Food Travel, Germany hotels board, Gluten-Free Travel Tips (green-button pin).
+- Pins → the Düsseldorf guide (6 pins, UTM-tagged campaign=dusseldorf); boards: Germany Travel Guide, Gluten-Free Restaurants & Food Travel, Germany Hotels & Where to Stay.
 
 ## Deliverables (Claude)
 Slide PNGs both ratios, per-carousel JSON, handoff MANIFEST.md in instagram/handoff/dusseldorf/ (slides, photo sources, alt text, guardrail confirmation, confirmed scores for Ruthis/Backbrüder/Erminig). After build: Moose verifies, drafts the caption from the Caption Playbook, Kelly approves, posts Tue Dec 29.
+
+## Guide fix owed (Kelly, 2026-12-11)
+The live Düsseldorf guide still carries a **Vabali Spa** thing-card (with booking link) and a "Book Vabali Spa in advance" tip. Kelly wants Vabali removed — it is a nude spa and people she works with know the site. Claude: please remove both from countries/germany/dusseldorf.html. (The green-button transit tip on the guide is a separate question — awaiting Kelly's call; leave it until she says.)
