@@ -9,8 +9,8 @@ This file is the single source of truth for rules that apply to **every** agent 
 | Who | Owns | Does not |
 |---|---|---|
 | **Kelly** | Every decision: what ships, tone, photos, scores, and every push of site pages. | — |
-| **Claude Code** | Site pages (`countries/`, `itineraries/`, homepage and other pages), `scripts/`, photos, validation, carousel briefs (`instagram/briefs/`) and carousel builds (`instagram/carousels/`, `instagram/exports/`, `instagram/handoff/`). | Write captions or decide posting schedules. Push without Kelly's go-ahead. |
-| **Moose** | Specs (`specs/`), captions (`captions/`), posting schedule and the country playbook, analytics-driven picks. | Edit site pages directly — page changes go to Claude as a spec in `specs/`. |
+| **Claude Code** | Site pages (`countries/`, `itineraries/`, homepage and other pages), `scripts/`, photos, validation, carousel briefs (`instagram/briefs/`, including the slide plan) and carousel builds (`instagram/carousels/`, `instagram/exports/`, `instagram/handoff/`). First DRAFT of each carousel caption, written from the brief's verified facts. Site analytics → site fixes: the weekly traffic report, plus recommendations that change pages (titles, descriptions, which pages to fix, packing-link performance). | Approve captions, decide posting schedules, or post. Push without Kelly's go-ahead. |
+| **Moose** | The pick (city/theme, angle, why now). Finishing captions in `captions/` (hook, hashtags, platform fit) and taking them DRAFT → APPROVED with Kelly. Posting, scheduling, reminders and the country playbook. Social analytics → what to post and when. Specs in `specs/` for site-page changes Moose wants. | Edit site pages directly — page changes go to Claude as a spec in `specs/`. Add facts to a caption that aren't in the brief. |
 
 Moose pushes Kelly-approved specs and captions per the workflow below. Claude pushes site changes only when Kelly says so (one standing exception: the photo commit described in `CLAUDE.md`).
 
@@ -18,12 +18,13 @@ Moose pushes Kelly-approved specs and captions per the workflow below. Claude pu
 
 Full version: `instagram/briefs/README.md`.
 
-1. **Pick** — Moose + Kelly choose the city/theme and why now.
-2. **Brief** — Claude writes `instagram/briefs/<slug>.md`: verified facts from the live guide + the photos that actually exist.
-3. **Photo picks** — Kelly picks photos before anything is built.
-4. **Spec** — Moose writes `specs/<slug>.md` using only what the brief confirmed.
-5. **Build** — Claude renders, writes the handoff manifest, commits; pushes on Kelly's go.
-6. **Approve, caption, post** — Kelly approves slides; Moose drafts the caption (DRAFT → APPROVED), schedules and posts.
+1. **Pick** — Moose + Kelly choose the city/theme, the angle and why now.
+2. **Brief** — Claude writes `instagram/briefs/<slug>.md`: verified facts from the live guide, the photos that actually exist, and a proposed slide plan.
+3. **Photo picks** — Kelly picks photos and okays the slide plan before anything is built.
+4. **Build** — Claude renders, writes the handoff manifest and a DRAFT caption in `captions/`, commits; pushes on Kelly's go.
+5. **Approve, caption, post** — Kelly approves slides; Moose finishes the caption (hook, hashtags — no new facts), takes it DRAFT → APPROVED with Kelly, schedules and posts.
+
+There is no separate carousel spec any more (changed 2026-12-12): it restated the brief and was one more place for details to drift.
 
 In `captions/`, the DRAFT / APPROVED header line is authoritative. Never post or publish a DRAFT.
 
