@@ -53,7 +53,9 @@ function parseGuide(country, file) {
   name = NAME_FIX[name] || name;
   const score = parseInt(m(/gf-score-total-num">\s*(\d+)/), 10);
   const verdict = (strip(m(/gf-guide-difficulty[^"]*"><span class="gf-dot"><\/span>([^<]+)/) || '').match(/^[A-Za-z ]+?(?=\s*(?:—|\(|$))/) || [''])[0].trim();
-  const visited = m(/Visited ([A-Z][a-z]+ \d{4})/);
+  // Ranges and repeat visits ("August-September 2024 and April 2026"): use the last month named.
+  const visitedRaw = m(/Visited ([^"<.]*?\d{4})(?=[."<])/);
+  const visited = visitedRaw ? (visitedRaw.match(/[A-Z][a-z]+ \d{4}/g) || [null]).pop() : null;
 
   // Restaurant cards: split on the card container (not -inner / -content)
   const parts = html.split(/<div class="restaurant-card(?: [^"]*)?"[^>]*>/).slice(1);
@@ -301,15 +303,15 @@ ${JSON.stringify(jsonld, null, 2)}
     .nav-home:active, .nav-link:active { opacity: 0.6; }
 
     /* ─── Hero ──────────────────────────────────────────── */
-    .hero { position: relative; height: min(68vh, 620px); min-height: 380px; overflow: hidden; background: #3a3530; }
+    .hero { position: relative; display: flex; align-items: flex-end; min-height: min(68vh, 620px); overflow: hidden; background: #3a3530; }
     .hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
     .hero::before { content: ''; position: absolute; inset: 0; background: var(--slate); mix-blend-mode: multiply; opacity: 0.22; z-index: 1; }
     .hero::after { content: ''; position: absolute; inset: 0; z-index: 2;
       background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.25) 45%, rgba(0,0,0,0) 75%),
                   radial-gradient(ellipse at 15% 100%, rgba(42,32,24,0.35), transparent 60%); }
-    .hero-inner { position: absolute; z-index: 3; left: 0; right: 0; bottom: 0; max-width: 1040px; margin: 0 auto; padding: 0 2.5rem var(--s5); color: #fff;
+    .hero-inner { position: relative; z-index: 3; width: 100%; max-width: 1040px; margin: 0 auto; padding: var(--s5) 2.5rem var(--s5); color: #fff;
       opacity: 0; transform: translateY(14px); animation: rise 1s var(--spring) 0.15s forwards; }
-    .hero h1 { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(2.4rem, 6vw, 4.4rem); line-height: 1.02; letter-spacing: -0.03em; max-width: 13ch; text-wrap: balance; }
+    .hero h1 { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(2.4rem, 6vw, 4.4rem); line-height: 1.02; letter-spacing: -0.03em; max-width: 17ch; text-wrap: balance; }
     .hero-sub { margin-top: var(--s2); font-size: 0.95rem; letter-spacing: 0.01em; color: rgba(255,255,255,0.86); max-width: 46ch; }
     .hero-credit { position: absolute; z-index: 3; right: 1rem; bottom: 0.7rem; font-size: 0.62rem; letter-spacing: 0.04em; color: rgba(255,255,255,0.7); }
 
