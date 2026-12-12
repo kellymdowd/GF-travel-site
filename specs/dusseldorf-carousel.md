@@ -34,10 +34,10 @@ From Moose, 2026-12-06. Facts verified against the LIVE Düsseldorf guide 2026-1
 
 ## Links / pins
 - Caption link target: https://gfgoneglobal.com/countries/germany/dusseldorf
-- Pins → the Düsseldorf guide (6 pins, UTM-tagged campaign=dusseldorf); boards: Germany Travel Guide, Gluten-Free Restaurants & Food Travel, Germany Hotels & Where to Stay.
+- Pins → the Düsseldorf guide (7 pins incl. Rhine Tower, UTM-tagged campaign=dusseldorf); boards: Germany Travel Guide, Gluten-Free Restaurants & Food Travel, Germany Hotels & Where to Stay.
 
 ## Deliverables (Claude)
 Slide PNGs both ratios, per-carousel JSON, handoff MANIFEST.md in instagram/handoff/dusseldorf/ (slides, photo sources, alt text, guardrail confirmation, confirmed scores for Ruthis/Backbrüder/Erminig). After build: Moose verifies, drafts the caption from the Caption Playbook, Kelly approves, posts Tue Dec 29.
 
 ## Guide fix owed (Kelly, 2026-12-11)
-The live Düsseldorf guide still carries a **Vabali Spa** thing-card (with booking link) and a "Book Vabali Spa in advance" tip. Kelly wants Vabali removed — it is a nude spa and people she works with know the site. Claude: please remove both from countries/germany/dusseldorf.html. (The green-button transit tip on the guide is a separate question — awaiting Kelly's call; leave it until she says.)
+The live Düsseldorf guide still carries a **Vabali Spa** thing-card (with booking link) and a "Book Vabali Spa in advance" tip. Kelly wants Vabali removed — it is a nude spa and people she works with know the site. Claude: please remove both from countries/germany/dusseldorf.html. Kelly also confirmed 2026-12-11: remove the green-button transit tip from the guide too.
