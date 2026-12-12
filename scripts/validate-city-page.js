@@ -123,11 +123,16 @@ imgPaths.forEach((p) => {
   if (!fs.existsSync(resolved)) errors.push(`Image not found: ${p}`);
 });
 
-// 8. Photo placeholders left on non-hotel cards — per policy, these should
-//    be removed entirely (no empty placeholder), not shipped.
+// 8. Photo placeholders must never ship (ERROR, not a warning — Kelly 2026-12-12).
+//    Restaurant/landmark/activity cards: delete the placeholder div; the card works without a photo.
+//    Hotels: use one of Kelly's own photos of the city (stock only with her approval).
 const nonHotelPlaceholders = (bodyOnly.match(/<div class="(?:restaurant|landmark|thing)-photo-placeholder/g) || []).length;
 if (nonHotelPlaceholders > 0) {
-  warnings.push(`Found ${nonHotelPlaceholders} restaurant/landmark/activity photo placeholder(s) — these should be removed, not shipped (hotel-only fallback is generic cityscape, not a placeholder box)`);
+  errors.push(`Found ${nonHotelPlaceholders} restaurant/landmark/activity photo placeholder(s) — delete them; the card works without a photo`);
+}
+const hotelPlaceholders = (bodyOnly.match(/<div class="hotel-(?:image|photo)-placeholder/g) || []).length;
+if (hotelPlaceholders > 0) {
+  errors.push(`Found ${hotelPlaceholders} hotel photo placeholder(s) — use one of Kelly's own photos of the city instead`);
 }
 
 // 9. Lightbox selector completeness

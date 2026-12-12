@@ -1,0 +1,18 @@
+#!/bin/sh
+# Block commits that ship empty photo placeholder boxes on site pages (Kelly, 2026-12-12).
+# Restaurant/landmark/activity cards: delete the placeholder div. Hotels: use one of Kelly's own city photos.
+files=$(git diff --cached --name-only --diff-filter=ACM -- '*.html')
+[ -z "$files" ] && exit 0
+bad=""
+for f in $files; do
+  case "$f" in admin.html) continue;; esac
+  if git show ":$f" | grep -qE '<div class="(restaurant|landmark|thing|hotel)-(photo|image)-placeholder'; then
+    bad="$bad\n  $f"
+  fi
+done
+if [ -n "$bad" ]; then
+  printf "Commit blocked: photo placeholder boxes found in:%b\n" "$bad"
+  printf "Delete restaurant/landmark/activity placeholders; give hotels one of Kelly's own city photos.\n"
+  exit 1
+fi
+exit 0
