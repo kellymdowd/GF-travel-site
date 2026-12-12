@@ -310,8 +310,13 @@
     .timeline-dest a {
       color: var(--ink-mid);
       text-decoration: none;
-      border-bottom: 1px solid rgba(42, 32, 24, 0.12);
+      border-bottom: 1px solid rgba(42, 32, 24, 0.14);
       transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .timeline-cities a {
+      color: inherit;
+      border-bottom-color: rgba(154, 144, 122, 0.3);
     }
 
     .timeline-dest a:hover {
@@ -323,6 +328,33 @@
       outline: 1.5px solid var(--slate);
       outline-offset: 2px;
       border-radius: 2px;
+    }
+
+    .timeline-dest a:active {
+      opacity: 0.6;
+    }
+
+    .timeline-dest a.timeline-itin {
+      display: inline-block;
+      margin-left: 0.5rem;
+      padding: 0.08rem 0.45rem 0.1rem;
+      font-size: 0.56rem;
+      font-weight: 400;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      line-height: 1.5;
+      white-space: nowrap;
+      vertical-align: 0.1em;
+      color: var(--slate);
+      border: 1px solid rgba(200, 113, 122, 0.4);
+      border-radius: 2px;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .timeline-dest a.timeline-itin:hover {
+      color: var(--slate);
+      background: #FBF0F1;
+      border-color: var(--slate);
     }
 
     .timeline-cities {
@@ -576,11 +608,11 @@
           <div class="timeline-year-label">2026</div>
           <div class="timeline-trip">
             <span class="timeline-month">Sep–Oct</span>
-            <span class="timeline-dest">Slovenia, Finland <span class="timeline-cities">— Ljubljana, Kranjska Gora, Soča Valley (Bovec), Bohinj, Bled, Helsinki (layover)</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/slovenia">Slovenia</a>, <a class="timeline-country" href="countries/finland">Finland</a> <span class="timeline-cities">— <a href="countries/slovenia/ljubljana">Ljubljana</a>, <a href="countries/slovenia/kranjska-gora">Kranjska Gora</a>, <a href="countries/slovenia/soca-valley">Soča Valley (Bovec)</a>, <a href="countries/slovenia/bohinj">Bohinj</a>, <a href="countries/slovenia/bled">Bled</a>, <a href="countries/finland/helsinki">Helsinki (layover)</a></span></span>
           </div>
           <div class="timeline-trip">
             <span class="timeline-month">Apr</span>
-            <span class="timeline-dest">Sri Lanka, India, England <span class="timeline-cities">— Sigiriya, Kandy, Negombo, Bengaluru, Hyderabad, Goa, London</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/sri-lanka">Sri Lanka</a>, <a class="timeline-country" href="countries/india">India</a>, <a class="timeline-country" href="countries/england">England</a> <span class="timeline-cities">— <a href="countries/sri-lanka/sigiriya">Sigiriya</a>, <a href="countries/sri-lanka/kandy">Kandy</a>, <a href="countries/sri-lanka/negombo">Negombo</a>, <a href="countries/india/bengaluru">Bengaluru</a>, <a href="countries/india/hyderabad">Hyderabad</a>, <a href="countries/india/goa">Goa</a>, <a href="countries/england/london">London</a></span></span>
           </div>
         </div>
 
@@ -588,19 +620,19 @@
           <div class="timeline-year-label">2025</div>
           <div class="timeline-trip">
             <span class="timeline-month">Nov–Dec</span>
-            <span class="timeline-dest">New Zealand <span class="timeline-cities">— Auckland, Wellington, Marlborough, Wanaka, Mt. Cook, Queenstown</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/new-zealand">New Zealand</a> <span class="timeline-cities">— <a href="countries/new-zealand/auckland">Auckland</a>, <a href="countries/new-zealand/wellington">Wellington</a>, <a href="countries/new-zealand/marlborough">Marlborough</a>, <a href="countries/new-zealand/wanaka">Wanaka</a>, <a href="countries/new-zealand/mt-cook">Mt. Cook</a>, <a href="countries/new-zealand/queenstown">Queenstown</a></span></span>
           </div>
           <div class="timeline-trip">
             <span class="timeline-month">Jul</span>
-            <span class="timeline-dest">India, Maldives <span class="timeline-cities">— Bengaluru, Hyderabad, South Malé Atoll</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/india">India</a>, <a class="timeline-country" href="countries/maldives">Maldives</a> <span class="timeline-cities">— <a href="countries/india/bengaluru">Bengaluru</a>, <a href="countries/india/hyderabad">Hyderabad</a>, <a href="countries/maldives/south-male-atoll">South Malé Atoll</a></span></span>
           </div>
           <div class="timeline-trip">
             <span class="timeline-month">May–Jun</span>
-            <span class="timeline-dest">Mexico <span class="timeline-cities">— Mexico City</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/mexico">Mexico</a> <span class="timeline-cities">— Mexico City</span></span>
           </div>
           <div class="timeline-trip">
             <span class="timeline-month">Mar</span>
-            <span class="timeline-dest"><a href="itineraries/japan-2025">Japan</a> <span class="timeline-cities">— Tokyo, Kyoto, Osaka, Nara, Hakone</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/japan">Japan</a> <span class="timeline-cities">— <a href="countries/japan/tokyo">Tokyo</a>, <a href="countries/japan/kyoto">Kyoto</a>, <a href="countries/japan/osaka">Osaka</a>, <a href="countries/japan/nara">Nara</a>, <a href="countries/japan/hakone">Hakone</a></span> <a class="timeline-itin" href="itineraries/japan-2025">Itinerary</a></span>
           </div>
         </div>
 
@@ -608,15 +640,15 @@
           <div class="timeline-year-label">2024</div>
           <div class="timeline-trip">
             <span class="timeline-month">Dec–Jan</span>
-            <span class="timeline-dest">Mexico <span class="timeline-cities">— Cancún</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/mexico">Mexico</a> <span class="timeline-cities">— Cancún</span></span>
           </div>
           <div class="timeline-trip">
             <span class="timeline-month">Aug–Sep</span>
-            <span class="timeline-dest">England <span class="timeline-cities">— London</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/england">England</a> <span class="timeline-cities">— <a href="countries/england/london">London</a></span></span>
           </div>
           <div class="timeline-trip">
             <span class="timeline-month">Jul</span>
-            <span class="timeline-dest"><a href="itineraries/scotland-2024-highlands-islands">Scotland</a> <span class="timeline-cities">— Edinburgh, Glasgow, Portree, Fort William, Inverness</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/scotland">Scotland</a> <span class="timeline-cities">— <a href="countries/scotland/edinburgh">Edinburgh</a>, <a href="countries/scotland/glasgow">Glasgow</a>, <a href="countries/scotland/portree">Portree</a>, <a href="countries/scotland/fort-william">Fort William</a>, <a href="countries/scotland/inverness">Inverness</a></span> <a class="timeline-itin" href="itineraries/scotland-2024-highlands-islands">Itinerary</a></span>
           </div>
         </div>
 
@@ -624,15 +656,15 @@
           <div class="timeline-year-label">2023</div>
           <div class="timeline-trip">
             <span class="timeline-month">Nov</span>
-            <span class="timeline-dest"><a href="itineraries/austria-slovakia-hungary-liechtenstein-switzerland-2023">Austria, Slovakia, Hungary, Liechtenstein, Switzerland</a> <span class="timeline-cities">— Vienna, Salzburg, Innsbruck, Hallstatt, Bratislava, Budapest, Vaduz, Zurich</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/austria">Austria</a>, <a class="timeline-country" href="countries/slovakia">Slovakia</a>, <a class="timeline-country" href="countries/hungary">Hungary</a>, <a class="timeline-country" href="countries/liechtenstein">Liechtenstein</a>, <a class="timeline-country" href="countries/switzerland">Switzerland</a> <span class="timeline-cities">— <a href="countries/austria/vienna">Vienna</a>, <a href="countries/austria/salzburg">Salzburg</a>, <a href="countries/austria/innsbruck">Innsbruck</a>, <a href="countries/austria/hallstatt">Hallstatt</a>, <a href="countries/slovakia/bratislava">Bratislava</a>, <a href="countries/hungary/budapest">Budapest</a>, <a href="countries/liechtenstein/vaduz">Vaduz</a>, <a href="countries/switzerland/zurich">Zurich</a></span> <a class="timeline-itin" href="itineraries/austria-slovakia-hungary-liechtenstein-switzerland-2023">Itinerary</a></span>
           </div>
           <div class="timeline-trip">
             <span class="timeline-month">Aug</span>
-            <span class="timeline-dest">Costa Rica <span class="timeline-cities">— Liberia</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/costa-rica">Costa Rica</a> <span class="timeline-cities">— <a href="countries/costa-rica/liberia">Liberia</a></span></span>
           </div>
           <div class="timeline-trip">
             <span class="timeline-month">Mar</span>
-            <span class="timeline-dest">Ireland <span class="timeline-cities">— Dublin, Galway, Killarney</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/ireland">Ireland</a> <span class="timeline-cities">— <a href="countries/ireland/dublin">Dublin</a>, <a href="countries/ireland/galway">Galway</a>, <a href="countries/ireland/killarney">Killarney</a></span></span>
           </div>
         </div>
 
@@ -640,19 +672,19 @@
           <div class="timeline-year-label">2022</div>
           <div class="timeline-trip">
             <span class="timeline-month">Dec</span>
-            <span class="timeline-dest">Netherlands &amp; Germany <span class="timeline-cities">— Amsterdam, Nijmegen, Düsseldorf, Dinslaken-Duisburg</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/netherlands">Netherlands</a> &amp; <a class="timeline-country" href="countries/germany">Germany</a> <span class="timeline-cities">— <a href="countries/netherlands/amsterdam">Amsterdam</a>, <a href="countries/netherlands/nijmegen">Nijmegen</a>, <a href="countries/germany/dusseldorf">Düsseldorf</a>, <a href="countries/germany/dinslaken-duisburg">Dinslaken-Duisburg</a></span></span>
           </div>
           <div class="timeline-trip">
             <span class="timeline-month">Nov</span>
-            <span class="timeline-dest">Canada <span class="timeline-cities">— Vancouver, Victoria</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/canada">Canada</a> <span class="timeline-cities">— <a href="countries/canada/vancouver">Vancouver</a>, <a href="countries/canada/victoria">Victoria</a></span></span>
           </div>
           <div class="timeline-trip">
             <span class="timeline-month">Oct</span>
-            <span class="timeline-dest">Switzerland <span class="timeline-cities">— Basel, Geneva, Interlaken, Lucerne, Zermatt</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/switzerland">Switzerland</a> <span class="timeline-cities">— <a href="countries/switzerland/basel">Basel</a>, <a href="countries/switzerland/geneva">Geneva</a>, <a href="countries/switzerland/interlaken">Interlaken</a>, <a href="countries/switzerland/lucerne">Lucerne</a>, <a href="countries/switzerland/zermatt">Zermatt</a></span></span>
           </div>
           <div class="timeline-trip">
             <span class="timeline-month">Sep</span>
-            <span class="timeline-dest">USA <span class="timeline-cities">— Santa Barbara (CA)</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/usa">USA</a> <span class="timeline-cities">— Santa Barbara (CA)</span></span>
           </div>
         </div>
 
@@ -660,7 +692,7 @@
           <div class="timeline-year-label">2021</div>
           <div class="timeline-trip">
             <span class="timeline-month">Dec</span>
-            <span class="timeline-dest">Germany, Switzerland <span class="timeline-cities">— Cologne, Düsseldorf, Munich, Stuttgart, Zurich</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/germany">Germany</a>, <a class="timeline-country" href="countries/switzerland">Switzerland</a> <span class="timeline-cities">— <a href="countries/germany/cologne">Cologne</a>, <a href="countries/germany/dusseldorf">Düsseldorf</a>, <a href="countries/germany/munich">Munich</a>, <a href="countries/germany/stuttgart">Stuttgart</a>, <a href="countries/switzerland/zurich">Zurich</a></span></span>
           </div>
         </div>
 
@@ -668,7 +700,7 @@
           <div class="timeline-year-label">2019</div>
           <div class="timeline-trip">
             <span class="timeline-month">Sep–Oct</span>
-            <span class="timeline-dest"><a href="itineraries/norway-sweden-finland-2019">Norway, Sweden, Finland</a> <span class="timeline-cities">— Oslo, Bergen, Flåm, Stavanger, Stockholm, Uppsala, Helsinki, Tampere</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/norway">Norway</a>, <a class="timeline-country" href="countries/sweden">Sweden</a>, <a class="timeline-country" href="countries/finland">Finland</a> <span class="timeline-cities">— <a href="countries/norway/oslo">Oslo</a>, <a href="countries/norway/bergen">Bergen</a>, <a href="countries/norway/flam">Flåm</a>, <a href="countries/norway/stavanger">Stavanger</a>, <a href="countries/sweden/stockholm">Stockholm</a>, <a href="countries/sweden/uppsala">Uppsala</a>, <a href="countries/finland/helsinki">Helsinki</a>, <a href="countries/finland/tampere">Tampere</a></span> <a class="timeline-itin" href="itineraries/norway-sweden-finland-2019">Itinerary</a></span>
           </div>
         </div>
 
@@ -676,7 +708,7 @@
           <div class="timeline-year-label">2018</div>
           <div class="timeline-trip">
             <span class="timeline-month">May</span>
-            <span class="timeline-dest"><a href="itineraries/germany-czech-italy-2018">Italy, Czech Republic, Germany</a> <span class="timeline-cities">— Florence, Rome, Prague, Frankfurt, Berlin, Munich</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/italy">Italy</a>, <a class="timeline-country" href="countries/czech-republic">Czech Republic</a>, <a class="timeline-country" href="countries/germany">Germany</a> <span class="timeline-cities">— <a href="countries/italy/florence">Florence</a>, <a href="countries/italy/rome">Rome</a>, <a href="countries/czech-republic/prague">Prague</a>, <a href="countries/germany/frankfurt">Frankfurt</a>, <a href="countries/germany/berlin">Berlin</a>, <a href="countries/germany/munich">Munich</a></span> <a class="timeline-itin" href="itineraries/germany-czech-italy-2018">Itinerary</a></span>
           </div>
         </div>
 
@@ -684,7 +716,7 @@
           <div class="timeline-year-label">2017</div>
           <div class="timeline-trip">
             <span class="timeline-month">Dec</span>
-            <span class="timeline-dest">Jamaica <span class="timeline-cities">— Montego Bay, Ocho Rios</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/jamaica">Jamaica</a> <span class="timeline-cities">— <a href="countries/jamaica/rose-hall">Montego Bay</a>, <a href="countries/jamaica/ocho-rios">Ocho Rios</a></span></span>
           </div>
         </div>
 
@@ -692,7 +724,7 @@
           <div class="timeline-year-label">2016</div>
           <div class="timeline-trip">
             <span class="timeline-month">Oct</span>
-            <span class="timeline-dest">Spain <span class="timeline-cities">— Barcelona, Madrid, Valencia</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/spain">Spain</a> <span class="timeline-cities">— <a href="countries/spain/barcelona">Barcelona</a>, <a href="countries/spain/madrid">Madrid</a>, <a href="countries/spain/valencia">Valencia</a></span></span>
           </div>
         </div>
 
@@ -700,7 +732,7 @@
           <div class="timeline-year-label">2014</div>
           <div class="timeline-trip">
             <span class="timeline-month">May</span>
-            <span class="timeline-dest">England, France <span class="timeline-cities">— London, Paris</span></span>
+            <span class="timeline-dest"><a class="timeline-country" href="countries/england">England</a>, <a class="timeline-country" href="countries/france">France</a> <span class="timeline-cities">— <a href="countries/england/london">London</a>, <a href="countries/france/paris">Paris</a></span></span>
           </div>
         </div>
 
