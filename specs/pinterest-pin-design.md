@@ -51,3 +51,14 @@ Deliver rendered PNGs (1000×1500) to instagram/pin-concepts/stuttgart/ in time 
 to approve before the Tue Dec 15 7:30pm pin slot. Links: Stuttgart guide with
 utm_source=pinterest&utm_medium=social&utm_campaign=stuttgart&utm_content=tickets|annotated.
 If they don't land in time, the standard set posts alone and A/B roll to Germany Packing.
+
+## Packing pins — Kelly direction 2026-12-12
+Packing-list pins especially need the artistic treatment: **show images of the must-pack
+items** rather than text-only cards. Next test: Germany Packing (Fri Dec 18, standard
+5-pin set already approved and posts regardless). Claude: mock up artistic packing pins
+that visualize the items (snacks, tamari packets, backup meals, December layer) in the
+A/B spirit — e.g. items as tagged/ticketed objects on a flat-lay style card — for Kelly's
+approval before the Dec 18 7:30pm pin slot. Imagery source TBD by Kelly (her own photos
+of her actual items vs rendered/illustrated items); no stock without her approval of the
+specific image. Links: Germany guide #packing with utm_campaign=germany and
+utm_content=packing-artistic (query string before the #anchor).
