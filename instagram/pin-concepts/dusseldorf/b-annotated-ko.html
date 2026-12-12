@@ -1,0 +1,42 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Concept B — "annotated landmark": the Kö photo cut into an arch (echoing the lit arch over the canal),
+   with infographic callouts on a cream field. Inspired by annotated-diagram / field-guide pins. 500×750 @2x */
+:root{--cream:#FFFCF9;--ink:#2A2018;--mid:#5A5048;--rose:#C8717A;--tan:#B8907A;--gold:#D9A441}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:500px;height:750px;overflow:hidden;background:var(--cream);font-family:Jost,sans-serif;color:var(--ink);position:relative}
+body::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 38%,rgba(217,164,65,.16),transparent 55%),radial-gradient(ellipse at 20% 90%,rgba(200,113,122,.12),transparent 50%)}
+.wm{position:absolute;top:16px;right:18px;font-family:'Cormorant Garamond',serif;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--tan)}
+.top{position:absolute;top:30px;left:0;right:0;text-align:center}
+.k{font-size:10px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--rose)}
+.t{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:56px;line-height:.95;letter-spacing:-.02em;margin-top:6px}
+.s{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:18px;color:var(--mid);margin-top:4px}
+.arch{position:absolute;left:138px;top:160px;width:224px;height:430px;border-radius:112px 112px 6px 6px;overflow:hidden;
+  background:url('../../../photos/germany/dusseldorf/konigsallee/IMG_3949.jpeg') 50% 42%/cover;
+  box-shadow:0 0 0 6px var(--cream),0 0 0 7.5px rgba(184,144,122,.6),0 18px 40px rgba(42,32,24,.22)}
+.c{position:absolute;width:120px;font-size:10.5px;line-height:1.35;color:var(--mid)}
+.c b{display:block;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:17px;line-height:1.05;color:var(--ink);margin-bottom:2px}
+.c.r{text-align:left}.c.l{text-align:right}
+svg.lines{position:absolute;inset:0;pointer-events:none}
+.bottom{position:absolute;bottom:22px;left:0;right:0;text-align:center}
+.pill{display:inline-block;font-size:10px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#fff;background:var(--rose);padding:6px 14px}
+.url{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:15px;color:var(--mid);margin-top:6px}
+</style></head><body>
+<div class="wm">GF Gone Global</div>
+<div class="top"><div class="k">Gluten-free Düsseldorf</div><div class="t">The Kö</div><div class="s">Königsallee, annotated</div></div>
+<div class="arch"></div>
+<svg class="lines" viewBox="0 0 500 750">
+ <g stroke="#B8907A" stroke-width="1" fill="none">
+  <path d="M128 214 L186 262"/><circle cx="186" cy="262" r="3.5" fill="#C8717A" stroke="none"/>
+  <path d="M370 280 L322 312"/><circle cx="322" cy="312" r="3.5" fill="#C8717A" stroke="none"/>
+  <path d="M128 414 L182 470"/><circle cx="182" cy="470" r="3.5" fill="#C8717A" stroke="none"/>
+  <path d="M370 488 L318 540"/><circle cx="318" cy="540" r="3.5" fill="#C8717A" stroke="none"/>
+ </g>
+</svg>
+<div class="c l" style="left:8px;top:196px"><b>Tree-lined canal</b>The heart of the city, worth a stroll even if you’re not shopping</div>
+<div class="c r" style="left:372px;top:262px"><b>Luxury row</b>Designer boutiques line both sides of the water</div>
+<div class="c l" style="left:8px;top:396px"><b>December glow</b>Christmas market stalls along the waterfront</div>
+<div class="c r" style="left:372px;top:470px"><b>100% GF stop</b>Isabella’s pâtisserie in the Kö-Galerie, scored 5/5</div>
+<div class="bottom"><div class="pill">Where I stayed: carathotel, steps away</div><div class="url">Full celiac guide at gfgoneglobal.com</div></div>
+</body></html>

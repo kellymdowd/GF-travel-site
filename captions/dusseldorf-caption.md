@@ -1,0 +1,18 @@
+# Düsseldorf caption — DRAFT (Claude, 2026-12-12)
+# Post: Düsseldorf city carousel, target Tue Dec 29 ~6:30pm CT, pins same night ~7:30pm CT
+# Link target: https://gfgoneglobal.com/countries/germany/dusseldorf
+# Facts from instagram/briefs/2026-12-dusseldorf.md + live guide check 2026-12-12:
+# 7/10, 5 restaurants, 3 are 100% GF (Isabella, Ruthis, Backbrüder), 3 scored 5/5.
+# Isabella = WENT HERE (Kelly's own take quoted from the guide). Ruthis, Backbrüder,
+# Erminig, Casita = traveler-recommended. Christmas market Glühwein = Kelly's photo,
+# confirmed by Kelly 2026-12-12. carathotel = "Where I stayed" (free breakfast, near the Kö).
+# NOT in this caption by Kelly's veto (2026-12-11): Vabali Spa, the green-button tram tip.
+# Moose: hook, hashtags and platform fit are yours. Add no facts that aren't above.
+
+Düsseldorf scores 7/10 for gluten-free, and three of its spots are 100% gluten-free.
+
+I went to Isabella, the dedicated GF pâtisserie (one shop in Oberkassel, one in the Kö-Galerie). Lots of options, some better than others, and pretty expensive, but worth it for the peace of mind of a fully dedicated facility. Ruthis Café & Bistro and Backbrüder are the other two, both recommended by fellow celiacs.
+
+In December the Kö gets lit up and the Christmas markets are on. Glühwein is naturally gluten-free; the food stalls are another story.
+
+I stayed at the carathotel, steps from the Kö, with free breakfast and a short walk to Isabella. Full guide with every score at the link in bio.

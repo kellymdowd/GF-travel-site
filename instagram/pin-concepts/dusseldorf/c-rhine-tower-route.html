@@ -1,0 +1,68 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Concept C — "monument as infographic": no Rhine Tower photo exists, so the tower is drawn and becomes
+   the spine of a numbered walking route (a real geographic order, Kö-Galerie → Rhine Tower).
+   Inspired by illustrated route maps and step-by-step pins. Dusk palette from the cover photo. 500×750 @2x */
+:root{--night:#2A2018;--dusk:#4A3428;--cream:#FFFCF9;--rose:#C8717A;--rose-l:#E3A6AC;--gold:#E8B864;--tan:#B8907A}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:500px;height:750px;overflow:hidden;font-family:Jost,sans-serif;color:var(--cream);position:relative;
+  background:radial-gradient(ellipse at 30% 0%,#6B4A3A 0%,transparent 60%),radial-gradient(ellipse at 90% 60%,rgba(200,113,122,.28),transparent 55%),linear-gradient(#3B2A20,var(--night) 70%)}
+.wm{position:absolute;top:16px;right:18px;font-family:'Cormorant Garamond',serif;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,252,249,.55)}
+.head{position:absolute;top:34px;left:30px;right:30px}
+.k{font-size:10px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--rose-l)}
+.t{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:50px;line-height:.95;letter-spacing:-.02em;margin-top:8px}
+.t i{font-weight:500;color:var(--gold)}
+svg.tower{position:absolute;left:22px;top:150px;width:120px;height:560px}
+.route{position:absolute;left:150px;right:26px;top:182px;display:flex;flex-direction:column;gap:15px}
+.route::before{content:'';position:absolute;left:13px;top:14px;bottom:20px;border-left:1.5px dashed rgba(232,184,100,.55)}
+.st{position:relative;display:grid;grid-template-columns:28px 1fr;column-gap:12px;align-items:start}
+.n{width:28px;height:28px;border-radius:50%;background:var(--night);border:1.5px solid var(--gold);display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:15px;color:var(--gold);position:relative;z-index:1}
+.st.gf .n{background:var(--rose);border-color:var(--rose);color:#fff}
+.nm{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:21px;line-height:1.05}
+.d{font-size:10.5px;font-weight:300;line-height:1.45;color:rgba(255,252,249,.72);margin-top:2px}
+.tag{display:inline-block;font-size:7.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:2px 6px;margin-top:4px;background:var(--rose);color:#fff}
+.tag.warn{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+.foot{position:absolute;bottom:20px;left:150px;right:26px}
+.foot .a{font-size:10px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.foot .b{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:15px;color:rgba(255,252,249,.7)}
+</style></head><body>
+<div class="wm">GF Gone Global</div>
+<div class="head"><div class="k">Gluten-free Düsseldorf</div><div class="t">From the Kö<br>to the <i>Rhine Tower</i></div></div>
+<svg class="tower" viewBox="0 0 120 560" fill="none">
+ <!-- antenna -->
+ <line x1="60" y1="4" x2="60" y2="70" stroke="#E8B864" stroke-width="2"/>
+ <circle cx="60" cy="4" r="3" fill="#C8717A"/>
+ <!-- upper mast -->
+ <path d="M55 70 L65 70 L66 118 L54 118 Z" fill="#E8D9C8"/>
+ <!-- pod -->
+ <path d="M38 118 Q60 108 82 118 L86 132 Q60 140 34 132 Z" fill="#FFFCF9"/>
+ <path d="M34 132 Q60 140 86 132 L84 152 Q60 160 36 152 Z" fill="#E8D9C8"/>
+ <g fill="#E8B864"><rect x="40" y="138" width="5" height="8" rx="1"/><rect x="49" y="140" width="5" height="8" rx="1"/><rect x="58" y="141" width="5" height="8" rx="1"/><rect x="67" y="140" width="5" height="8" rx="1"/><rect x="76" y="138" width="5" height="8" rx="1"/></g>
+ <path d="M36 152 Q60 160 84 152 L80 162 Q60 168 40 162 Z" fill="#FFFCF9"/>
+ <!-- shaft -->
+ <path d="M54 164 L66 164 L72 500 L48 500 Z" fill="#E8D9C8"/>
+ <path d="M60 164 L66 164 L72 500 L60 500 Z" fill="#CBB8A6"/>
+ <!-- light-dot column on the shaft -->
+ <g fill="#E8B864" opacity=".9"><circle cx="60" cy="200" r="1.6"/><circle cx="60" cy="230" r="1.6"/><circle cx="60" cy="260" r="1.6"/><circle cx="60" cy="290" r="1.6"/><circle cx="60" cy="320" r="1.6"/><circle cx="60" cy="350" r="1.6"/><circle cx="60" cy="380" r="1.6"/><circle cx="60" cy="410" r="1.6"/><circle cx="60" cy="440" r="1.6"/><circle cx="60" cy="470" r="1.6"/></g>
+ <!-- base -->
+ <path d="M40 500 L80 500 L86 516 L34 516 Z" fill="#FFFCF9"/>
+ <!-- height callout -->
+ <line x1="100" y1="4" x2="100" y2="516" stroke="#C8717A" stroke-width="1"/>
+ <line x1="95" y1="4" x2="105" y2="4" stroke="#C8717A"/><line x1="95" y1="516" x2="105" y2="516" stroke="#C8717A"/>
+ <text x="108" y="262" fill="#E3A6AC" font-family="Jost" font-size="10" font-weight="600" letter-spacing="1.5" transform="rotate(90 108 262)">240 M</text>
+ <!-- the Rhine -->
+ <path d="M0 528 Q15 522 30 528 T60 528 T90 528 T120 528" stroke="#C8717A" stroke-width="2"/>
+ <path d="M0 540 Q15 534 30 540 T60 540 T90 540 T120 540" stroke="#B8907A" stroke-width="1.5" opacity=".7"/>
+ <path d="M0 552 Q15 546 30 552 T60 552 T90 552 T120 552" stroke="#B8907A" stroke-width="1" opacity=".45"/>
+</svg>
+<div class="route">
+ <div class="st gf"><div class="n">1</div><div><div class="nm">Isabella, Kö-Galerie</div><div class="d">Stock up at a 100% gluten-free pâtisserie</div><span class="tag">5/5 · Went here</span></div></div>
+ <div class="st"><div class="n">2</div><div><div class="nm">Königsallee</div><div class="d">The canal and the luxury boutiques</div></div></div>
+ <div class="st"><div class="n">3</div><div><div class="nm">Altstadt</div><div class="d">The “longest bar in the world”</div><span class="tag warn">Altbier isn’t GF</span></div></div>
+ <div class="st"><div class="n">4</div><div><div class="nm">Rhine promenade</div><div class="d">The riverside walk south</div></div></div>
+ <div class="st"><div class="n">5</div><div><div class="nm">MedienHafen</div><div class="d">The old harbour and the Gehry buildings</div></div></div>
+ <div class="st"><div class="n">6</div><div><div class="nm">Rhine Tower</div><div class="d">Observation deck over the river and the city</div></div></div>
+</div>
+<div class="foot"><div class="a">Save for your trip</div><div class="b">Full celiac guide at gfgoneglobal.com</div></div>
+</body></html>
