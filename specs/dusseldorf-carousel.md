@@ -43,3 +43,6 @@ Slide PNGs both ratios, per-carousel JSON, handoff MANIFEST.md in instagram/hand
 
 ## Guide fix owed (Kelly, 2026-12-11)
 The live Düsseldorf guide still carries a **Vabali Spa** thing-card (with booking link) and a "Book Vabali Spa in advance" tip. Kelly wants Vabali removed — it is a nude spa and people she works with know the site. Claude: please remove both from countries/germany/dusseldorf.html. Kelly also confirmed 2026-12-11: remove the green-button transit tip from the guide too.
+Also trim the city snapshot "Best For: Shopping & Spa" to just "Shopping" (found 2026-12-12).
+Kelly confirmed 2026-12-12: this stays queued for Claude with the Düsseldorf build — Moose
+does not edit the guide page directly.
