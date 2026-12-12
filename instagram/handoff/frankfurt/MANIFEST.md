@@ -41,3 +41,20 @@ Hotels.com (awin, camref 1100l5QxCT), from the guide's `hotel-cta`: hampton-by-h
 ```
 node instagram/scripts/render.js frankfurt
 ```
+
+## Artistic pins (built 2026-12-12 with the pinterest-pin-designer skill)
+Files in `instagram/pin-concepts/frankfurt/` (PNG 1000×1500, HTML source next to each; regenerate with `node instagram/pin-concepts/render-concepts.js frankfurt`). **Awaiting Kelly's verdict; not cleared to post.**
+
+| Pin | File | Status | Idea | Facts used (all from the live guide) |
+|---|---|---|---|---|
+| Stacked tickets | `a-stacked-tickets.png` | Approved format | Skyline hero (IMG_0089) + 4 straight tickets + "+2 more traveler picks, including Vietnamese in Sachsenhausen" teaser. Block House's ticket teases "a one-letter menu trick" (the "G" marker) without giving it away. | Block House 5/5, MAREDO 4/5, Hans im Glück 4/5 (all Went here); Isabella 5/5, 100% GF (traveler recommended); Lúa 4/5 and Tacohaus 3/5 held back. 6 open restaurants (VAPIANO closed, not mentioned). |
+| Postcard | `c-postcard.png` | **New concept** | Römer photo (IMG_0075) as a postcard front; the 7/10 GF score is the stamp and "Frankfurt · May 2018" the postmark; the message side teases three facts. | 7/10; visited May 2018 (guide + photo metadata); Block House 5/5 + "G" trick (teased); Isabella 100% GF; fly in / train out / no car (Kelly's own angle). |
+
+No ticket photos: the only restaurant-folder photo (`hans-im-gluck-.../IMG_0080`) is a half-timbered building with no sign tying it to Hans im Glück, so it isn't used. IMG_0068–0070 show Kelly and are excluded.
+
+**Pin links** (per-design `utm_content` so the weekly report can compare designs):
+- Tickets: `https://gfgoneglobal.com/countries/germany/frankfurt?utm_source=pinterest&utm_medium=social&utm_campaign=frankfurt&utm_content=tickets`
+- Postcard: `…&utm_content=postcard`
+- Standard slide pins: `…&utm_content=standard`
+
+Suggested pin titles (Moose finalizes): tickets "Gluten-Free Frankfurt: 6 Celiac-Friendly Spots, Including a 100% GF Pâtisserie"; postcard "Gluten-Free Frankfurt: A Celiac's Postcard (7/10 GF Score)".

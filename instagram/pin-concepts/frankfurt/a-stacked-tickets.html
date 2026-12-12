@@ -1,0 +1,52 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Concept A — "stacked tickets" (Frankfurt; straight tickets per Kelly 2026-12-12): hero photo + the city's five GF spots as a pile of ticket stubs.
+   Inspired by list/cheat-sheet pins (one saveable reference) and travel-ticket ephemera. 500×750 @2x */
+:root{--cream:#FFFCF9;--paper:#F7EEE6;--ink:#2A2018;--mid:#5A5048;--rose:#C8717A;--rose-l:#D9979E;--tan:#B8907A;--green:#5E7F5A}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:500px;height:750px;overflow:hidden;background:var(--cream);font-family:Jost,sans-serif;color:var(--ink)}
+.hero{position:absolute;inset:0 0 auto 0;height:280px;background:url('../../../photos/germany/frankfurt/frankfurt-cathedral/IMG_0089.jpeg') center 45%/cover}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(42,32,24,.15),rgba(42,32,24,0) 30%,rgba(42,32,24,.55) 78%,var(--cream) 100%)}
+.wm{position:absolute;top:16px;right:18px;z-index:3;font-family:'Cormorant Garamond',serif;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.8);text-shadow:0 1px 4px rgba(0,0,0,.5)}
+.head{position:absolute;top:104px;left:0;right:0;z-index:3;text-align:center;color:#fff}
+.kicker{display:inline-block;font-size:10px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;background:var(--rose);padding:5px 12px}
+.title{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:58px;line-height:.92;letter-spacing:-.02em;margin-top:10px;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.title i{font-weight:500;font-size:34px;letter-spacing:0;display:block;margin-bottom:2px}
+.stack{position:absolute;top:262px;left:26px;right:26px;z-index:4;display:flex;flex-direction:column;gap:8px}
+.tk{position:relative;display:grid;grid-template-columns:1fr 92px;background:var(--paper);border-radius:6px;
+  box-shadow:0 1px 2px rgba(42,32,24,.12),0 6px 16px rgba(42,32,24,.10);
+  -webkit-mask:radial-gradient(circle 7px at calc(100% - 92px) 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 7px at calc(100% - 92px) 100%,#0000 98%,#000) bottom/100% 51% no-repeat}
+.tk .l{padding:7px 12px 7px 15px;min-width:0}
+.nm{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:19.5px;line-height:1.05}
+.meta{font-size:9.5px;font-weight:400;color:var(--mid);margin-top:3px;letter-spacing:.02em}
+.src{font-size:8px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;margin-top:3px;color:var(--tan)}
+.src.went{color:var(--rose)}
+.tk .r{border-left:1.5px dashed rgba(200,113,122,.45);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.sc{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:30px;line-height:1;color:var(--rose)}
+.sc small{font-size:15px;color:var(--tan)}
+.stamp{font-size:7.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--green);border:1.4px solid var(--green);padding:2px 5px;border-radius:2px;transform:rotate(-6deg)}
+.foot{position:absolute;bottom:20px;left:0;right:0;text-align:center}
+.foot .a{font-size:10px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--rose)}
+.foot .b{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:15px;color:var(--mid);margin-top:2px}
+.tk.more{background:transparent;box-shadow:none;border:1.5px dashed rgba(200,113,122,.55);-webkit-mask:none}
+.tk.more .nm{color:var(--rose)} .tk.more .r{border-left-color:rgba(200,113,122,.35)}
+.q{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:34px;color:var(--rose);line-height:1}
+.cta{position:absolute;bottom:26px;left:26px;right:26px;text-align:center}
+.btn{background:var(--ink);color:#fff;font-size:13px;font-weight:500;letter-spacing:.04em;padding:13px 16px;border-radius:6px;box-shadow:0 6px 16px rgba(42,32,24,.18)}
+.url{font-size:10px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);margin-top:9px}
+.tk .l{padding:8px 12px 8px 15px;min-width:0}
+.nm{font-size:21px !important}
+</style></head><body>
+<div class="hero"></div><div class="wm">GF Gone Global</div>
+<div class="head"><span class="kicker">Celiac guide · Germany</span>
+<div class="title"><i>6 gluten-free spots in</i>Frankfurt</div></div>
+<div class="stack">
+ <div class="tk"><div class="l"><div class="nm">Block House</div><div class="meta">Steakhouse · a one-letter menu trick</div><div class="src went">● Went here</div></div><div class="r"><div class="sc">5<small>/5</small></div></div></div>
+ <div class="tk"><div class="l"><div class="nm">Isabella Glutenfreie Pâtisserie</div><div class="meta">Bakery &amp; café · Altstadt</div><div class="src">Traveler recommended</div></div><div class="r"><div class="sc">5<small>/5</small></div><div class="stamp">100% GF</div></div></div>
+ <div class="tk"><div class="l"><div class="nm">Hans im Glück</div><div class="meta">Burgers · GF buns</div><div class="src went">● Went here</div></div><div class="r"><div class="sc">4<small>/5</small></div></div></div>
+ <div class="tk"><div class="l"><div class="nm">MAREDO</div><div class="meta">Steakhouse · GF items marked</div><div class="src went">● Went here</div></div><div class="r"><div class="sc">4<small>/5</small></div></div></div>
+ <div class="tk more"><div class="l"><div class="nm">+ 2 more traveler picks</div><div class="meta">Including Vietnamese in Sachsenhausen</div></div><div class="r"><div class="q">?</div></div></div>
+</div>
+<div class="cta"><div class="btn">Safety notes, what to order &amp; map&nbsp;&nbsp;→</div><div class="url">gfgoneglobal.com · Gluten-free Frankfurt guide</div></div>
+</body></html>
