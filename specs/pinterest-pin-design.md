@@ -58,7 +58,6 @@ items** rather than text-only cards. Next test: Germany Packing (Fri Dec 18, sta
 5-pin set already approved and posts regardless). Claude: mock up artistic packing pins
 that visualize the items (snacks, tamari packets, backup meals, December layer) in the
 A/B spirit — e.g. items as tagged/ticketed objects on a flat-lay style card — for Kelly's
-approval before the Dec 18 7:30pm pin slot. Imagery source TBD by Kelly (her own photos
-of her actual items vs rendered/illustrated items); no stock without her approval of the
-specific image. Links: Germany guide #packing with utm_campaign=germany and
+approval before the Dec 18 7:30pm pin slot. Imagery: **rendered/illustrated items** (Kelly chose 2026-12-12 — no photo shoot
+for her); no stock photos. Links: Germany guide #packing with utm_campaign=germany and
 utm_content=packing-artistic (query string before the #anchor).
