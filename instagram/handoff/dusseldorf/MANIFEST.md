@@ -1,6 +1,6 @@
 # Handoff: Düsseldorf city carousel (Germany run)
 
-**Status: Caption is a DRAFT (Claude, 2026-12-12) in `captions/dusseldorf-caption.md`. Not cleared to publish.** Moose finishes the caption (hook, hashtags, platform fit, no new facts) and takes it DRAFT → APPROVED with Kelly. Kelly approves the slides. Don't publish until this line is updated.
+**Status: Slides, cover framing and pins A + B APPROVED by Kelly 2026-12-12. Caption is a DRAFT (Claude, 2026-12-12) in `captions/dusseldorf-caption.md`. Not cleared to publish until the caption is APPROVED.** Moose finishes the caption (hook, hashtags, platform fit, no new facts) and takes it DRAFT → APPROVED with Kelly.
 
 Built from `specs/dusseldorf-carousel.md` (Moose, 2026-12-06/11) and `instagram/briefs/2026-12-dusseldorf.md` (Kelly's photo picks 2026-12-12). Every fact was re-checked against the live `countries/germany/dusseldorf.html` on 2026-12-12. Target slot: **Tue Dec 29**, ~6:30pm CT; pins the same night ~7:30pm CT.
 
