@@ -34,3 +34,20 @@ asks for a retrofit.
 - Pins link to guide pages with UTM tags (campaign=<city>), never raw affiliate URLs.
 - Scores/claims on pins must match the live guide; visited vs traveler-recommended
   never blurred.
+
+## Stuttgart artistic pins — REQUESTED by Kelly 2026-12-12
+Stuttgart posts Tue Dec 15 (carousel 6:30pm CT, pins 7:30pm CT). The standard 7-pin set
+is already approved and posts regardless. Kelly asks: Claude, please also design the two
+artistic pins for Stuttgart using the Düsseldorf A/B templates —
+- **A. Stacked tickets:** all rated Stuttgart spots as ticket stubs with scores and
+  Went here / Traveler recommended tags; show the 100% GF trio + teaser ticket for the
+  rest (click-through pattern from Düsseldorf). Facts to verify against the live guide:
+  7/10, 6 restaurants, four at 5/5 (Isabella, Energetic Life, Tacolega — 100% GF,
+  traveler-recommended; Reiskorn 5/5), Hans im Glück 4/5 (went here), Senzanome 4/5.
+  Restaurant photos on tickets where Kelly has them.
+- **B. Annotated monument:** Schlossplatz (cover photo IMG_3829) as field-guide diagram
+  with callouts; headline names the benefit + search term, CTA asks for the click.
+Deliver rendered PNGs (1000×1500) to instagram/pin-concepts/stuttgart/ in time for Kelly
+to approve before the Tue Dec 15 7:30pm pin slot. Links: Stuttgart guide with
+utm_source=pinterest&utm_medium=social&utm_campaign=stuttgart&utm_content=tickets|annotated.
+If they don't land in time, the standard set posts alone and A/B roll to Germany Packing.
