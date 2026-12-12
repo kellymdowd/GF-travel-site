@@ -12,7 +12,10 @@
       "label": "Düsseldorf, Germany",
       "title": "Gluten-Free<br>Düsseldorf",
       "subtitle": "Three 100% gluten-free spots, and the Kö lit up for December",
-      "bgPos": "center 40%"
+      "bgPos": "center 0%",
+      "bgSize": "118% auto",
+      "pinBgPos": "center 40%",
+      "pinBgSize": "cover"
     },
     {
       "type": "overview",
@@ -22,12 +25,30 @@
       "country": "Germany",
       "city": "Düsseldorf",
       "stats": [
-        { "num": "5", "label": "GF Restaurants" },
-        { "num": "7/10", "label": "GF Safety Score" },
-        { "num": "3", "label": "100% Gluten-Free" },
-        { "num": "3", "label": "Scored 5/5 GF" },
-        { "num": "May–Sep", "label": "Best Months" },
-        { "num": "1–2", "label": "Ideal Stay (Days)" }
+        {
+          "num": "5",
+          "label": "GF Restaurants"
+        },
+        {
+          "num": "7/10",
+          "label": "GF Safety Score"
+        },
+        {
+          "num": "3",
+          "label": "100% Gluten-Free"
+        },
+        {
+          "num": "3",
+          "label": "Scored 5/5 GF"
+        },
+        {
+          "num": "May–Sep",
+          "label": "Best Months"
+        },
+        {
+          "num": "1–2",
+          "label": "Ideal Stay (Days)"
+        }
       ]
     },
     {
@@ -38,7 +59,10 @@
       "cuisine": "100% GF Bakery · Oberkassel &amp; Kö-Galerie",
       "badge": "Went Here",
       "quote": "Lots of options, some better than others. Pretty expensive, but worth it for the peace of mind of a fully dedicated facility.",
-      "score": { "score": 5, "max": 5 }
+      "score": {
+        "score": 5,
+        "max": 5
+      }
     },
     {
       "type": "photo",
@@ -78,7 +102,10 @@
       "cuisine": "French Crêperie · Altstadt",
       "badge": "Traveler Recommended",
       "quote": "Buckwheat galettes are naturally gluten-free, but they’re usually cooked on the same griddles as wheat crêpes, so ask how they handle that.",
-      "score": { "score": 4, "max": 5 }
+      "score": {
+        "score": 4,
+        "max": 5
+      }
     },
     {
       "type": "tip",
