@@ -1,4 +1,4 @@
-# Düsseldorf caption — DRAFT (Claude, 2026-12-12)
+# Düsseldorf caption — APPROVED by Kelly 2026-12-12 (drafted by Claude, finished by Moose)
 # Post: Düsseldorf city carousel, target Tue Dec 29 ~6:30pm CT, pins same night ~7:30pm CT
 # Link target: https://gfgoneglobal.com/countries/germany/dusseldorf
 # Facts from instagram/briefs/2026-12-dusseldorf.md + live guide check 2026-12-12:
@@ -7,7 +7,7 @@
 # Erminig, Casita = traveler-recommended. Christmas market Glühwein = Kelly's photo,
 # confirmed by Kelly 2026-12-12. carathotel = "Where I stayed" (free breakfast, near the Kö).
 # NOT in this caption by Kelly's veto (2026-12-11): Vabali Spa, the green-button tram tip.
-# Moose finished hook + hashtags 2026-12-12 (no new facts). Awaiting Kelly approval.
+# Moose finished hook + hashtags 2026-12-12 (no new facts). Approved by Kelly 2026-12-12.
 
 Düsseldorf scores 7/10 for gluten-free — and three of its spots are 100% gluten-free, which is not a sentence I get to write often.
 
