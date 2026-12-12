@@ -37,8 +37,10 @@ It leads with Kelly's cover pick (the Kö at dusk with the lit Christmas arch), 
 - `_unmatched/IMG_3950`, `3951` (person in frame) and `3953` (passer-by) are excluded.
 
 ## Pinterest
-**Pin link (all pins):**
-`https://gfgoneglobal.com/countries/germany/dusseldorf?utm_source=pinterest&utm_medium=social&utm_campaign=dusseldorf`
+**Pin links.** Same base URL for every pin, plus a `utm_content` tag per design, so the weekly traffic report can show which design actually brings visitors (added 2026-12-12):
+- Standard slide pins: `https://gfgoneglobal.com/countries/germany/dusseldorf?utm_source=pinterest&utm_medium=social&utm_campaign=dusseldorf&utm_content=standard`
+- Pin A (tickets): `…&utm_content=tickets`
+- Pin B (annotated Kö): `…&utm_content=annotated`
 
 **Standard pin set** (ready, so Dec 29 isn't blocked): the 8 slides in `instagram/exports/pinterest/`, all except the end card. The spec asked for 7 pins including the Rhine Tower. Moose picks which 7; the overview is the easiest to drop.
 
@@ -51,7 +53,13 @@ It leads with Kelly's cover pick (the Kö at dusk with the lit Christmas arch), 
 
 Kelly wanted restaurant photos on A's tickets where they exist. **None exist for Düsseldorf**, so A stays text-only here. For later cities, the ticket can take a small photo of the restaurant when Kelly has one.
 
-Moose: A and B can go out with the standard pins on Dec 29 once Kelly approves the post (same UTM link). Next country: use A and B as the templates; no illustrated-route pins.
+**Click-through pass (research, 2026-12-12; Kelly asked that the pins send people to the site):**
+- **Don't put the whole answer on the pin.** A showed all 5 spots with scores, which people can save and never click. Now it shows the three 100% GF spots and a dashed "+ 2 more with GF options, including one with a shared-griddle catch" ticket. The answer is on the guide.
+- **The call to action asks for a click, not a save.** "Save for your trip" became a dark button: A "Safety notes, what to order & map →", B "Where to eat & stay near the Kö →", plus "gfgoneglobal.com · Gluten-free Düsseldorf guide" under each.
+- **B's headline names the benefit and the search term:** "The Kö" became "Gluten-free on the Kö" (kicker "Gluten-free Düsseldorf").
+- **Kept, because the research supports them:** still images (better than video for outbound clicks per Pinterest), a number in A's title, one message per pin, 2:3, and the site URL on the pin. Both headlines checked at feed size (236 px wide).
+
+Moose: A and B can go out with the standard pins on Dec 29 once Kelly approves the post. Suggested pin titles, keyword first (yours to finalize): A "Gluten-Free Düsseldorf: 5 Celiac-Friendly Spots, 3 Are 100% GF"; B "Gluten-Free on Königsallee, Düsseldorf: Where to Eat and Stay". Next country: use A and B as the templates; no illustrated-route pins.
 
 ## Supporting data
 - **Caption:** DRAFT in `captions/dusseldorf-caption.md` (Claude, 2026-12-12). Moose finishes it.
