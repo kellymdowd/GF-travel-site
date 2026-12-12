@@ -16,11 +16,17 @@ Pinterest is a visual-discovery surface; the current pins are clean but plain. M
 artistic pins should earn more saves/clicks from trip planners — the audience that
 converts to guide visits and affiliate bookings.
 
-## Suggested pilot
-The Düsseldorf pin set (Tue Dec 29) is not built yet — a natural test case. Claude mocks
-up 2–3 concepts (e.g. a stacked-restaurants card, a fun monument treatment), Kelly picks
-a direction from rendered mockups, then the style rolls into the country playbook if it
-works. Existing live pins stay as they are unless Kelly asks for a retrofit.
+## Pilot — REQUESTED by Kelly 2026-12-11
+Claude: with the Düsseldorf build (Tue Dec 29 slot; pin images not built yet), please mock
+up **2–3 artistic pin concepts as rendered images** for Kelly to judge — at minimum:
+1. a **stacked-restaurants card** (all of Düsseldorf's rated spots on one pin), and
+2. a **fun monument treatment** (e.g. Königsallee or Rhine Tower, editorial/playful
+   rather than photo-plus-title-bar).
+Deliver the mockups with the Düsseldorf handoff so Kelly sees them in the same preview
+pass. Build the standard pin set too, so Dec 29 is never blocked waiting on a style
+decision — if Kelly picks a concept, it swaps in; if not, the standard set posts and the
+direction rolls to the next country. Existing live pins stay as they are unless Kelly
+asks for a retrofit.
 
 ## Guardrails (unchanged)
 - Kelly's own photos only — no stock unless she approves that specific photo.
