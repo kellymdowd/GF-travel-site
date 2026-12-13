@@ -81,3 +81,9 @@ Concepts only, awaiting Kelly's verdict; not for posting until she picks. Same f
 | D. Passport page | `d-passport.png` | The three 100% GF spots as green entry stamps on a passport page, market photo in the photo slot, dashed "+ 2 more" stamp. | `passport` |
 | E. Two-photo split | `e-two-photo-split.png` | Ferris wheel above, stag stall below, torn cream band with "Gluten-free Stuttgart at Christmas" and 3 stat chips (3 × 100% GF, 7/10, DZG HQ). | `split` |
 | F. Season strip | `f-season-strip.png` | Schlossplatz photo over a 12-month bar: May–Sep (best months) in rose, late Nov–Christmas (market) in gold; stay 1–2 days, best for car museums. | `season` |
+
+### Kelly's verdicts (2026-12-13) and round 2
+- **F. Season strip: approved as is.** `utm_content=season`.
+- **E. Two-photo split: liked, but not the torn edges.** Two replacements: `e2-photo-label.png` (framed prints, paper label across the seam; `utm_content=split`) and `e3-twin-arches.png` (twin arched windows; `utm_content=arches`). Awaiting her pick.
+- **C. Menu card: rejected.**
+- **D. Passport: idea liked, execution rejected.** Redone as `d2-passport-visa.png`: visa sticker with her stag-stall photo, bilingual fields (Stadt / City …), machine-readable strip, three distinct inked 100% GF entry stamps, dashed "+ 2 more" teaser. `utm_content=passport`. Awaiting verdict.

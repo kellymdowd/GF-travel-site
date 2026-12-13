@@ -1,0 +1,33 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet"><style>
+/* Stuttgart concept E2 — two framed prints (Ferris wheel, stag stall) with a paper label laid across the seam carrying headline + stats; replaces the torn-paper join. 500x750 @2x */
+:root{--cream:#FFFCF9;--paper:#F7EEE6;--ink:#2A2018;--mid:#5A5048;--rose:#C8717A;--tan:#B8907A;--green:#5E7F5A;--gold:#D9A441}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:500px;height:750px;overflow:hidden;background:var(--cream);font-family:Jost,sans-serif;color:var(--ink);position:relative}
+.wm{position:absolute;top:14px;right:18px;z-index:9;font-family:'Cormorant Garamond',serif;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--tan)}
+.k{font-size:10px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--rose)}
+.h{font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:-.02em;line-height:.92}
+.h i{font-weight:500;letter-spacing:0}
+.frame{box-shadow:0 0 0 5px var(--cream),0 0 0 6.5px rgba(184,144,122,.6),0 14px 30px rgba(42,32,24,.18)}
+.chips{display:flex;justify-content:center;gap:10px}
+.chip{background:var(--paper);border-radius:4px;padding:7px 10px;min-width:116px;text-align:center}
+.chip b{display:block;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:24px;line-height:1;color:var(--rose)}
+.chip span{font-size:8.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mid)}
+.cta{position:absolute;bottom:26px;left:26px;right:26px;text-align:center;z-index:8}
+.btn{background:var(--ink);color:#fff;font-size:13px;font-weight:500;letter-spacing:.04em;padding:13px 16px;border-radius:6px;box-shadow:0 6px 16px rgba(42,32,24,.18)}
+.url{font-size:10px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);margin-top:9px}
+
+body::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(217,164,65,.14),transparent 60%)}
+.p{position:absolute;left:34px;right:34px;border-radius:3px}
+.p1{top:36px;height:262px;background:url('../../../photos/germany/stuttgart/markthalle-stuttgart/IMG_3827.jpeg') 50% 30%/cover}
+.p2{top:410px;height:218px;background:url('../../../photos/germany/stuttgart/markthalle-stuttgart/IMG_3820.jpeg') 50% 24%/cover}
+.label{position:absolute;left:54px;right:54px;top:258px;height:186px;z-index:4;background:var(--paper);border-radius:4px;text-align:center;padding-top:22px;
+ box-shadow:0 1px 2px rgba(42,32,24,.12),0 14px 28px rgba(42,32,24,.20)}
+.label::before{content:'';position:absolute;inset:7px;border:1px solid rgba(184,144,122,.5);border-radius:2px;pointer-events:none}
+.label .h{font-size:40px;margin:6px 0 14px}.label .h i{display:block;font-size:24px;color:var(--rose)}
+.label .chip{background:var(--cream);min-width:104px}
+</style></head><body>
+<div class="wm">GF Gone Global</div>
+<div class="p p1 frame"></div><div class="p p2 frame"></div>
+<div class="label"><div class="k">Celiac guide · Germany</div><div class="h"><i>Gluten-free</i>Stuttgart at Christmas</div><div class="chips"><div class="chip"><b>3</b><span>100% GF spots</span></div><div class="chip"><b>7/10</b><span>GF score</span></div><div class="chip"><b>DZG</b><span>Celiac HQ</span></div></div></div>
+<div class="cta"><div class="btn">Where to eat gluten-free in Stuttgart&nbsp;&nbsp;→</div><div class="url">gfgoneglobal.com · Gluten-free Stuttgart guide</div></div>
+</body></html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet"><style>
+/* Stuttgart concept D2 — passport visa page: Kelly's photo in a German-style visa sticker (bilingual fields, machine-readable strip), three 100% GF spots as distinct inked entry stamps (rectangle, oval, cut-corner), dashed rose stamp as the teaser. 500x750 @2x */
+:root{--cream:#FFFCF9;--paper:#F7EEE6;--ink:#2A2018;--mid:#5A5048;--rose:#C8717A;--tan:#B8907A;--green:#5E7F5A;--gold:#D9A441}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:500px;height:750px;overflow:hidden;background:var(--cream);font-family:Jost,sans-serif;color:var(--ink);position:relative}
+.wm{position:absolute;top:14px;right:18px;z-index:9;font-family:'Cormorant Garamond',serif;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--tan)}
+.k{font-size:10px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--rose)}
+.h{font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:-.02em;line-height:.92}
+.h i{font-weight:500;letter-spacing:0}
+.frame{box-shadow:0 0 0 5px var(--cream),0 0 0 6.5px rgba(184,144,122,.6),0 14px 30px rgba(42,32,24,.18)}
+.chips{display:flex;justify-content:center;gap:10px}
+.chip{background:var(--paper);border-radius:4px;padding:7px 10px;min-width:116px;text-align:center}
+.chip b{display:block;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:24px;line-height:1;color:var(--rose)}
+.chip span{font-size:8.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mid)}
+.cta{position:absolute;bottom:26px;left:26px;right:26px;text-align:center;z-index:8}
+.btn{background:var(--ink);color:#fff;font-size:13px;font-weight:500;letter-spacing:.04em;padding:13px 16px;border-radius:6px;box-shadow:0 6px 16px rgba(42,32,24,.18)}
+.url{font-size:10px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);margin-top:9px}
+
+body{background:#F3ECE4}
+.page{position:absolute;left:20px;right:20px;top:20px;height:610px;background:var(--cream);border-radius:3px 10px 10px 3px;overflow:hidden;
+ box-shadow:-6px 0 0 -2px #E9DED2,0 1px 2px rgba(42,32,24,.10),0 18px 36px rgba(42,32,24,.16)}
+.page::before{content:'';position:absolute;left:0;top:0;bottom:0;width:22px;background:linear-gradient(90deg,rgba(42,32,24,.10),transparent)}
+svg.micro{position:absolute;inset:0;opacity:.55}
+.hd{position:absolute;left:34px;right:28px;top:26px}
+.hd .h{font-size:44px}.hd .h i{display:block;font-size:24px;color:var(--rose);margin-bottom:2px}
+.visa{position:absolute;left:28px;right:28px;top:124px;height:190px;border-radius:6px;overflow:hidden;background:#FBF3EC;
+ box-shadow:0 0 0 1px rgba(184,144,122,.45),0 4px 10px rgba(42,32,24,.10)}
+.visa::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(200,113,122,.07) 0 2px,transparent 2px 7px)}
+.vb{position:absolute;left:0;right:0;top:0;height:22px;background:var(--rose);color:#fff;font-size:8.5px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;display:flex;align-items:center;justify-content:space-between;padding:0 12px}
+.ph{position:absolute;left:14px;top:34px;width:92px;height:118px;background:url('../../../photos/germany/stuttgart/markthalle-stuttgart/IMG_3820.jpeg') 55% 28%/cover;box-shadow:0 0 0 3px #fff,0 0 0 4px rgba(184,144,122,.5)}
+.fields{position:absolute;left:124px;right:14px;top:32px;display:grid;grid-template-columns:1fr 1fr;gap:8px 12px}
+.f{min-width:0}
+.f s{display:block;text-decoration:none;font-size:7.5px;color:var(--tan);letter-spacing:.04em}
+.f b{display:block;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:21px;line-height:1.05;color:var(--ink)}
+.f.wide{grid-column:1/-1}
+.mrz{position:absolute;left:14px;right:14px;bottom:9px;font-family:'Jost',sans-serif;font-weight:500;font-size:10.5px;letter-spacing:.28em;color:rgba(42,32,24,.6);white-space:nowrap;overflow:hidden}
+.lbl{position:absolute;left:34px;top:332px;font-size:9px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--tan)}
+svg.stamps{position:absolute;left:20px;top:20px;width:460px;height:610px;pointer-events:none}
+.pg{position:absolute;right:26px;bottom:14px;font-family:'Cormorant Garamond',serif;font-size:13px;color:var(--tan)}
+</style></head><body>
+<div class="wm">GF Gone Global</div>
+<div class="page">
+<svg class="micro" viewBox="0 0 460 610" preserveAspectRatio="none"><g fill="none" stroke="#B8907A" stroke-width=".35" opacity=".5"><path d="M0 352 C 115 343, 230 361, 345 352 S 460 346, 470 352"/><path d="M0 359 C 115 350, 230 368, 345 359 S 460 353, 470 359"/><path d="M0 366 C 115 357, 230 375, 345 366 S 460 360, 470 366"/><path d="M0 373 C 115 364, 230 382, 345 373 S 460 367, 470 373"/><path d="M0 380 C 115 371, 230 389, 345 380 S 460 374, 470 380"/><path d="M0 387 C 115 378, 230 396, 345 387 S 460 381, 470 387"/><path d="M0 394 C 115 385, 230 403, 345 394 S 460 388, 470 394"/><path d="M0 401 C 115 392, 230 410, 345 401 S 460 395, 470 401"/><path d="M0 408 C 115 399, 230 417, 345 408 S 460 402, 470 408"/><path d="M0 415 C 115 406, 230 424, 345 415 S 460 409, 470 415"/><path d="M0 422 C 115 413, 230 431, 345 422 S 460 416, 470 422"/><path d="M0 429 C 115 420, 230 438, 345 429 S 460 423, 470 429"/><path d="M0 436 C 115 427, 230 445, 345 436 S 460 430, 470 436"/><path d="M0 443 C 115 434, 230 452, 345 443 S 460 437, 470 443"/><path d="M0 450 C 115 441, 230 459, 345 450 S 460 444, 470 450"/><path d="M0 457 C 115 448, 230 466, 345 457 S 460 451, 470 457"/><path d="M0 464 C 115 455, 230 473, 345 464 S 460 458, 470 464"/><path d="M0 471 C 115 462, 230 480, 345 471 S 460 465, 470 471"/><path d="M0 478 C 115 469, 230 487, 345 478 S 460 472, 470 478"/><path d="M0 485 C 115 476, 230 494, 345 485 S 460 479, 470 485"/><path d="M0 492 C 115 483, 230 501, 345 492 S 460 486, 470 492"/><path d="M0 499 C 115 490, 230 508, 345 499 S 460 493, 470 499"/><path d="M0 506 C 115 497, 230 515, 345 506 S 460 500, 470 506"/><path d="M0 513 C 115 504, 230 522, 345 513 S 460 507, 470 513"/><path d="M0 520 C 115 511, 230 529, 345 520 S 460 514, 470 520"/><path d="M0 527 C 115 518, 230 536, 345 527 S 460 521, 470 527"/><path d="M0 534 C 115 525, 230 543, 345 534 S 460 528, 470 534"/><path d="M0 541 C 115 532, 230 550, 345 541 S 460 535, 470 541"/><path d="M0 548 C 115 539, 230 557, 345 548 S 460 542, 470 548"/><path d="M0 555 C 115 546, 230 564, 345 555 S 460 549, 470 555"/><path d="M0 562 C 115 553, 230 571, 345 562 S 460 556, 470 562"/><path d="M0 569 C 115 560, 230 578, 345 569 S 460 563, 470 569"/><path d="M0 576 C 115 567, 230 585, 345 576 S 460 570, 470 576"/><path d="M0 583 C 115 574, 230 592, 345 583 S 460 577, 470 583"/><path d="M0 590 C 115 581, 230 599, 345 590 S 460 584, 470 590"/><path d="M0 597 C 115 588, 230 606, 345 597 S 460 591, 470 597"/><path d="M0 604 C 115 595, 230 613, 345 604 S 460 598, 470 604"/><path d="M0 611 C 115 602, 230 620, 345 611 S 460 605, 470 611"/></g></svg>
+<div class="hd"><div class="h"><i>Gluten-free</i>Stuttgart</div></div>
+<div class="visa"><div class="vb"><span>Glutenfrei · Gluten-free</span><span>Deutschland</span></div>
+<div class="ph"></div>
+<div class="fields">
+<div class="f"><s>Stadt / City</s><b>Stuttgart</b></div>
+<div class="f"><s>GF-Wertung / GF score</s><b>7/10</b></div>
+<div class="f"><s>100% glutenfrei / 100% GF</s><b>3 places</b></div>
+<div class="f"><s>Aufenthalt / Stay</s><b>1–2 days</b></div>
+<div class="f wide"><s>Hinweis / Note</s><b style="font-size:16px;font-style:italic;font-weight:500">Home of Germany’s celiac association</b></div>
+</div>
+<div class="mrz">V&lt;DEUSTUTTGART&lt;&lt;GLUTENFREI&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</div></div>
+<div class="lbl">Entries</div>
+<div class="pg">17</div>
+</div>
+<svg class="stamps" viewBox="0 0 460 610">
+<defs><filter id="ink" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.1 1.35" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter></defs>
+<g filter="url(#ink)" fill="none" stroke="#5E7F5A" font-family="Jost" text-anchor="middle">
+ <g transform="rotate(-3 108 410)">
+  <rect x="34" y="350" width="148" height="104" rx="4" stroke-width="2.6"/><rect x="40" y="356" width="136" height="92" rx="2" stroke-width="1"/>
+  <text x="108" y="376" font-size="8" font-weight="600" letter-spacing="2" fill="#5E7F5A" stroke="none">100% GLUTENFREI</text>
+  <text x="108" y="404" font-family="Cormorant Garamond" font-size="22" font-weight="600" fill="#5E7F5A" stroke="none">Isabella</text>
+  <text x="108" y="422" font-family="Cormorant Garamond" font-size="15" font-weight="600" fill="#5E7F5A" stroke="none">Pâtisserie</text>
+  <text x="108" y="440" font-size="7.5" font-weight="600" letter-spacing="1.6" fill="#5E7F5A" stroke="none">BAKERY · 5/5</text>
+ </g>
+ <g transform="rotate(4 322 402)">
+  <ellipse cx="322" cy="402" rx="92" ry="56" stroke-width="2.6"/><ellipse cx="322" cy="402" rx="84" ry="48" stroke-width="1"/>
+  <text x="322" y="386" font-size="8" font-weight="600" letter-spacing="2" fill="#5E7F5A" stroke="none">100% GLUTENFREI</text>
+  <text x="322" y="410" font-family="Cormorant Garamond" font-size="23" font-weight="600" fill="#5E7F5A" stroke="none">Energetic Life</text>
+  <text x="322" y="428" font-size="7.5" font-weight="600" letter-spacing="1.6" fill="#5E7F5A" stroke="none">VEGAN · 5/5</text>
+ </g>
+ <g transform="rotate(-2 140 528)">
+  <path d="M76 482 H204 L226 504 V552 L204 574 H76 L54 552 V504 Z" stroke-width="2.6"/><path d="M80 489 H200 L219 507 V549 L200 567 H80 L61 549 V507 Z" stroke-width="1"/>
+  <text x="140" y="508" font-size="8" font-weight="600" letter-spacing="2" fill="#5E7F5A" stroke="none">100% GLUTENFREI</text>
+  <text x="140" y="535" font-family="Cormorant Garamond" font-size="25" font-weight="600" fill="#5E7F5A" stroke="none">Tacolega</text>
+  <text x="140" y="555" font-size="7.5" font-weight="600" letter-spacing="1.6" fill="#5E7F5A" stroke="none">MEXICAN · 5/5</text>
+ </g>
+</g>
+<g transform="rotate(3 340 530)" font-family="Jost" text-anchor="middle">
+ <rect x="268" y="490" width="144" height="80" rx="6" fill="none" stroke="#C8717A" stroke-width="1.8" stroke-dasharray="5 4"/>
+ <text x="340" y="524" font-family="Cormorant Garamond" font-size="20" font-weight="600" fill="#C8717A">+ 2 more spots</text>
+ <text x="340" y="544" font-size="8.5" fill="#5A5048">including where I ate</text>
+</g>
+</svg>
+<div class="cta"><div class="btn">Safety notes, what to order &amp; map&nbsp;&nbsp;→</div><div class="url">gfgoneglobal.com · Gluten-free Stuttgart guide</div></div>
+</body></html>
