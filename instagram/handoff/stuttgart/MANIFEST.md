@@ -1,6 +1,16 @@
 # Handoff: Stuttgart city carousel (Germany run, post #3)
 
-**Status: CLEARED TO PUBLISH (Tue Dec 15).** Caption written by Moose (`captions/stuttgart-caption.md`) and approved by Kelly, confirmed directly to Claude 2026-12-06.
+**Status: ON HOLD (2026-12-13). Do not post until the caption is revised and re-approved by Kelly.** A source check found the approved caption and three slides quoted a "100% GF" restaurant (Tacolega) that no source supports. Slides are fixed (see below); the caption is not. Previously: cleared to publish Tue Dec 15.
+
+## Source-check corrections (Kelly-approved fixes, 2026-12-13)
+Every researched claim was checked against pages actually opened (URLs in `travel_master.xlsx` → `fact_sources`):
+- **Tacolega removed from the guide.** No source calls it gluten-free at all; the two Stuttgarter Zeitung articles about it (Berliner Platz, not Breitscheidstraße) never mention gluten, and Atly has no listing.
+- **Reiskorn marked "Looks to be Closed"** (HappyCow: "Reported closed July 2025"), rescored 3/5; its cheesecake and "staff described as amazing" lines had no source.
+- **Energetic Life:** the "super safe for celiacs" quote and acai bowls were not on any source; removed. 100% GF + vegan confirmed (Atly).
+- **Isabella:** "raw materials reportedly tested" corrected to Isabella's own wording (certified gluten-free raw materials, gluten-free bakery); second café at Eduard-Breuninger-Straße 5 added.
+- **New counts:** 4 open restaurants, **2** are 100% GF (Isabella, Energetic Life), **2** scored 5/5. Re-rendered at both ratios: cover subtitle ("Two 100% GF spots…"), overview (4 / 2 / 2), and the 100% GF slide ("Two 100% GF Spots", Tacolega removed).
+
+**Moose, caption changes needed before re-approval:** line 6 says "six restaurants, and three of them 100% gluten-free" → four restaurants, two 100% GF. Line 8 lists "Isabella, Energetic Life, and Tacolega" → remove Tacolega. Then Kelly re-approves.
 
 Built from `specs/stuttgart-carousel.md` (Moose, 2026-12-06). Every fact was re-checked against the live `countries/germany/stuttgart.html` on 2026-12-06. Target slot: Tue Dec 15, ~6:30pm CT. 8 slides (Markthalle cut, see below). Two complete sets, same filenames in each folder:
 - **Instagram (4:5, 1080×1350):** `instagram/exports/`
