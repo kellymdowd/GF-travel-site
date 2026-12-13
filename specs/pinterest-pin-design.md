@@ -61,3 +61,9 @@ A/B spirit — e.g. items as tagged/ticketed objects on a flat-lay style card �
 approval before the Dec 18 7:30pm pin slot. Imagery: **rendered/illustrated items** (Kelly chose 2026-12-12 — no photo shoot
 for her); no stock photos. Links: Germany guide #packing with utm_campaign=germany and
 utm_content=packing-artistic (query string before the #anchor).
+
+## Schedule swap (Kelly, 2026-12-13)
+Frankfurt moves to Fri Dec 18 (artistic stacked-tickets pin approved by Kelly; postcard
+concept rejected). Germany Packing moves to Tue Dec 22 so the artistic packing pins can
+be worked on next weekend (Dec 19–20) and approved before the Dec 22 7:30pm pin slot.
+Standard packing set still posts regardless.
