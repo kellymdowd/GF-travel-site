@@ -565,7 +565,7 @@
       "name": "Block House",
       "address": { "@type": "PostalAddress", "addressLocality": "Frankfurt", "addressCountry": "DE" },
       "servesCuisine": "Steakhouse",
-      "review": { "@type": "Review", "author": { "@type": "Person", "name": "GF Gone Global" }, "reviewRating": { "@type": "Rating", "ratingValue": 5, "bestRating": 5, "worstRating": 0 }, "reviewBody": "German steakhouse chain with a GF labeling system. Items marked with 'G' contain gluten, making it easy to identify safe choices. Caprese salad and apps were great. Staff knowledgeable." }
+      "review": { "@type": "Review", "author": { "@type": "Person", "name": "GF Gone Global" }, "reviewRating": { "@type": "Rating", "ratingValue": 3, "bestRating": 5, "worstRating": 0 }, "reviewBody": "German steakhouse chain with a GF labeling system. Items marked with 'G' contain gluten, which makes it easy to spot what to skip. Caprese salad and apps were great. Staff knowledgeable." }
     },
     {
       "@type": "Restaurant",
@@ -603,8 +603,8 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "Is Frankfurt safe for celiacs?", "acceptedAnswer": { "@type": "Answer", "text": "Frankfurt scores 7/10 for GF friendliness (Easy). This guide lists 6 open restaurants with GF options. Top picks: Isabella P\u00e2tisserie (100% GF), Block House, HANS IM GL\u00dcCK." } },
-        { "@type": "Question", "name": "What are the best gluten-free restaurants in Frankfurt?", "acceptedAnswer": { "@type": "Answer", "text": "Isabella P\u00e2tisserie (5/5, 100% GF bakery); Block House (5/5 GF score, Steakhouse); HANS IM GL\u00dcCK (4/5 GF score, Burgers); MAREDO (4/5 GF score, Steakhouse)." } },
+        { "@type": "Question", "name": "Is Frankfurt safe for celiacs?", "acceptedAnswer": { "@type": "Answer", "text": "Frankfurt scores 7/10 for GF friendliness (Easy). This guide lists 6 open restaurants with GF options. Top picks: Isabella P\u00e2tisserie (100% GF), HANS IM GL\u00dcCK, MAREDO." } },
+        { "@type": "Question", "name": "What are the best gluten-free restaurants in Frankfurt?", "acceptedAnswer": { "@type": "Answer", "text": "Isabella P\u00e2tisserie (5/5, 100% GF bakery); HANS IM GL\u00dcCK (4/5 GF score, Burgers); MAREDO (4/5 GF score, Steakhouse); Block House (3/5 GF score, Steakhouse)." } },
         { "@type": "Question", "name": "Can you find gluten-free food in Frankfurt supermarkets?", "acceptedAnswer": { "@type": "Answer", "text": "Yes \u2014 REWE, EDEKA, DM, and Alnatura all carry gluten-free products. Alnatura is especially good for organic GF items." } }
       ]
     }
@@ -820,7 +820,7 @@
       var colors = { 5:'#3d6e40', 4:'#6a9a40', 3:'#b48c3c', 2:'#c87a50', 1:'#b4463c', 0:'#9a9a9a' };
       var restaurants = [
         { name:'HANS IM GL\u00dcCK', score:4, lat:50.111958, lng:8.685564 },
-        { name:'Block House', score:5, lat:50.109232, lng:8.650328 },
+        { name:'Block House', score:3, lat:50.109232, lng:8.650328 },
         { name:'MAREDO', score:4, lat:50.113902, lng:8.678046 },
         { name:'Tacohaus', score:3, lat:50.116625, lng:8.643881 },
         { name:'Isabella Glutenfreie P\u00e2tisserie', score:5, lat:50.112411, lng:8.680464 },
@@ -843,9 +843,9 @@
       <div class="restaurant-top"><h3 class="restaurant-name">Block House</h3><div class="restaurant-tags"><span class="restaurant-tag restaurant-tag-options">GF Options</span></div></div>
       <div class="restaurant-cuisine">Steakhouse</div>
       <div class="restaurant-source restaurant-source-visited"><span class="restaurant-source-dot"></span> Went here</div>
-      <div class="restaurant-gf-score"><span class="restaurant-gf-score-label">GF Score</span><div data-gf="11111" class="restaurant-gf-pips"><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip is-filled"></span></div></div>
+      <div class="restaurant-gf-score"><span class="restaurant-gf-score-label">GF Score</span><div data-gf="11100" class="restaurant-gf-pips"><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip is-filled"></span><span class="restaurant-gf-pip"></span><span class="restaurant-gf-pip"></span></div></div>
       <div class="restaurant-details">
-        <div class="restaurant-detail"><div class="restaurant-detail-label">Safety Notes</div><div class="restaurant-detail-value">German steakhouse chain with a GF labeling system &mdash; items marked with "G" contain gluten, making it easy to identify safe choices. Staff knowledgeable about allergens.</div></div>
+        <div class="restaurant-detail"><div class="restaurant-detail-label">Safety Notes</div><div class="restaurant-detail-value">German steakhouse chain with a GF labeling system &mdash; items marked with "G" contain gluten, which makes it easy to spot what to skip. Staff knowledgeable about allergens.</div></div>
         <div class="restaurant-detail"><div class="restaurant-detail-label">What to Order</div><div class="restaurant-detail-value">Caprese salad and apps were great. Steaks are naturally GF. Stick to items without the "G" marker on the menu.</div></div>
         <div class="restaurant-detail restaurant-location"><div class="restaurant-detail-label">Location</div><div class="restaurant-detail-value restaurant-location-value"><svg width="10" height="12" viewBox="0 0 10 12" fill="none"><path d="M5 0C2.24 0 0 2.24 0 5C0 8.5 5 12 5 12C5 12 10 8.5 10 5C10 2.24 7.76 0 5 0ZM5 6.75C4.04 6.75 3.25 5.96 3.25 5C3.25 4.04 4.04 3.25 5 3.25C5.96 3.25 6.75 4.04 6.75 5C6.75 5.96 5.96 6.75 5 6.75Z" fill="currentColor"/></svg><span class="restaurant-detail-value">Westend &middot; Near Hauptbahnhof</span></div></div>
       </div>
@@ -1065,14 +1065,14 @@
           Is Frankfurt safe for celiacs?
           <svg class="faq-q-icon" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1V13M1 7H13" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
         </button>
-        <div class="faq-a"><div class="faq-a-inner">Frankfurt scores 7/10 for GF friendliness (Easy). This guide lists 6 open restaurants with GF options. Top picks: Isabella P&acirc;tisserie (100% GF), Block House, HANS IM GL&Uuml;CK.</div></div>
+        <div class="faq-a"><div class="faq-a-inner">Frankfurt scores 7/10 for GF friendliness (Easy). This guide lists 6 open restaurants with GF options. Top picks: Isabella P&acirc;tisserie (100% GF), HANS IM GL&Uuml;CK, MAREDO.</div></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false">
           What are the best gluten-free restaurants in Frankfurt?
           <svg class="faq-q-icon" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1V13M1 7H13" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
         </button>
-        <div class="faq-a"><div class="faq-a-inner">Isabella P&acirc;tisserie (5/5, 100% GF bakery); Block House (5/5 GF score, Steakhouse); HANS IM GL&Uuml;CK (4/5 GF score, Burgers); MAREDO (4/5 GF score, Steakhouse).</div></div>
+        <div class="faq-a"><div class="faq-a-inner">Isabella P&acirc;tisserie (5/5, 100% GF bakery); HANS IM GL&Uuml;CK (4/5 GF score, Burgers); MAREDO (4/5 GF score, Steakhouse); Block House (3/5 GF score, Steakhouse).</div></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false">
