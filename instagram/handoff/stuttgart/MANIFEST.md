@@ -31,7 +31,7 @@ Built from `specs/stuttgart-carousel.md` (Moose, 2026-12-06). Every fact was re-
 The spec's "GF Gem trio", "Practical (DZG)" and museum slides use existing templates (`checklist`, `tip`). No new template code was written.
 
 ## Spec corrections
-- **Reiskorn is 5/5 on the live guide**, so 4 restaurants score 5/5 (the spec only counted the three 100% GF ones). The overview shows both stats. Senzanome is 4/5. Neither gets its own slide.
+- Overview counts (updated 2026-12-13): 4 open GF restaurants, 2 are 100% GF (Isabella, Energetic Life), 3 score 5/5 (those two plus Senzanome, raised 2026-12-13 because Atly confirms its GF dishes are clearly marked). Reiskorn is reported closed (HappyCow, July 2025) and is now 3/5. Neither Senzanome nor Reiskorn gets its own slide.
 - **Spec says the cover must come from Kelly's Mac library because the repo is thumbnails.** Only IMG_3816 is a thumbnail; IMG_3817–3830 are full-res 3024×4032 in the repo. The numbering runs straight on into Cologne (IMG_3832), so the library has no other Stuttgart stills (IMG_3826 is a video).
 
 ## Changes after Kelly's first review (2026-12-06)
