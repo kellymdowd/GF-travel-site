@@ -1,0 +1,33 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet"><style>
+/* Postcard option 1, "picture side": big Römer photo postcard, score stamp on its corner, rose postmark on the cream, teaser lines. 500x750 @2x */
+:root{--cream:#FFFCF9;--paper:#F7EEE6;--ink:#2A2018;--mid:#5A5048;--rose:#C8717A;--tan:#B8907A;--gold:#D9A441}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:500px;height:750px;overflow:hidden;background:var(--cream);font-family:Jost,sans-serif;color:var(--ink);position:relative}
+body::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,rgba(217,164,65,.16),transparent 58%),radial-gradient(ellipse at 12% 95%,rgba(200,113,122,.10),transparent 50%)}
+.wm{position:absolute;top:16px;right:18px;font-family:'Cormorant Garamond',serif;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--tan);z-index:9}
+.k{font-size:10px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--rose)}
+.h{font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:-.02em;line-height:.92;color:var(--ink)}
+.h i{font-weight:500;color:var(--rose)}
+.photo-card{position:absolute;background:#fff;padding:10px;border-radius:3px;box-shadow:0 1px 2px rgba(42,32,24,.10),0 14px 32px rgba(42,32,24,.16)}
+.photo-card .ph{width:100%;height:100%;background:url('../../../photos/germany/frankfurt/frankfurter-romer/IMG_0075.jpeg') 50% var(--y,40%)/cover}
+.stamp{position:absolute;padding:7px;background:radial-gradient(circle,transparent 3px,var(--cream) 3.6px) -5px -5px/10px 10px;filter:drop-shadow(0 3px 7px rgba(42,32,24,.26));z-index:5}
+.stamp .in{height:100%;background:var(--paper);border:1.5px solid var(--rose);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.stamp .n{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:36px;line-height:1;color:var(--rose)}
+.stamp .n small{font-size:18px;color:var(--tan)}
+.stamp .l{font-size:7px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);text-align:center;line-height:1.35}
+svg.pm{position:absolute;z-index:6}
+.lines p{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:17px;line-height:1.3;color:var(--ink);padding:5px 0;border-bottom:1px solid rgba(184,144,122,.38)}
+.lines p b{font-style:normal;font-weight:600;color:var(--rose)}
+.addr span{display:block;border-bottom:1px solid rgba(184,144,122,.45);font-family:'Cormorant Garamond',serif;font-style:italic;font-size:14px;color:var(--mid);padding:6px 0 3px}
+.addr .to{font-family:Jost,sans-serif;font-style:normal;font-size:8px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--tan);border:none;padding:0}
+.cta{position:absolute;bottom:26px;left:26px;right:26px;text-align:center;z-index:8}
+.btn{background:var(--ink);color:#fff;font-size:13px;font-weight:500;letter-spacing:.04em;padding:13px 16px;border-radius:6px;box-shadow:0 6px 16px rgba(42,32,24,.18)}
+.url{font-size:10px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);margin-top:9px}
+.top{position:absolute;top:30px;left:0;right:0;text-align:center}.top .h{font-size:52px;margin-top:6px}
+.photo-card{left:30px;right:30px;top:100px;height:380px;--y:39%}
+.stamp{right:42px;top:434px;width:88px;height:106px}
+.msg{position:absolute;left:30px;width:290px;top:500px}
+.msg .lines p{font-size:16px}</style></head><body><div class="wm">GF Gone Global</div>
+<div class="top"><div class="k">A celiac’s postcard from Germany</div><div class="h"><i>Gluten-free</i> Frankfurt</div></div><div class="photo-card"><div class="ph"></div></div><div class="stamp"><div class="in"><div class="n">7<small>/10</small></div><div class="l">GF score</div></div></div><svg class="pm" viewBox="0 0 130 80" fill="none" style="top:552px;right:22px;width:130px;height:80px"><circle cx="40" cy="40" r="30" stroke="#C8717A" stroke-width="1.8"/><circle cx="40" cy="40" r="23" stroke="#C8717A" stroke-width=".8"/><defs><path id="a1" d="M16 40 A24 24 0 0 1 64 40"/><path id="a2" d="M18 44 A22 22 0 0 0 62 44"/></defs><text font-family="Jost" font-size="7" font-weight="600" letter-spacing="1.6" fill="#C8717A"><textPath href="#a1" startOffset="50%" text-anchor="middle">FRANKFURT</textPath></text><text font-family="Jost" font-size="6.5" font-weight="600" letter-spacing="1.4" fill="#C8717A"><textPath href="#a2" startOffset="50%" text-anchor="middle">MAY 2018</textPath></text><g stroke="#C8717A" stroke-width="1.3"><path d="M74 28 q9 -5 18 0 t18 0 t18 0"/><path d="M74 40 q9 -5 18 0 t18 0 t18 0"/><path d="M74 52 q9 -5 18 0 t18 0 t18 0"/></g></svg><div class="msg"><div class="lines"><p>Block House scored <b>5/5</b>, and its menu has a one-letter trick for spotting gluten.</p><p>A <b>100% gluten-free</b> pâtisserie in the Altstadt.</p><p>Fly in, train out, no car needed.</p></div></div>
+<div class="cta"><div class="btn">Where I ate, the scores &amp; the map&nbsp;&nbsp;→</div><div class="url">gfgoneglobal.com · Gluten-free Frankfurt guide</div></div>
+</body></html>
