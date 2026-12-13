@@ -35,7 +35,7 @@
           "label": "100% Gluten-Free"
         },
         {
-          "num": "2",
+          "num": "1",
           "label": "Scored 5/5 GF"
         },
         {
@@ -67,9 +67,9 @@
       "name": "Block House",
       "cuisine": "Steakhouse",
       "badge": "Went Here",
-      "quote": "Items marked with a “G” contain gluten, so anything without the marker is your safe list. Staff know their allergens, and the caprese salad and apps were great.",
+      "quote": "Items marked with a “G” contain gluten, so it’s easy to spot what to skip. Staff know their allergens, and the caprese salad and apps were great.",
       "score": {
-        "score": 5,
+        "score": 3,
         "max": 5
       }
     },

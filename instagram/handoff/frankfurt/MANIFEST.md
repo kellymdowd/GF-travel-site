@@ -42,12 +42,16 @@ Hotels.com (awin, camref 1100l5QxCT), from the guide's `hotel-cta`: hampton-by-h
 node instagram/scripts/render.js frankfurt
 ```
 
+## Score correction (Kelly, 2026-12-13)
+**Block House is 3/5, not 5/5** (fails safety awareness and would-recommend). Updated: guide card/map/schema/FAQs and "Top picks", the Europe ranking line, the spreadsheet, the Block House slide (score + "safe list" wording) and the overview ("Scored 5/5 GF" 2 → 1), re-rendered at both ratios; tickets pin (Block House moved below the 4/5s) and every postcard option (score removed from the teaser).
+**Moose:** the APPROVED caption body doesn't quote Block House's score, but its header facts line still says "2 scored 5/5. Block House (5/5…)" — please correct the header. `specs/frankfurt-carousel.md` also says Block House 5/5.
+
 ## Artistic pins (built 2026-12-12 with the pinterest-pin-designer skill)
 Files in `instagram/pin-concepts/frankfurt/` (PNG 1000×1500, HTML source next to each; regenerate with `node instagram/pin-concepts/render-concepts.js frankfurt`). **Postcard concept rejected by Kelly 2026-12-12 and deleted. Stacked tickets is an approved format; awaiting Kelly's OK on this Frankfurt version.**
 
 | Pin | File | Status | Idea | Facts used (all from the live guide) |
 |---|---|---|---|---|
-| Stacked tickets | `a-stacked-tickets.png` | Approved format | Skyline hero (IMG_0089, zoomed 130% and centered in the frame per Kelly) + 4 straight tickets + "+2 more traveler picks, including Vietnamese in Sachsenhausen" teaser. Block House's ticket teases "a one-letter menu trick" (the "G" marker) without giving it away. | Block House 5/5, MAREDO 4/5, Hans im Glück 4/5 (all Went here); Isabella 5/5, 100% GF (traveler recommended); Lúa 4/5 and Tacohaus 3/5 held back. 6 open restaurants (VAPIANO closed, not mentioned). |
+| Stacked tickets | `a-stacked-tickets.png` | Approved format | Skyline hero (IMG_0089, zoomed 130% and centered in the frame per Kelly) + 4 straight tickets + "+2 more traveler picks, including Vietnamese in Sachsenhausen" teaser. Block House's ticket teases "a one-letter menu trick" (the "G" marker) without giving it away. | Block House 3/5 (corrected 2026-12-13), MAREDO 4/5, Hans im Glück 4/5 (all Went here); Isabella 5/5, 100% GF (traveler recommended); Lúa 4/5 and Tacohaus 3/5 held back. 6 open restaurants (VAPIANO closed, not mentioned). |
 
 No ticket photos: the only restaurant-folder photo (`hans-im-gluck-.../IMG_0080`) is a half-timbered building with no sign tying it to Hans im Glück, so it isn't used. IMG_0068–0070 show Kelly and are excluded.
 
