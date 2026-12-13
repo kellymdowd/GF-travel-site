@@ -57,3 +57,16 @@ The spec's "GF Gem trio", "Practical (DZG)" and museum slides use existing templ
 - **Museum links (from the guide):** direct mercedes-benz.com / porsche.com ticket links, not affiliate.
 - **Link-in-bio / pin target:** https://gfgoneglobal.com/countries/germany/stuttgart
 - **Regenerate:** `node instagram/scripts/render.js stuttgart`. Slide settings live in `instagram/carousels/stuttgart.json`.
+
+## Artistic pins (built 2026-12-13, Moose's request; awaiting Kelly's look)
+
+Both use the proven formats from Düsseldorf. Files in `instagram/pin-concepts/stuttgart/` (HTML source + 1000×1500 PNG). Every fact is from the live guide after the 2026-12-13 source check.
+
+| Design | File | What it is | Tracking link |
+|---|---|---|---|
+| A. Stacked tickets | `a-stacked-tickets.png` | Kelly's Ferris wheel photo (IMG_3827, Schlossplatz market) over the three 5/5 spots as straight tickets: Isabella (100% GF), Energetic Life (100% GF), Senzanome. Dashed teaser "+ 1 more: where I ate / Burgers in the city centre, with GF buns" (Hans im Glück, held back for the click). | `https://gfgoneglobal.com/countries/germany/stuttgart?utm_source=pinterest&utm_medium=social&utm_campaign=stuttgart&utm_content=tickets` |
+| B. Annotated market | `b-annotated-market.png` | Kelly's photo of a stag-topped Christmas market stall (IMG_3820) in an arch, callouts: decorated stall roofs; Marktplatz, Schillerplatz & Schlossplatz, late Nov to Christmas; Energetic Life and Isabella both close by; the DZG is based here. People at the stall are seen from behind only. | `https://gfgoneglobal.com/countries/germany/stuttgart?utm_source=pinterest&utm_medium=social&utm_campaign=stuttgart&utm_content=annotated` |
+
+Suggested pin titles (Moose finalizes): A "Gluten-Free Stuttgart: 4 Celiac-Friendly Spots, 2 Are 100% GF"; B "Gluten-Free Stuttgart at Christmas: Where to Eat Near the Market".
+
+Pins go out with the post, so they wait for the same thing: Moose's caption revision and Kelly's re-approval.
