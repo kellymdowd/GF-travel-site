@@ -46,6 +46,12 @@ node instagram/scripts/render.js frankfurt
 **Block House is 3/5, not 5/5** (fails safety awareness and would-recommend). Updated: guide card/map/schema/FAQs and "Top picks", the Europe ranking line, the spreadsheet, the Block House slide (score + "safe list" wording) and the overview ("Scored 5/5 GF" 2 → 1), re-rendered at both ratios; tickets pin (Block House moved below the 4/5s) and every postcard option (score removed from the teaser).
 **Moose:** the APPROVED caption body doesn't quote Block House's score, but its header facts line still says "2 scored 5/5. Block House (5/5…)" — please correct the header. `specs/frankfurt-carousel.md` also says Block House 5/5.
 
+## Fact corrections (Kelly, 2026-12-13; verified against opened pages)
+- **Lúa Cuisine is 100% GF (5/5, traveler recommended).** Atly: "100% Dedicated Gluten-Free… serves only gluten-free dishes". The old "bánh mì and beer exceptions" were a search-summary error; removed. Frankfurt now has **two** 100% GF spots and **two** 5/5s: the overview slide was re-rendered at both ratios (100% GF 1 → 2, Scored 5/5 1 → 2).
+- **Isabella's Frankfurt address is Neue Kräme 29, Sandhofpassage** (its own site), not Sandgasse.
+- **Pins:** tickets pin adds Lúa as a second 100% GF ticket (teaser now "+1 more traveler pick, Mexican, in Bockenheim"); postcard teaser now "Two 100% gluten-free spots: a pâtisserie and a Vietnamese kitchen."
+- **Moose:** the APPROVED caption's header facts say "1 is 100% GF, 2 scored 5/5. Block House (5/5…)". Now it's 2 are 100% GF, 2 scored 5/5 (Isabella, Lúa), Block House 3/5. The caption body says "Isabella, the 100% gluten-free pâtisserie, comes recommended by fellow celiacs", which is still true; adding Lúa is optional.
+
 ## Artistic pins (built 2026-12-12 with the pinterest-pin-designer skill)
 Files in `instagram/pin-concepts/frankfurt/` (PNG 1000×1500, HTML source next to each; regenerate with `node instagram/pin-concepts/render-concepts.js frankfurt`). **Postcard concept rejected by Kelly 2026-12-12 and deleted. Stacked tickets is an approved format; awaiting Kelly's OK on this Frankfurt version.**
 
