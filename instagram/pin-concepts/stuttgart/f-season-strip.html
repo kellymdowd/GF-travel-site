@@ -1,0 +1,37 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet"><style>
+/* Stuttgart concept F — "season strip": Kelly's Schlossplatz photo over a 12-month band, best months in rose and the Christmas market in gold, a few snapshot facts. 500x750 @2x */
+:root{--cream:#FFFCF9;--paper:#F7EEE6;--ink:#2A2018;--mid:#5A5048;--rose:#C8717A;--tan:#B8907A;--green:#5E7F5A;--gold:#D9A441}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:500px;height:750px;overflow:hidden;background:var(--cream);font-family:Jost,sans-serif;color:var(--ink);position:relative}
+.wm{position:absolute;top:16px;right:18px;z-index:9;font-family:'Cormorant Garamond',serif;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--tan)}
+.k{font-size:10px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--rose)}
+.h{font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:-.02em;line-height:.92}
+.h i{font-weight:500;letter-spacing:0}
+.cta{position:absolute;bottom:26px;left:26px;right:26px;text-align:center;z-index:8}
+.btn{background:var(--ink);color:#fff;font-size:13px;font-weight:500;letter-spacing:.04em;padding:13px 16px;border-radius:6px;box-shadow:0 6px 16px rgba(42,32,24,.18)}
+.url{font-size:10px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);margin-top:9px}
+
+.hero{position:absolute;left:0;right:0;top:0;height:330px;background:url('../../../photos/germany/stuttgart/markthalle-stuttgart/IMG_3829.jpeg') 50% 38%/cover}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(42,32,24,0) 50%,var(--cream) 100%)}
+.wm{color:rgba(255,255,255,.85);text-shadow:0 1px 4px rgba(0,0,0,.5)}
+.hd{position:absolute;left:0;right:0;top:300px;text-align:center}
+.hd .h{font-size:44px;margin-top:6px}.hd .h i{display:block;font-size:26px;color:var(--rose)}
+.cal{position:absolute;left:26px;right:26px;top:430px;display:grid;grid-template-columns:repeat(12,1fr);gap:4px}
+.m{height:46px;border-radius:3px;background:var(--paper);display:flex;align-items:flex-end;justify-content:center;padding-bottom:6px;font-size:10px;font-weight:600;color:var(--tan)}
+.m.best{background:var(--rose);color:#fff}
+.m.xmas{background:repeating-linear-gradient(135deg,rgba(217,164,65,.35) 0 4px,rgba(217,164,65,.15) 4px 8px);color:#8a6418;box-shadow:inset 0 0 0 1.4px var(--gold)}
+.leg{position:absolute;left:26px;right:26px;top:488px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.leg div{font-size:10.5px;color:var(--mid);line-height:1.35}
+.leg b{display:block;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:18px;color:var(--ink)}
+.leg .r b{color:var(--rose)}.leg .g b{color:#8a6418}
+.facts{position:absolute;left:26px;right:26px;top:566px;display:flex;justify-content:space-between;border-top:1px solid rgba(184,144,122,.45);padding-top:10px;font-size:9px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--tan)}
+.facts b{color:var(--ink);font-weight:600}
+</style></head><body>
+<div class="wm">GF Gone Global</div>
+<div class="hero"></div>
+<div class="hd"><div class="k">Gluten-free Stuttgart</div><div class="h"><i>When to go</i>gluten-free in Stuttgart</div></div>
+<div class="cal"><div class="m">J</div><div class="m">F</div><div class="m">M</div><div class="m">A</div><div class="m best">M</div><div class="m best">J</div><div class="m best">J</div><div class="m best">A</div><div class="m best">S</div><div class="m">O</div><div class="m xmas">N</div><div class="m xmas">D</div></div>
+<div class="leg"><div class="r"><b>May–Sep</b>Best months</div><div class="g"><b>Late Nov–Christmas</b>The Christmas market fills three squares</div></div>
+<div class="facts"><span>Stay <b>1–2 days</b></span><span>Best for <b>car museums</b></span><span><b>3</b> × 100% GF</span></div>
+<div class="cta"><div class="btn">Where to eat, stay &amp; what to see&nbsp;&nbsp;→</div><div class="url">gfgoneglobal.com · Gluten-free Stuttgart guide</div></div>
+</body></html>

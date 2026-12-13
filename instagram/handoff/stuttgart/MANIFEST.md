@@ -70,3 +70,14 @@ Both use the proven formats from Düsseldorf. Files in `instagram/pin-concepts/s
 Suggested pin titles (Moose finalizes): A "Gluten-Free Stuttgart: 5 Celiac-Friendly Spots, 3 Are 100% GF"; B "Gluten-Free Stuttgart at Christmas: Where to Eat Near the Market".
 
 Pins go out with the post, so they wait for the same thing: Moose's caption revision and Kelly's re-approval.
+
+## New format concepts (2026-12-13, Kelly: "we really need some alternative design options for the artistic pins")
+
+Concepts only, awaiting Kelly's verdict; not for posting until she picks. Same family (light ground, paper, Kelly's photos, Cormorant + Jost, dark CTA). Facts from the source-checked guide.
+
+| Concept | File | Idea | utm_content |
+|---|---|---|---|
+| C. Menu card | `c-menu-card.png` | Hans im Glück (the place Kelly ate, 4/5) as a cream printed menu; round market photo as the "plate"; her notes (great salads, GF buns for a small extra charge); fries note held back as the teaser. | `menu` |
+| D. Passport page | `d-passport.png` | The three 100% GF spots as green entry stamps on a passport page, market photo in the photo slot, dashed "+ 2 more" stamp. | `passport` |
+| E. Two-photo split | `e-two-photo-split.png` | Ferris wheel above, stag stall below, torn cream band with "Gluten-free Stuttgart at Christmas" and 3 stat chips (3 × 100% GF, 7/10, DZG HQ). | `split` |
+| F. Season strip | `f-season-strip.png` | Schlossplatz photo over a 12-month bar: May–Sep (best months) in rose, late Nov–Christmas (market) in gold; stay 1–2 days, best for car museums. | `season` |
