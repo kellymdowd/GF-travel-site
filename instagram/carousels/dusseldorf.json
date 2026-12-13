@@ -11,7 +11,7 @@
       "photo": "photos/germany/dusseldorf/konigsallee/IMG_3949.jpeg",
       "label": "Düsseldorf, Germany",
       "title": "Gluten-Free<br>Düsseldorf",
-      "subtitle": "Three 100% gluten-free spots, and the Kö lit up for December",
+      "subtitle": "Two 100% gluten-free bakeries, and the Kö lit up for December",
       "bgPos": "center 0%",
       "bgSize": "118% auto",
       "pinBgPos": "center 40%",
@@ -26,7 +26,7 @@
       "city": "Düsseldorf",
       "stats": [
         {
-          "num": "5",
+          "num": "4",
           "label": "GF Restaurants"
         },
         {
@@ -34,11 +34,11 @@
           "label": "GF Safety Score"
         },
         {
-          "num": "3",
+          "num": "2",
           "label": "100% Gluten-Free"
         },
         {
-          "num": "3",
+          "num": "2",
           "label": "Scored 5/5 GF"
         },
         {
@@ -77,12 +77,12 @@
       "type": "tip",
       "out": "gfgoneglobal-germany-dusseldorf-100-gf.png",
       "label": "Düsseldorf · 100% Gluten-Free",
-      "title": "Two More Dedicated Spots",
+      "title": "A Second Dedicated Bakery",
       "body": [
-        "<b>Ruthis Café &amp; Bistro (5/5).</b> A fully gluten-free bistro near Schloss Benrath, in the south of the city. Opening days are limited, so check before you go.",
-        "<b>Backbrüder (5/5).</b> A dedicated gluten-free organic bakery: breads, rolls, croissants, cakes and granola."
+        "<b>Backbrüder (5/5).</b> A gluten-free organic bakery in Pempelfort. Its own site says the whole range is 100% gluten-free, baked only with certified organic ingredients.",
+        "<b>What to look for:</b> breads, rolls, croissants, cakes and cookies."
       ],
-      "note": "Both traveler recommended: from research and reviews, not my own visits."
+      "note": "Traveler recommended: from research and reviews, not my own visit."
     },
     {
       "type": "photo",
@@ -101,7 +101,7 @@
       "name": "Bistro Erminig",
       "cuisine": "French Crêperie · Altstadt",
       "badge": "Traveler Recommended",
-      "quote": "Buckwheat galettes are naturally gluten-free, but they’re usually cooked on the same griddles as wheat crêpes, so ask how they handle that.",
+      "quote": "Buckwheat galettes are naturally gluten-free, and reviewers say the sweet crêpes can be made with the galette batter too. Not a dedicated kitchen, so there’s some risk of cross-contamination.",
       "score": {
         "score": 4,
         "max": 5
