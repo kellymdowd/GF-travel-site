@@ -87,3 +87,9 @@ Concepts only, awaiting Kelly's verdict; not for posting until she picks. Same f
 - **E. Two-photo split: liked, but not the torn edges.** Two replacements: `e2-photo-label.png` (framed prints, paper label across the seam; `utm_content=split`) and `e3-twin-arches.png` (twin arched windows; `utm_content=arches`). Awaiting her pick.
 - **C. Menu card: rejected.**
 - **D. Passport: idea liked, execution rejected.** Redone as `d2-passport-visa.png`: visa sticker with her stag-stall photo, bilingual fields (Stadt / City …), machine-readable strip, three distinct inked 100% GF entry stamps, dashed "+ 2 more" teaser. `utm_content=passport`. Awaiting verdict.
+- **Kelly 2026-12-13: D2, E2, E3 and F all approved** ("I like all of these formats! approved!").
+
+### Round 3 concepts (2026-12-13, awaiting verdicts)
+- `g-report-card.png` (`utm_content=reportcard`): the guide's real 5-category breakdown (dedicated 2/2, labeling 1/2, staff 1/2, density 1/2, grocery 2/2 = 7/10) as a report card under the Ferris wheel; teaser "Which three earned it?".
+- `h-receipt.png` (`utm_content=receipt`): straight receipt over the red-stars stall photo; three 100% GF spots as line items, "+ 2 more, incl. where I ate", total = GF score 7/10.
+- `i-film-strip.png` (`utm_content=filmstrip`): three market photos as film frames, each paired with a guide fact. Note: the strip itself is dark brown (film stock); the page stays cream.

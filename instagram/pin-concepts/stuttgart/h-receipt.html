@@ -1,0 +1,47 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet"><style>
+/* Stuttgart concept H — "receipt": a straight-cut café receipt over Kelly's market photo; the 100% GF spots are line items, "+2 more" the teaser, the GF score the total. 500x750 @2x */
+:root{--cream:#FFFCF9;--paper:#F7EEE6;--ink:#2A2018;--mid:#5A5048;--rose:#C8717A;--tan:#B8907A;--green:#5E7F5A;--gold:#D9A441}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:500px;height:750px;overflow:hidden;background:var(--cream);font-family:Jost,sans-serif;color:var(--ink);position:relative}
+.wm{position:absolute;top:14px;right:18px;z-index:9;font-family:'Cormorant Garamond',serif;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--tan)}
+.k{font-size:10px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--rose)}
+.h{font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:-.02em;line-height:.92}
+.h i{font-weight:500;letter-spacing:0}
+.frame{box-shadow:0 0 0 5px var(--cream),0 0 0 6.5px rgba(184,144,122,.6),0 14px 30px rgba(42,32,24,.18)}
+.cta{position:absolute;bottom:26px;left:26px;right:26px;text-align:center;z-index:8}
+.btn{background:var(--ink);color:#fff;font-size:13px;font-weight:500;letter-spacing:.04em;padding:13px 16px;border-radius:6px;box-shadow:0 6px 16px rgba(42,32,24,.18)}
+.url{font-size:10px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);margin-top:9px}
+
+.bg{position:absolute;left:0;right:0;top:0;height:470px;background:url('../../../photos/germany/stuttgart/markthalle-stuttgart/IMG_3816.jpeg') 40% 40%/cover}
+.bg::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(42,32,24,.05),rgba(42,32,24,.25) 70%,var(--cream) 100%)}
+.wm{color:rgba(255,255,255,.85);text-shadow:0 1px 4px rgba(0,0,0,.5)}
+.rc{position:absolute;left:90px;right:90px;top:70px;padding:26px 24px 22px;background:#FFFEFB;text-align:center;
+ box-shadow:0 2px 4px rgba(42,32,24,.12),0 22px 40px rgba(42,32,24,.28)}
+.rc .shop{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:15px;letter-spacing:.26em;text-transform:uppercase}
+.rc .sub{font-size:9.5px;color:var(--mid);margin-top:4px;letter-spacing:.04em}
+.rc .h{font-size:34px;margin:16px 0 4px}.rc .h i{display:block;font-size:20px;color:var(--rose);margin-bottom:2px}
+.dash{border-top:1.5px dashed rgba(90,80,72,.45);margin:12px 0}
+.li{display:flex;justify-content:space-between;align-items:baseline;text-align:left;font-size:12px;padding:5px 0;gap:8px}
+.li span{min-width:0}.li small{display:block;font-size:9px;color:var(--green);font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin-top:1px}
+.li b{font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;color:var(--rose)}
+.li.more span{color:var(--rose);font-style:italic;font-family:'Cormorant Garamond',serif;font-size:16px}
+.tot{display:flex;justify-content:space-between;align-items:baseline;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:24px}
+.tot b{font-size:30px;color:var(--rose)}
+.bars{height:38px;margin:14px auto 6px;width:220px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 5px,transparent 5px 8px,var(--ink) 8px 11px,transparent 11px 13px)}
+.thx{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--mid)}
+</style></head><body>
+<div class="wm">GF Gone Global</div>
+<div class="bg"></div><div class="rc">
+<div class="shop">GF Gone Global</div><div class="sub">Celiac travel guides · Stuttgart, Germany</div>
+<div class="h"><i>Gluten-free</i>Stuttgart</div>
+<div class="dash"></div>
+<div class="li"><span>Isabella Pâtisserie<small>100% GF bakery</small></span><b>5/5</b></div>
+<div class="li"><span>Energetic Life<small>100% GF · vegan</small></span><b>5/5</b></div>
+<div class="li"><span>Tacolega<small>100% GF · Mexican</small></span><b>5/5</b></div>
+<div class="li more"><span>+ 2 more, incl. where I ate</span><b>?</b></div>
+<div class="dash"></div>
+<div class="tot"><span>GF score</span><b>7/10</b></div>
+<div class="dash"></div>
+<div class="bars"></div><div class="thx">Danke · see the full guide</div></div>
+<div class="cta"><div class="btn">Safety notes, what to order &amp; map&nbsp;&nbsp;→</div><div class="url">gfgoneglobal.com · Gluten-free Stuttgart guide</div></div>
+</body></html>

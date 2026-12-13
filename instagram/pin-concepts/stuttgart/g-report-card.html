@@ -1,0 +1,39 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet"><style>
+/* Stuttgart concept G — "report card": the guide's real 5-category GF breakdown (2/1/1/1/2 = 7/10) as a school-style report card under Kelly's Ferris wheel photo, grade circled in rose, teaser line. 500x750 @2x */
+:root{--cream:#FFFCF9;--paper:#F7EEE6;--ink:#2A2018;--mid:#5A5048;--rose:#C8717A;--tan:#B8907A;--green:#5E7F5A;--gold:#D9A441}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:500px;height:750px;overflow:hidden;background:var(--cream);font-family:Jost,sans-serif;color:var(--ink);position:relative}
+.wm{position:absolute;top:14px;right:18px;z-index:9;font-family:'Cormorant Garamond',serif;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--tan)}
+.k{font-size:10px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--rose)}
+.h{font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:-.02em;line-height:.92}
+.h i{font-weight:500;letter-spacing:0}
+.frame{box-shadow:0 0 0 5px var(--cream),0 0 0 6.5px rgba(184,144,122,.6),0 14px 30px rgba(42,32,24,.18)}
+.cta{position:absolute;bottom:26px;left:26px;right:26px;text-align:center;z-index:8}
+.btn{background:var(--ink);color:#fff;font-size:13px;font-weight:500;letter-spacing:.04em;padding:13px 16px;border-radius:6px;box-shadow:0 6px 16px rgba(42,32,24,.18)}
+.url{font-size:10px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);margin-top:9px}
+
+.hero{position:absolute;left:0;right:0;top:0;height:250px;background:url('../../../photos/germany/stuttgart/markthalle-stuttgart/IMG_3827.jpeg') 50% 30%/cover}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(42,32,24,0) 45%,var(--cream) 100%)}
+.wm{color:rgba(255,255,255,.85);text-shadow:0 1px 4px rgba(0,0,0,.5)}
+.card{position:absolute;left:34px;right:34px;top:182px;height:440px;background:var(--paper);border-radius:4px;padding:26px 28px 0;
+ box-shadow:0 1px 2px rgba(42,32,24,.10),0 16px 34px rgba(42,32,24,.15)}
+.card::before{content:'';position:absolute;inset:8px;border:1px solid rgba(184,144,122,.5);border-radius:2px;pointer-events:none}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.top .h{font-size:38px}.top .h i{display:block;font-size:22px;color:var(--rose);margin-bottom:3px}
+.grade{flex:none;width:104px;height:104px;border-radius:50%;border:2.5px solid var(--rose);display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-6deg);color:var(--rose)}
+.grade b{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:44px;line-height:1;margin-top:6px}
+.grade b small{font-size:22px;color:var(--tan)}
+.grade span{font-size:7.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;margin-top:9px}
+.rows{margin-top:22px;border-top:1px solid rgba(184,144,122,.5)}
+.row{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px solid rgba(184,144,122,.3);font-family:'Cormorant Garamond',serif;font-weight:600;font-size:19px}
+.row i{display:flex;gap:6px}.row i b{width:13px;height:13px;border-radius:50%;background:var(--rose)}.row i b.o{background:transparent;border:1.4px solid var(--tan)}
+.note{margin-top:14px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16.5px;color:var(--mid);text-align:center}
+</style></head><body>
+<div class="wm">GF Gone Global</div>
+<div class="hero"></div><div class="card">
+<div class="top"><div><div class="k">Celiac report card</div><div class="h" style="margin-top:8px"><i>How gluten-free is</i>Stuttgart?</div></div>
+<div class="grade"><b>7<small>/10</small></b><span>GF score</span></div></div>
+<div class="rows"><div class="row"><span>Dedicated GF restaurants</span><i><b></b><b></b></i></div><div class="row"><span>Menu labeling</span><i><b></b><b class=o></b></i></div><div class="row"><span>Staff knowledge &amp; safety</span><i><b></b><b class=o></b></i></div><div class="row"><span>Density of GF dining</span><i><b></b><b class=o></b></i></div><div class="row"><span>Grocery availability</span><i><b></b><b></b></i></div></div>
+<div class="note">Full marks for dedicated spots. Which three earned it?</div></div>
+<div class="cta"><div class="btn">See the spots &amp; how I score cities&nbsp;&nbsp;→</div><div class="url">gfgoneglobal.com · Gluten-free Stuttgart guide</div></div>
+</body></html>
