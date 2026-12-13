@@ -94,3 +94,4 @@ Concepts only, awaiting Kelly's verdict; not for posting until she picks. Same f
 - `h-receipt.png` (`utm_content=receipt`): straight receipt over the red-stars stall photo; three 100% GF spots as line items, "+ 2 more, incl. where I ate", total = GF score 7/10.
 - `i-film-strip.png` (`utm_content=filmstrip`): three market photos as film frames, each paired with a guide fact. Note: the strip itself is dark brown (film stock); the page stays cream.
 - **Kelly 2026-12-13:** report card and receipt approved ("Danke" removed from the receipt). Film strip judged off-brand (dark); replaced by `i2-photo-booth.png` (`utm_content=photobooth`), a cream photo-booth strip with the same three photos and facts. Awaiting verdict. `i-film-strip` is kept only as a record, not for posting.
+- **Kelly 2026-12-13: photo-booth strip approved.** All round 2 and 3 formats are approved; Moose can pick from A, B, D2, E2, E3, F, G, H, I2 for Stuttgart (not C, D, E or I).
