@@ -1,12 +1,10 @@
 # Frankfurt caption — APPROVED by Kelly 2026-12-10
 # Post: Frankfurt city carousel, target Tue Dec 29 ~6:30pm CT (moved from Dec 22 by Kelly 2026-12-12), pins same night ~7:30pm CT
 # Link target: https://gfgoneglobal.com/countries/germany/frankfurt
-# Facts from repo instagram/handoff/frankfurt/MANIFEST.md + live guide check 2026-12-10:
-# 7/10, 6 open restaurants, 1 is 100% GF, 2 scored 5/5. Block House (5/5, went here,
-# caprese + apps for Kelly; "G" = contains gluten). Hans im Glück (4/5, went here; GF buns
-# are a venue fact — no burger claimed). Isabella (5/5, 100% GF, traveler-recommended).
-# Hampton by Hilton Frankfurt City Centre Messe = where she stayed (guide: Recommended).
-# Getting-there angle is Kelly's own addition (fly in, train out, no car).
+# Facts (source-checked 2026-12-13): 7/10, 6 open restaurants, 2 are 100% GF (Isabella, Lúa),
+# 2 scored 5/5 (Isabella, Lúa). Block House 3/5 went here (caprese + apps; "G" = contains gluten).
+# Hans im Glück 4/5 went here (GF buns venue fact). Isabella traveler-recommended.
+# Hampton by Hilton Frankfurt City Centre Messe = where she stayed.
 
 Frankfurt scores 7/10 for gluten-free, and it might be the easiest arrival in Germany: fly in, train into the city, no car needed — my favorite kind of logistics, the kind where someone else drives.
 
