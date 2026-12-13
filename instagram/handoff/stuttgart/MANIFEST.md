@@ -1,16 +1,16 @@
 # Handoff: Stuttgart city carousel (Germany run, post #3)
 
-**Status: ON HOLD (2026-12-13). Do not post until the caption is revised and re-approved by Kelly.** A source check found the approved caption and three slides quoted a "100% GF" restaurant (Tacolega) that no source supports. Slides are fixed (see below); the caption is not. Previously: cleared to publish Tue Dec 15.
+**Status: ON HOLD (2026-12-13) for ONE caption word.** Line 6 of the APPROVED caption says "six restaurants"; the guide now has **five** open (Reiskorn looks closed). Everything else in the caption is correct again, including "three of them 100% gluten-free" and "Isabella, Energetic Life, and Tacolega". Moose changes "six" → "five", Kelly re-approves, then it can post.
 
 ## Source-check corrections (Kelly-approved fixes, 2026-12-13)
 Every researched claim was checked against pages actually opened (URLs in `travel_master.xlsx` → `fact_sources`):
-- **Tacolega removed from the guide.** No source calls it gluten-free at all; the two Stuttgarter Zeitung articles about it (Berliner Platz, not Breitscheidstraße) never mention gluten, and Atly has no listing.
+- **Tacolega: removed in error, then restored the same day (2026-12-13).** The first check missed its own website. tacolega-str.de says "Unsere Küche ist komplett glutenfrei" and that it is checked by the Deutsche Zöliakie-Gesellschaft (DZG database blocks automated reads, so that part is attributed to Tacolega's site). Kessel.tv confirms house-made corn tortillas. The bar serves regular beer, which the guide card notes. Back on the guide at 5/5, 100% GF, Breitscheidstraße 20 (Berliner Platz).
 - **Reiskorn marked "Looks to be Closed"** (HappyCow: "Reported closed July 2025"), rescored 3/5; its cheesecake and "staff described as amazing" lines had no source.
 - **Energetic Life:** the "super safe for celiacs" quote and acai bowls were not on any source; removed. 100% GF + vegan confirmed (Atly).
 - **Isabella:** "raw materials reportedly tested" corrected to Isabella's own wording (certified gluten-free raw materials, gluten-free bakery); second café at Eduard-Breuninger-Straße 5 added.
-- **New counts:** 4 open restaurants, **2** are 100% GF (Isabella, Energetic Life), **2** scored 5/5. Re-rendered at both ratios: cover subtitle ("Two 100% GF spots…"), overview (4 / 2 / 2), and the 100% GF slide ("Two 100% GF Spots", Tacolega removed).
+- **Counts:** 5 open restaurants, **3** are 100% GF (Isabella, Energetic Life, Tacolega), **4** scored 5/5 (plus Senzanome). Re-rendered at both ratios: cover subtitle ("Three 100% GF spots…"), overview (5 / 3 / 4), and the 100% GF checklist ("Three 100% Gluten-Free Spots", intro "The kitchen is fully gluten-free at all three").
 
-**Moose, caption changes needed before re-approval:** line 6 says "six restaurants, and three of them 100% gluten-free" → four restaurants, two 100% GF. Line 8 lists "Isabella, Energetic Life, and Tacolega" → remove Tacolega. Then Kelly re-approves.
+**Moose, caption change needed before re-approval:** line 6 "six restaurants" → "five restaurants". That's all. (Earlier note asking to remove Tacolega is withdrawn.)
 
 Built from `specs/stuttgart-carousel.md` (Moose, 2026-12-06). Every fact was re-checked against the live `countries/germany/stuttgart.html` on 2026-12-06. Target slot: Tue Dec 15, ~6:30pm CT. 8 slides (Markthalle cut, see below). Two complete sets, same filenames in each folder:
 - **Instagram (4:5, 1080×1350):** `instagram/exports/`
@@ -31,7 +31,7 @@ Built from `specs/stuttgart-carousel.md` (Moose, 2026-12-06). Every fact was re-
 The spec's "GF Gem trio", "Practical (DZG)" and museum slides use existing templates (`checklist`, `tip`). No new template code was written.
 
 ## Spec corrections
-- Overview counts (updated 2026-12-13): 4 open GF restaurants, 2 are 100% GF (Isabella, Energetic Life), 3 score 5/5 (those two plus Senzanome, raised 2026-12-13 because Atly confirms its GF dishes are clearly marked). Reiskorn is reported closed (HappyCow, July 2025) and is now 3/5. Neither Senzanome nor Reiskorn gets its own slide.
+- Overview counts (updated 2026-12-13): 5 open GF restaurants, 3 are 100% GF (Isabella, Energetic Life, Tacolega), 4 score 5/5 (those three plus Senzanome, raised 2026-12-13 because Atly confirms its GF dishes are clearly marked). Reiskorn is reported closed (HappyCow, July 2025) and is now 3/5. Neither Senzanome nor Reiskorn gets its own slide.
 - **Spec says the cover must come from Kelly's Mac library because the repo is thumbnails.** Only IMG_3816 is a thumbnail; IMG_3817–3830 are full-res 3024×4032 in the repo. The numbering runs straight on into Cologne (IMG_3832), so the library has no other Stuttgart stills (IMG_3826 is a video).
 
 ## Changes after Kelly's first review (2026-12-06)
@@ -64,9 +64,9 @@ Both use the proven formats from Düsseldorf. Files in `instagram/pin-concepts/s
 
 | Design | File | What it is | Tracking link |
 |---|---|---|---|
-| A. Stacked tickets | `a-stacked-tickets.png` | Kelly's Ferris wheel photo (IMG_3827, Schlossplatz market) over the three 5/5 spots as straight tickets: Isabella (100% GF), Energetic Life (100% GF), Senzanome. Dashed teaser "+ 1 more: where I ate / Burgers in the city centre, with GF buns" (Hans im Glück, held back for the click). | `https://gfgoneglobal.com/countries/germany/stuttgart?utm_source=pinterest&utm_medium=social&utm_campaign=stuttgart&utm_content=tickets` |
+| A. Stacked tickets | `a-stacked-tickets.png` | Kelly's Ferris wheel photo (IMG_3827, Schlossplatz market) over the three 100% GF spots as straight tickets: Isabella, Energetic Life, Tacolega (all 5/5). Dashed teaser "+ 2 more, including where I ate / Italian by the Hauptbahnhof, and burgers with GF buns" (Senzanome and Hans im Glück, held back for the click). | `https://gfgoneglobal.com/countries/germany/stuttgart?utm_source=pinterest&utm_medium=social&utm_campaign=stuttgart&utm_content=tickets` |
 | B. Annotated market | `b-annotated-market.png` | Kelly's photo of a stag-topped Christmas market stall (IMG_3820) in an arch, callouts: decorated stall roofs; Marktplatz, Schillerplatz & Schlossplatz, late Nov to Christmas; Energetic Life and Isabella both close by; the DZG is based here. People at the stall are seen from behind only. | `https://gfgoneglobal.com/countries/germany/stuttgart?utm_source=pinterest&utm_medium=social&utm_campaign=stuttgart&utm_content=annotated` |
 
-Suggested pin titles (Moose finalizes): A "Gluten-Free Stuttgart: 4 Celiac-Friendly Spots, 2 Are 100% GF"; B "Gluten-Free Stuttgart at Christmas: Where to Eat Near the Market".
+Suggested pin titles (Moose finalizes): A "Gluten-Free Stuttgart: 5 Celiac-Friendly Spots, 3 Are 100% GF"; B "Gluten-Free Stuttgart at Christmas: Where to Eat Near the Market".
 
 Pins go out with the post, so they wait for the same thing: Moose's caption revision and Kelly's re-approval.

@@ -11,7 +11,7 @@
       "photo": "photos/germany/stuttgart/markthalle-stuttgart/IMG_3829.jpeg",
       "label": "Stuttgart, Germany",
       "title": "Gluten-Free<br>Stuttgart",
-      "subtitle": "Two 100% GF spots and the home of Germany’s celiac association",
+      "subtitle": "Three 100% GF spots and the home of Germany’s celiac association",
       "bgSize": "140%",
       "bgPos": "92% 30%",
       "pinBgSize": "auto 132%",
@@ -26,7 +26,7 @@
       "city": "Stuttgart",
       "stats": [
         {
-          "num": "4",
+          "num": "5",
           "label": "GF Restaurants"
         },
         {
@@ -34,11 +34,11 @@
           "label": "GF Safety Score"
         },
         {
-          "num": "2",
+          "num": "3",
           "label": "100% Gluten-Free"
         },
         {
-          "num": "3",
+          "num": "4",
           "label": "Scored 5/5 GF"
         },
         {
@@ -77,10 +77,10 @@
       "type": "checklist",
       "out": "gfgoneglobal-germany-stuttgart-100-gf.png",
       "label": "Stuttgart · Traveler Recommended",
-      "title": "Two 100% GF Spots",
+      "title": "Three 100% Gluten-Free Spots",
       "groups": [
         {
-          "intro": "Everything on the menu is gluten-free at both. Each scores 5/5.",
+          "intro": "The kitchen is fully gluten-free at all three. Each scores 5/5.",
           "items": [
             {
               "name": "Isabella Glutenfreie Pâtisserie",
@@ -89,6 +89,10 @@
             {
               "name": "Energetic Life",
               "note": "GF and vegan: tacos, burgers, cakes"
+            },
+            {
+              "name": "Tacolega",
+              "note": "Mexican: soft tacos, quesadillas, nachos"
             }
           ]
         }
