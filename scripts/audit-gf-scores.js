@@ -39,7 +39,7 @@ const findings = [];
 const add = (check, page, msg) => findings.push({ check, page, msg });
 
 // Spreadsheet scores, keyed by city + normalized place name.
-const norm = (s) => String(s).toLowerCase().replace(/&amp;/g, '&').replace(/[^a-z0-9]+/g, ' ').trim();
+const norm = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/&amp;/g, '&').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, ' ').trim();
 const sheet = new Map();
 try {
   const XLSX = require('xlsx');
