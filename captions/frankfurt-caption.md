@@ -1,5 +1,5 @@
 # Frankfurt caption — APPROVED by Kelly 2026-12-10
-# Post: Frankfurt city carousel, target Tue Dec 29 ~6:30pm CT (moved from Dec 22 by Kelly 2026-12-12), pins same night ~7:30pm CT
+# Post: Frankfurt city carousel, target Fri Dec 18 ~6:30pm CT (swapped with Germany Packing by Kelly 2026-12-13), pins same night ~7:30pm CT
 # Link target: https://gfgoneglobal.com/countries/germany/frankfurt
 # Facts (source-checked 2026-12-13): 7/10, 6 open restaurants, 2 are 100% GF (Isabella, Lúa),
 # 2 scored 5/5 (Isabella, Lúa). Block House 3/5 went here (caprese + apps; "G" = contains gluten).
