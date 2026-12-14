@@ -1,6 +1,6 @@
 # Handoff: Stuttgart city carousel (Germany run, post #3)
 
-**Status: ON HOLD (2026-12-13) for ONE caption word.** Line 6 of the APPROVED caption says "six restaurants"; the guide now has **five** open (Reiskorn looks closed). Everything else in the caption is correct again, including "three of them 100% gluten-free" and "Isabella, Energetic Life, and Tacolega". Moose changes "six" → "five", Kelly re-approves, then it can post.
+**Status: APPROVED — posts Tue Dec 15 ~6:30pm CT, pins ~7:30pm CT.** The caption "six"→"five" fix (Reiskorn closed) and the matching pin-count sync were re-approved by Kelly 2026-12-13. Pin package: 7 standard + artistic A (stacked tickets), B (annotated market), I2 (photo-booth strip).
 
 ## Source-check corrections (Kelly-approved fixes, 2026-12-13)
 Every researched claim was checked against pages actually opened (URLs in `travel_master.xlsx` → `fact_sources`):
