@@ -1,8 +1,8 @@
 # Handoff: Germany Packing List (celiac edition)
 
-**Status: CLEARED TO PUBLISH (Fri Dec 18).** Caption written by Moose (`captions/germany-packing-caption.md`) and approved by Kelly, confirmed directly to Claude 2026-12-06.
+**Status: CLEARED TO PUBLISH (Tue Dec 22, swapped with Frankfurt by Kelly 2026-12-13).** Caption written by Moose (`captions/germany-packing-caption.md`) and approved by Kelly, confirmed directly to Claude 2026-12-06.
 
-Built from `specs/germany-packing.md` (Moose, 2026-12-06), following the Scotland Packing pattern (cream checklist cards, no product photos). Every item traces to the live `countries/germany.html` What to Pack section (checked 2026-12-06). Target slot: Fri Dec 18, ~6:30pm CT. 7 slides. Two complete sets, same filenames in each folder:
+Built from `specs/germany-packing.md` (Moose, 2026-12-06), following the Scotland Packing pattern (cream checklist cards, no product photos). Every item traces to the live `countries/germany.html` What to Pack section (checked 2026-12-06). Target slot: Tue Dec 22, ~6:30pm CT (artistic packing pins worked on Dec 19–20; standard 5 pins post regardless). 7 slides. Two complete sets, same filenames in each folder:
 - **Instagram (4:5, 1080×1350):** `instagram/exports/`
 - **Pinterest (2:3, 1000×1500):** `instagram/exports/pinterest/` (true re-renders). The end card is the existing shared file (not re-rendered).
 
