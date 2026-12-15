@@ -1,8 +1,8 @@
 # Handoff: Frankfurt city carousel (Germany run)
 
-**Status: Caption NOT yet written. Not cleared to publish.** Moose writes the caption from the Caption Playbook; Kelly approves before this goes out.
+**Status: APPROVED — posts Fri Dec 18 ~6:30pm CT, pins ~7:30pm CT.** Caption approved by Kelly 2026-12-10 (`captions/frankfurt-caption.md`); 10 pins approved (9 standard 2026-12-10 + artistic stacked tickets 2026-12-13).
 
-Built from `specs/frankfurt-carousel.md` (Moose, 2026-12-06), plus one slide Kelly added (Getting There). Every fact was re-checked against the live `countries/germany/frankfurt.html` on 2026-12-06. Target slot: Tue Dec 29, ~6:30pm CT (moved from Dec 22 by Kelly 2026-12-12; Düsseldorf goes first). 10 slides. Two complete sets, same filenames in each folder:
+Built from `specs/frankfurt-carousel.md` (Moose, 2026-12-06), plus one slide Kelly added (Getting There). Every fact was re-checked against the live `countries/germany/frankfurt.html` on 2026-12-06. Target slot: Fri Dec 18, ~6:30pm CT (swapped with Germany Packing by Kelly 2026-12-13). 10 slides. Two complete sets, same filenames in each folder:
 - **Instagram (4:5, 1080×1350):** `instagram/exports/`
 - **Pinterest (2:3, 1000×1500):** `instagram/exports/pinterest/` (true re-renders, not crops). No slide falls back to 4:5.
 
@@ -53,7 +53,7 @@ node instagram/scripts/render.js frankfurt
 - **Moose:** the APPROVED caption's header facts say "1 is 100% GF, 2 scored 5/5. Block House (5/5…)". Now it's 2 are 100% GF, 2 scored 5/5 (Isabella, Lúa), Block House 3/5. The caption body says "Isabella, the 100% gluten-free pâtisserie, comes recommended by fellow celiacs", which is still true; adding Lúa is optional.
 
 ## Artistic pins (built 2026-12-12 with the pinterest-pin-designer skill)
-Files in `instagram/pin-concepts/frankfurt/` (PNG 1000×1500, HTML source next to each; regenerate with `node instagram/pin-concepts/render-concepts.js frankfurt`). **Postcard concept rejected by Kelly 2026-12-12 and deleted. Stacked tickets is an approved format; awaiting Kelly's OK on this Frankfurt version.**
+Files in `instagram/pin-concepts/frankfurt/` (PNG 1000×1500, HTML source next to each; regenerate with `node instagram/pin-concepts/render-concepts.js frankfurt`). **Postcard concept rejected by Kelly 2026-12-12 and deleted. Stacked tickets is an approved format; approved by Kelly 2026-12-13.**
 
 | Pin | File | Status | Idea | Facts used (all from the live guide) |
 |---|---|---|---|---|
