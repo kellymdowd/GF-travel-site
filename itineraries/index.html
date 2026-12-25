@@ -4,21 +4,21 @@
   <meta charset="UTF-8">
   <!-- Old .html URLs → clean URL (GitHub Pages can't do server redirects). Runs before analytics and carries the original referrer (e.g. google.com) across the redirect so GA credits the right source. -->
   <script>(function(l){var s;try{s=window.sessionStorage;}catch(e){}if(/(^|\.)gfgoneglobal\.com$/.test(l.hostname)&&/\.html$/.test(l.pathname)){try{s.setItem('gfg_ref',document.referrer);}catch(e){}l.replace(l.pathname.replace(/\/index\.html$/,'/').replace(/\.html$/,'')+l.search+l.hash);return;}try{var r=s.getItem('gfg_ref');if(r!==null){s.removeItem('gfg_ref');window.gfgRef=r;}}catch(e){}})(location);</script>
-  <meta name="description" content="First-hand, day-by-day gluten-free travel itineraries — real trips, real celiac-safe restaurant picks, no guesswork.">
+  <meta name="description" content="Plan a gluten-free trip from first-hand experience: the best GF cities in Europe ranked, day-by-day itineraries from my real trips, and hike guides.">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="canonical" href="https://gfgoneglobal.com/itineraries/">
   <!-- Social share previews (Open Graph / Twitter) -->
   <meta property="og:site_name" content="GF Gone Global">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Gluten-Free Travel Itineraries">
-  <meta property="og:description" content="First-hand, day-by-day gluten-free travel itineraries — real trips, real celiac-safe restaurant picks, no guesswork.">
+  <meta property="og:title" content="Plan a Gluten-Free Trip: Itineraries, Rankings &amp; Hikes">
+  <meta property="og:description" content="Plan a gluten-free trip from first-hand experience: the best GF cities in Europe ranked, day-by-day itineraries from my real trips, and hike guides.">
   <meta property="og:url" content="https://gfgoneglobal.com/itineraries/">
   <meta property="og:image" content="https://gfgoneglobal.com/brand_assets/og-default.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="GF Gone Global: gluten-free travel guides from my own trips">
   <meta name="twitter:card" content="summary_large_image">
-  <title>Gluten-Free Travel Itineraries</title>
+  <title>Plan a Gluten-Free Trip: Itineraries, Rankings &amp; Hikes</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
@@ -40,28 +40,14 @@
     .nav-link:hover, .nav-link:focus-visible { color: var(--slate); }
     .nav-link.is-current { color: var(--ink); }
 
-    .hero { padding: 3.2rem 2.5rem 1rem; opacity: 0; animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards; }
-    .hero-eyebrow { font-family: 'Jost', sans-serif; font-size: 0.62rem; font-weight: 400; letter-spacing: 0.25em; text-transform: uppercase; color: var(--slate); margin-bottom: 0.6rem; }
-    .hero-title { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(2.1rem, 5vw, 3.6rem); letter-spacing: 0.01em; line-height: 1.05; margin-bottom: 0.9rem; }
-    .hero-sub { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.15rem; color: var(--ink-mid); line-height: 1.6; max-width: 60ch; }
-    .header-rule { height: 1px; background: linear-gradient(to right, var(--rose), transparent 60%); margin: 2rem 2.5rem 0; opacity: 0; animation: fadeIn 0.8s ease 0.5s forwards; }
 
-    .trips { padding: 2.4rem 2.5rem 0; }
-    .trips-label { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(1.3rem, 2.5vw, 1.7rem); letter-spacing: 0.06em; color: var(--ink); margin-bottom: 1.6rem; }
-    .trip-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.4rem; margin-bottom: 3rem; }
-    .trip-card { display: block; text-decoration: none; border: 1px solid rgba(42, 32, 24, 0.1); border-radius: 4px; padding: 1.6rem 1.7rem; transition: border-color 0.2s ease, transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease; }
-    .trip-card:hover, .trip-card:focus-visible { border-color: var(--slate); transform: translateY(-2px); box-shadow: 0 8px 24px -8px rgba(200, 113, 122, 0.25); }
-    .trip-card-tier { display: inline-block; font-family: 'Jost', sans-serif; font-size: 0.56rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--slate); background: var(--slate-bg); border-radius: 100px; padding: 0.25rem 0.7rem; margin-bottom: 0.8rem; }
-    .trip-card-title { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.4rem; color: var(--ink); margin-bottom: 0.4rem; line-height: 1.15; }
-    .trip-card-meta { font-family: 'Jost', sans-serif; font-size: 0.7rem; letter-spacing: 0.06em; color: var(--ink-light); margin-bottom: 0.8rem; }
-    .trip-card-desc { font-family: 'Jost', sans-serif; font-weight: 300; font-size: 0.84rem; line-height: 1.7; color: var(--ink-mid); }
 
     .page-footer { margin-top: 1rem; padding: 1.6rem 2.5rem 2.5rem; }
     .page-disclosure { font-family: 'Jost', sans-serif; font-size: 0.68rem; color: var(--ink-light); line-height: 1.6; }
 
+
     @media (max-width: 600px) {
-      .site-nav, .hero, .trips, .page-footer { padding-left: 1.2rem; padding-right: 1.2rem; }
-      .header-rule { margin: 2rem 1.2rem 0; }
+      .site-nav, .page-footer { padding-left: 1.2rem; padding-right: 1.2rem; }
     }
     /* ─── Mobile: Site nav bar ────────────────────────────── */
     @media (max-width: 480px) {
@@ -75,6 +61,107 @@
     .site-footer-link:hover { color: var(--slate); border-color: var(--slate); }
     .site-footer-link:focus-visible { outline: 1.5px solid var(--slate); outline-offset: 3px; border-radius: 2px; }
     .site-footer-link:active { opacity: 0.6; }
+    /* ─── Plan a Trip hub ─────────────────────────────────── */
+    :root { --spring: cubic-bezier(0.16, 1, 0.3, 1); --line: rgba(42, 32, 24, 0.09); --s1: 0.5rem; --s2: 1rem; --s3: 1.5rem; --s4: 2.5rem; --s5: 4rem; }
+    .hub { max-width: 1120px; margin: 0 auto; padding: 0 2.5rem var(--s5); }
+
+    .hub-hero { padding: var(--s5) 0 var(--s3); max-width: 46rem; opacity: 0; animation: fadeUp 0.9s var(--spring) 0.1s forwards; }
+    .hub-title { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(2.6rem, 6.4vw, 4.8rem); line-height: 1.02; letter-spacing: -0.03em; color: var(--ink); text-wrap: balance; }
+    .hub-lede { text-wrap: pretty; margin-top: var(--s2); font-family: 'Cormorant Garamond', serif; font-size: clamp(1.15rem, 2vw, 1.35rem); line-height: 1.6; color: var(--ink-mid); max-width: 38rem; }
+    .hub-jump { display: flex; flex-wrap: wrap; gap: var(--s1) var(--s3); margin-top: var(--s3); }
+    .hub-jump a { font-family: 'Jost', sans-serif; font-size: 0.86rem; font-weight: 400; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--slate); padding-bottom: 2px; transition: color 0.2s ease, opacity 0.2s ease; }
+
+    .hub-section { padding-top: var(--s4); }
+    .hub-section + .hub-section { padding-top: var(--s5); }
+    .hub-section + .hub-section { margin-top: var(--s4); border-top: 1px solid var(--line); }
+    .section-head { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 36rem); gap: var(--s1) var(--s4); align-items: baseline; margin-bottom: var(--s4); }
+    .section-title { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(2rem, 4vw, 2.9rem); line-height: 1.05; letter-spacing: -0.02em; color: var(--ink); }
+    .section-lede { text-wrap: pretty; font-family: 'Jost', sans-serif; font-weight: 300; font-size: 0.95rem; line-height: 1.7; color: var(--ink-mid); }
+
+
+    /* Where to go: scoreboard (rows generated by scripts/build-europe-ranking.js) */
+    .ranking { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: var(--s4) var(--s5); align-items: start; padding: var(--s4) var(--s5) var(--s4); border-radius: 6px; background: var(--slate-bg);
+      box-shadow: inset 0 0 0 1px rgba(200, 113, 122, 0.14), 0 18px 40px -28px rgba(200, 113, 122, 0.45); }
+    .ranking-title { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(2rem, 3.6vw, 2.8rem); line-height: 1.05; letter-spacing: -0.02em; text-wrap: balance; }
+    .ranking-title a { color: var(--ink); text-decoration: none; transition: color 0.2s ease; }
+    .ranking-desc { text-wrap: pretty; margin-top: var(--s2); font-family: 'Jost', sans-serif; font-weight: 300; font-size: 0.96rem; line-height: 1.7; color: var(--ink-mid); max-width: 26rem; }
+    .ranking-cta { display: inline-block; margin-top: var(--s3); font-family: 'Jost', sans-serif; font-size: 0.9rem; font-weight: 400; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--slate); padding-bottom: 2px; transition: color 0.2s ease, opacity 0.2s ease; }
+    .ranking-list { list-style: none; padding: 0; margin: 0; max-width: 30rem; }
+    .ranking-row { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr) auto; align-items: center; gap: var(--s2); padding: 0.85rem 0; }
+    .ranking-row:first-child { padding-top: 0; }
+    .ranking-intro { padding-top: 0.4rem; }
+    .ranking-row + .ranking-row { border-top: 1px solid rgba(200, 113, 122, 0.2); }
+    .ranking-score { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 2.4rem; line-height: 1; letter-spacing: -0.02em; color: var(--slate); font-variant-numeric: lining-nums; }
+    .ranking-city { display: flex; flex-direction: column; gap: 0.1rem; min-width: 0; }
+    .ranking-city a { align-self: flex-start; font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; line-height: 1.15; color: var(--ink); text-decoration: none; border-bottom: 1px solid transparent; transition: color 0.2s ease, border-color 0.2s ease; }
+    .ranking-country { font-family: 'Jost', sans-serif; font-size: 0.74rem; color: var(--ink-light); }
+    .ranking-pips { display: flex; gap: 4px; }
+    .pip { width: 7px; height: 7px; border-radius: 50%; background: rgba(200, 113, 122, 0.2); }
+    .pip.is-on { background: var(--slate); }
+    .ranking-title a:hover, .ranking-cta:hover, .ranking-city a:hover { color: var(--slate); }
+    .ranking-city a:hover { border-color: var(--slate); }
+    .ranking-title a:active, .ranking-cta:active, .ranking-city a:active { opacity: 0.6; }
+
+    /* Trip rows */
+    .trips { display: flex; flex-direction: column; }
+    .trip { display: grid; grid-template-columns: 6.5rem minmax(0, 20rem) minmax(0, 1fr); gap: var(--s4); padding: var(--s4) 0; align-items: start; }
+    .trip + .trip { border-top: 1px solid var(--line); }
+    .trip-year { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 3rem; line-height: 0.9; letter-spacing: -0.02em; color: var(--slate); }
+    .trip-photo { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 4px; isolation: isolate; box-shadow: 0 1px 2px rgba(42, 32, 24, 0.08), 0 10px 24px -18px rgba(42, 32, 24, 0.35); }
+    .trip-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.9s var(--spring); }
+    .trip-photo::before { content: ''; position: absolute; inset: 0; z-index: 1; background: var(--slate); mix-blend-mode: multiply; opacity: 0.12; pointer-events: none; }
+    .trip-photo::after { content: ''; position: absolute; inset: 0; z-index: 2; background: linear-gradient(to top, rgba(0, 0, 0, 0.28), transparent 45%); pointer-events: none; }
+    .trip-body { min-width: 0; }
+    .trip-title { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(1.45rem, 2.4vw, 1.9rem); line-height: 1.12; letter-spacing: -0.01em; text-wrap: balance; }
+    .trip-title a { color: var(--ink); text-decoration: none; background-image: linear-gradient(var(--slate), var(--slate)); background-size: 0% 1px; background-position: 0 100%; background-repeat: no-repeat; transition: color 0.2s ease; }
+    .trip-meta { margin-top: 0.35rem; font-family: 'Jost', sans-serif; font-size: 0.8rem; color: var(--ink-light); }
+    .trip-desc { margin-top: var(--s3); font-family: 'Jost', sans-serif; font-weight: 300; font-size: 0.96rem; line-height: 1.75; color: var(--ink-mid); max-width: 40rem; text-wrap: pretty; }
+    .trip-more { margin-top: 0.8rem; font-family: 'Jost', sans-serif; font-size: 0.86rem; color: var(--ink-mid); }
+    .trip-more a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--slate); transition: color 0.2s ease, opacity 0.2s ease; }
+
+    /* Route line: each stop's share of the line = its share of the nights */
+    .route { list-style: none; display: flex; margin-top: var(--s3); padding: 0; }
+    .route-stop { position: relative; flex: var(--n) 1 0; min-width: 4.6rem; padding: 1.15rem 0.6rem 0 0; display: flex; flex-direction: column; gap: 0.15rem; }
+    .route-stop::before { content: ''; position: absolute; top: 0; left: 0; width: 9px; height: 9px; border-radius: 50%; background: var(--cream); border: 1.5px solid var(--slate); box-sizing: border-box; z-index: 1; }
+    .route-stop::after { content: ''; position: absolute; top: 4px; left: 9px; right: 0; height: 1px; background: var(--rose); opacity: 0.55; }
+    .route-stop:last-child { flex-grow: 0; }
+    .route-stop:last-child::after { display: none; }
+    .route-name { font-family: 'Jost', sans-serif; font-size: 0.8rem; font-weight: 400; color: var(--ink); line-height: 1.3; }
+    .route-name a { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(154, 144, 122, 0.35); transition: color 0.2s ease, border-color 0.2s ease; }
+    .route-nights { font-family: 'Jost', sans-serif; font-size: 0.7rem; color: var(--ink-light); }
+
+    /* Interactive states */
+    .hub a:focus-visible { outline: 1.5px solid var(--slate); outline-offset: 3px; border-radius: 2px; }
+    .hub-jump a:hover, .trip-more a:hover, .route-name a:hover, .trip-title a:hover { color: var(--slate); }
+    .route-name a:hover { border-color: var(--slate); }
+    .trip-title a:hover, .trip-title a:focus-visible { background-size: 100% 1px; }
+    .hub-jump a:active, .trip-more a:active, .route-name a:active, .trip-title a:active { opacity: 0.6; }
+    .trip-photo:active { opacity: 0.85; }
+    @media (prefers-reduced-motion: reduce) {
+      .hub-hero { animation: none; opacity: 1; }
+    }
+
+    @media (max-width: 960px) {
+      .trip { grid-template-columns: minmax(0, 16rem) minmax(0, 1fr); gap: var(--s3); }
+      .trip-year { grid-column: 1 / -1; font-size: 2.4rem; }
+      .ranking { grid-template-columns: minmax(0, 1fr); padding: var(--s4); gap: var(--s3); }
+    }
+    @media (max-width: 720px) {
+      .hub { padding: 0 1.2rem var(--s5); }
+      .hub-hero { padding-top: var(--s4); }
+      .section-head { grid-template-columns: minmax(0, 1fr); }
+      .trip { grid-template-columns: minmax(0, 1fr); gap: var(--s2); }
+      .trip-year { font-size: 2.2rem; }
+      .ranking { padding: var(--s3) var(--s3) var(--s2); }
+      .ranking-row { grid-template-columns: 2.6rem minmax(0, 1fr); row-gap: 0.45rem; }
+      .ranking-score { font-size: 2rem; }
+      .ranking-pips { grid-column: 2; }
+      .route { flex-direction: column; }
+      .route-stop { flex: none; min-width: 0; padding: 0 0 0.8rem 1.4rem; flex-direction: row; align-items: baseline; gap: 0.6rem; }
+      .route-stop::before { top: 4px; }
+      .route-stop::after { top: 13px; left: 4px; right: auto; bottom: -4px; width: 1px; height: auto; }
+      .route-stop:last-child { padding-bottom: 0; }
+    }
   </style>
 
   <!-- Google Analytics (gtag.js) -->
@@ -108,9 +195,9 @@
       });
 
       // Trip card clicks
-      document.querySelectorAll('.trip-card').forEach(function(card) {
+      document.querySelectorAll('[data-itin]').forEach(function(card) {
         card.addEventListener('click', function() {
-          gtag('event', 'itinerary_click', { event_category: 'navigation', event_label: this.querySelector('.trip-card-title') ? this.querySelector('.trip-card-title').textContent.trim() : this.textContent.trim(), page_title: document.title });
+          gtag('event', 'itinerary_click', { event_category: 'navigation', event_label: this.getAttribute('data-itin'), page_title: document.title });
         });
       });
 
@@ -135,120 +222,195 @@
     <a href="../" class="nav-home">GF Gone Global</a>
     <div class="nav-links">
       <a href="../" class="nav-link">Places</a>
-      <a href="./" class="nav-link is-current">Itineraries</a>
+      <a href="./" class="nav-link is-current">Plan a Trip</a>
       <a href="../gf-scoring" class="nav-link">GF Scoring</a>
       <a href="../about" class="nav-link">About Me</a>
     </div>
   </nav>
 
-  <header class="hero">
-    <div class="hero-eyebrow">Gluten-Free Itineraries</div>
-    <h1 class="hero-title">Real Trips, Day by Day</h1>
-    <p class="hero-sub">Not a hypothetical guide — these are the actual trips I took, with the actual restaurants that were safe, the actual trains I caught, and nothing left as an open question.</p>
-  </header>
-  <div class="header-rule"></div>
+  <main class="hub">
+    <header class="hub-hero">
+      <h1 class="hub-title">Plan a Gluten&#8209;Free Trip</h1>
+      <p class="hub-lede">Start with where to go, then see how I did it: day-by-day itineraries from my own trips, and the hikes along the way.</p>
+      <nav class="hub-jump" aria-label="On this page">
+        <a href="#where-to-go">Where to go</a>
+        <a href="#itineraries">Itineraries</a>
+        <a href="#hikes">Hikes</a>
+      </nav>
+    </header>
 
-  <section class="trips">
-    <div class="trips-label">2026</div>
-    <div class="trip-grid">
-      <a href="soca-trail-trenta-bovec" class="trip-card">
-        <span class="trip-card-tier">Hike Guide</span>
-        <div class="trip-card-title">The Soča Trail: Trenta to Bovec</div>
-        <div class="trip-card-meta">About 21 km · 1 Day · September 2026</div>
-        <p class="trip-card-desc">Maybe my favorite thing I did in all of Slovenia: emerald gorges, suspension bridges and the Great Soča Gorge, with a downloadable route map.</p>
-      </a>
-    </div>
-  </section>
+    <section class="hub-section" id="where-to-go" aria-labelledby="where-to-go-title">
+      <div class="section-head">
+        <h2 class="section-title" id="where-to-go-title">Where to go</h2>
+        <p class="section-lede">Cities I&rsquo;ve visited, ranked on the same gluten-free score, so you can compare before you book.</p>
+      </div>
+      <!-- europe-top:start (generated by scripts/build-europe-ranking.js) -->
+      <div class="ranking">
+        <div class="ranking-intro">
+          <h3 class="ranking-title"><a href="../best-gluten-free-cities-europe" data-itin="The Best Gluten-Free Cities in Europe">The Best Gluten&#8209;Free Cities in Europe</a></h3>
+          <p class="ranking-desc">Every European city I&rsquo;ve visited, ranked on the same first-hand gluten-free score, with a link to each city&rsquo;s full guide.</p>
+          <a class="ranking-cta" href="../best-gluten-free-cities-europe" data-itin="The Best Gluten-Free Cities in Europe">See all 51 cities</a>
+        </div>
+        <ol class="ranking-list" aria-label="Top of the ranking">
+          <li class="ranking-row">
+            <span class="ranking-score" aria-label="10 out of 10">10</span>
+            <span class="ranking-city"><a href="../countries/scotland/edinburgh">Edinburgh</a><span class="ranking-country">Scotland</span></span>
+            <span class="ranking-pips" aria-hidden="true"><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span></span>
+          </li>
+          <li class="ranking-row">
+            <span class="ranking-score" aria-label="9 out of 10">9</span>
+            <span class="ranking-city"><a href="../countries/netherlands/amsterdam">Amsterdam</a><span class="ranking-country">Netherlands</span></span>
+            <span class="ranking-pips" aria-hidden="true"><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip"></span></span>
+          </li>
+          <li class="ranking-row">
+            <span class="ranking-score" aria-label="9 out of 10">9</span>
+            <span class="ranking-city"><a href="../countries/italy/florence">Florence</a><span class="ranking-country">Italy</span></span>
+            <span class="ranking-pips" aria-hidden="true"><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip"></span></span>
+          </li>
+          <li class="ranking-row">
+            <span class="ranking-score" aria-label="9 out of 10">9</span>
+            <span class="ranking-city"><a href="../countries/scotland/glasgow">Glasgow</a><span class="ranking-country">Scotland</span></span>
+            <span class="ranking-pips" aria-hidden="true"><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip"></span></span>
+          </li>
+          <li class="ranking-row">
+            <span class="ranking-score" aria-label="9 out of 10">9</span>
+            <span class="ranking-city"><a href="../countries/italy/rome">Rome</a><span class="ranking-country">Italy</span></span>
+            <span class="ranking-pips" aria-hidden="true"><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip is-on"></span><span class="pip"></span></span>
+          </li>
+        </ol>
+      </div>
+      <!-- europe-top:end -->
+    </section>
 
-  <section class="trips">
-    <div class="trips-label">2025</div>
-    <div class="trip-grid">
-      <a href="japan-2025" class="trip-card">
-        <span class="trip-card-tier">Full Trip</span>
-        <div class="trip-card-title">2 Weeks in Japan</div>
-        <div class="trip-card-meta">13 Nights · 6 Stops · March 2025</div>
-        <p class="trip-card-desc">Tokyo, bookended — Hakone, Kyoto, and Osaka (with a Nara day trip) in between, entirely by JR train and Shinkansen.</p>
-      </a>
-      <a href="tokyo-4-days" class="trip-card">
-        <span class="trip-card-tier">City Stop</span>
-        <div class="trip-card-title">4 Days in Tokyo</div>
-        <div class="trip-card-meta">4 Days · March 2025</div>
-        <p class="trip-card-desc">Split across the start and end of the trip — a gluten-free omakase lunch worth booking twice, and buckwheat crêpes that lived up to the hype.</p>
-      </a>
-      <a href="kyoto-4-days" class="trip-card">
-        <span class="trip-card-tier">City Stop</span>
-        <div class="trip-card-title">4 Days in Kyoto</div>
-        <div class="trip-card-meta">4 Days · March 2025</div>
-        <p class="trip-card-desc">A cycling tour through Arashiyama, a traditional tea ceremony, a Kyoto Sanga match, and the soy milk ramen spot found by accident.</p>
-      </a>
-    </div>
-  </section>
+    <section class="hub-section" id="itineraries" aria-labelledby="itineraries-title">
+      <div class="section-head">
+        <h2 class="section-title" id="itineraries-title">Itineraries</h2>
+        <p class="section-lede">Not a hypothetical guide &mdash; these are the actual trips I took, with the actual restaurants that were safe, the actual trains I caught, and nothing left as an open question.</p>
+      </div>
+      <div class="trips">
+      <article class="trip">
+        <div class="trip-year" aria-hidden="true">2025</div>
+        <a class="trip-photo" href="japan-2025" data-itin="2 Weeks in Japan" tabindex="-1" aria-hidden="true">
+          <img src="../photos/japan/kyoto/kinkaku-ji/IMG_0989-cover.jpg" style="object-position: center 25%" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="trip-body">
+          <h3 class="trip-title"><a href="japan-2025" data-itin="2 Weeks in Japan">2 Weeks in Japan</a></h3>
+          <p class="trip-meta">13 nights, March 2025</p>
+          <ol class="route" aria-label="Route">
+            <li class="route-stop" style="--n:3"><span class="route-name"><a href="../countries/japan/tokyo">Tokyo</a></span><span class="route-nights">3 nights</span></li>
+            <li class="route-stop" style="--n:3"><span class="route-name"><a href="../countries/japan/hakone">Hakone</a></span><span class="route-nights">3 nights</span></li>
+            <li class="route-stop" style="--n:4"><span class="route-name"><a href="../countries/japan/kyoto">Kyoto</a></span><span class="route-nights">4 nights</span></li>
+            <li class="route-stop" style="--n:2"><span class="route-name"><a href="../countries/japan/osaka">Osaka</a></span><span class="route-nights">2 nights</span></li>
+            <li class="route-stop" style="--n:1"><span class="route-name"><a href="../countries/japan/tokyo">Tokyo</a></span><span class="route-nights">1 night</span></li>
+          </ol>
+          <p class="trip-desc">Tokyo, bookended &mdash; Hakone, Kyoto, and Osaka (with a Nara day trip) in between, entirely by JR train and Shinkansen.</p>
+          <p class="trip-more">City itineraries: <a href="tokyo-4-days" data-itin="4 Days in Tokyo">4 Days in Tokyo</a> and <a href="kyoto-4-days" data-itin="4 Days in Kyoto">4 Days in Kyoto</a></p>
+        </div>
+      </article>
+      <article class="trip">
+        <div class="trip-year" aria-hidden="true">2024</div>
+        <a class="trip-photo" href="scotland-2024-highlands-islands" data-itin="2 Weeks in Scotland" tabindex="-1" aria-hidden="true">
+          <img src="../photos/scotland/portree/colour-house-viewpoint/IMG_9156-cover.jpg" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="trip-body">
+          <h3 class="trip-title"><a href="scotland-2024-highlands-islands" data-itin="2 Weeks in Scotland">2 Weeks in Scotland</a></h3>
+          <p class="trip-meta">13 nights, July 2024</p>
+          <ol class="route" aria-label="Route">
+            <li class="route-stop" style="--n:2"><span class="route-name"><a href="../countries/scotland/glasgow">Glasgow</a></span><span class="route-nights">2 nights</span></li>
+            <li class="route-stop" style="--n:2"><span class="route-name"><a href="../countries/scotland/fort-william">Fort William</a></span><span class="route-nights">2 nights</span></li>
+            <li class="route-stop" style="--n:4"><span class="route-name"><a href="../countries/scotland/portree">Portree</a></span><span class="route-nights">4 nights</span></li>
+            <li class="route-stop" style="--n:2"><span class="route-name"><a href="../countries/scotland/inverness">Inverness</a></span><span class="route-nights">2 nights</span></li>
+            <li class="route-stop" style="--n:3"><span class="route-name"><a href="../countries/scotland/edinburgh">Edinburgh</a></span><span class="route-nights">3 nights</span></li>
+          </ol>
+          <p class="trip-desc">Glasgow to Fort William to the Isle of Skye to Inverness to Edinburgh, entirely by train, ferry, and bus &mdash; with a celiac-safe restaurant pick for every stop.</p>
+          <p class="trip-more">City itineraries: <a href="edinburgh-3-days" data-itin="3 Days in Edinburgh">3 Days in Edinburgh</a></p>
+        </div>
+      </article>
+      <article class="trip">
+        <div class="trip-year" aria-hidden="true">2023</div>
+        <a class="trip-photo" href="austria-slovakia-hungary-liechtenstein-switzerland-2023" data-itin="12 Nights Across Austria, Slovakia, Hungary, Liechtenstein &amp; Switzerland" tabindex="-1" aria-hidden="true">
+          <img src="../photos/austria/hallstatt/lahn-ferry-terminal/IMG_8262-cover.jpg" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="trip-body">
+          <h3 class="trip-title"><a href="austria-slovakia-hungary-liechtenstein-switzerland-2023" data-itin="12 Nights Across Austria, Slovakia, Hungary, Liechtenstein &amp; Switzerland">12 Nights Across Austria, Slovakia, Hungary, Liechtenstein &amp; Switzerland</a></h3>
+          <p class="trip-meta">12 nights, November 2023</p>
+          <ol class="route" aria-label="Route">
+            <li class="route-stop" style="--n:4"><span class="route-name"><a href="../countries/austria/vienna">Vienna</a></span><span class="route-nights">4 nights</span></li>
+            <li class="route-stop" style="--n:2"><span class="route-name"><a href="../countries/hungary/budapest">Budapest</a></span><span class="route-nights">2 nights</span></li>
+            <li class="route-stop" style="--n:2"><span class="route-name"><a href="../countries/austria/salzburg">Salzburg</a></span><span class="route-nights">2 nights</span></li>
+            <li class="route-stop" style="--n:2"><span class="route-name"><a href="../countries/austria/innsbruck">Innsbruck</a></span><span class="route-nights">2 nights</span></li>
+            <li class="route-stop" style="--n:1"><span class="route-name"><a href="../countries/liechtenstein/vaduz">Vaduz</a></span><span class="route-nights">1 night</span></li>
+            <li class="route-stop" style="--n:1"><span class="route-name"><a href="../countries/switzerland/zurich">Zurich</a></span><span class="route-nights">1 night</span></li>
+          </ol>
+          <p class="trip-desc">Vienna (with a Bratislava day trip) to Budapest, then Salzburg, Innsbruck, Vaduz, and a last night in Zurich &mdash; entirely by train, with one short bus connection.</p>
+        </div>
+      </article>
+      <article class="trip">
+        <div class="trip-year" aria-hidden="true">2019</div>
+        <a class="trip-photo" href="norway-sweden-finland-2019" data-itin="2 Weeks Across Norway, Sweden &amp; Finland" tabindex="-1" aria-hidden="true">
+          <img src="../photos/norway/oslo/oslo-opera-house/IMG_1905.jpeg" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="trip-body">
+          <h3 class="trip-title"><a href="norway-sweden-finland-2019" data-itin="2 Weeks Across Norway, Sweden &amp; Finland">2 Weeks Across Norway, Sweden &amp; Finland</a></h3>
+          <p class="trip-meta">14 nights, September&ndash;October 2019</p>
+          <ol class="route" aria-label="Route">
+            <li class="route-stop" style="--n:2"><span class="route-name"><a href="../countries/norway/oslo">Oslo</a></span><span class="route-nights">2 nights</span></li>
+            <li class="route-stop" style="--n:1"><span class="route-name"><a href="../countries/norway/flam">Flåm</a></span><span class="route-nights">1 night</span></li>
+            <li class="route-stop" style="--n:2"><span class="route-name"><a href="../countries/norway/bergen">Bergen</a></span><span class="route-nights">2 nights</span></li>
+            <li class="route-stop" style="--n:5"><span class="route-name"><a href="../countries/norway/stavanger">Stavanger</a></span><span class="route-nights">5 nights</span></li>
+            <li class="route-stop" style="--n:2"><span class="route-name"><a href="../countries/sweden/stockholm">Stockholm</a></span><span class="route-nights">2 nights</span></li>
+            <li class="route-stop" style="--n:1"><span class="route-name"><a href="../countries/finland/tampere">Tampere</a></span><span class="route-nights">1 night</span></li>
+            <li class="route-stop" style="--n:1"><span class="route-name"><a href="../countries/finland/helsinki">Helsinki</a></span><span class="route-nights">1 night</span></li>
+          </ol>
+          <p class="trip-desc">Oslo to Flåm to Bergen to Stavanger, then Stockholm, then Tampere and Helsinki &mdash; by train, fjord boat, and short regional flights across three countries.</p>
+        </div>
+      </article>
+      <article class="trip">
+        <div class="trip-year" aria-hidden="true">2018</div>
+        <a class="trip-photo" href="germany-czech-italy-2018" data-itin="2 Weeks Across Germany, Czech Republic &amp; Italy" tabindex="-1" aria-hidden="true">
+          <img src="../photos/italy/florence/piazzale-michelangelo/IMG_0659.jpeg" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="trip-body">
+          <h3 class="trip-title"><a href="germany-czech-italy-2018" data-itin="2 Weeks Across Germany, Czech Republic &amp; Italy">2 Weeks Across Germany, Czech Republic &amp; Italy</a></h3>
+          <p class="trip-meta">13 nights, May 2018</p>
+          <ol class="route" aria-label="Route">
+            <li class="route-stop" style="--n:2"><span class="route-name"><a href="../countries/germany/frankfurt">Frankfurt</a></span><span class="route-nights">2 nights</span></li>
+            <li class="route-stop" style="--n:2"><span class="route-name"><a href="../countries/germany/berlin">Berlin</a></span><span class="route-nights">2 nights</span></li>
+            <li class="route-stop" style="--n:2"><span class="route-name"><a href="../countries/czech-republic/prague">Prague</a></span><span class="route-nights">2 nights</span></li>
+            <li class="route-stop" style="--n:2"><span class="route-name"><a href="../countries/germany/munich">Munich</a></span><span class="route-nights">2 nights</span></li>
+            <li class="route-stop" style="--n:2"><span class="route-name"><a href="../countries/italy/florence">Florence</a></span><span class="route-nights">2 nights</span></li>
+            <li class="route-stop" style="--n:3"><span class="route-name"><a href="../countries/italy/rome">Rome</a></span><span class="route-nights">3 nights</span></li>
+          </ol>
+          <p class="trip-desc">Frankfurt to Berlin to Prague, then Munich, Florence, and Rome &mdash; by high-speed train and one short regional flight across three countries.</p>
+        </div>
+      </article>
+      </div>
+    </section>
 
-  <section class="trips">
-    <div class="trips-label">2024</div>
-    <div class="trip-grid">
-      <a href="scotland-2024-highlands-islands" class="trip-card">
-        <span class="trip-card-tier">Full Trip</span>
-        <div class="trip-card-title">2 Weeks in Scotland</div>
-        <div class="trip-card-meta">13 Nights · 5 Stops · July 2024</div>
-        <p class="trip-card-desc">Glasgow to Fort William to the Isle of Skye to Inverness to Edinburgh, entirely by train, ferry, and bus — with a celiac-safe restaurant pick for every stop.</p>
-      </a>
-      <a href="edinburgh-3-days" class="trip-card">
-        <span class="trip-card-tier">City Stop</span>
-        <div class="trip-card-title">3 Days in Edinburgh</div>
-        <div class="trip-card-meta">3 Days · July 2024</div>
-        <p class="trip-card-desc">Arthur's Seat, Edinburgh Castle, and three of the best celiac-safe dinners of the whole trip — including a 10-course tasting menu at LYLA.</p>
-      </a>
-    </div>
-  </section>
-
-  <section class="trips">
-    <div class="trips-label">2023</div>
-    <div class="trip-grid">
-      <a href="austria-slovakia-hungary-liechtenstein-switzerland-2023" class="trip-card">
-        <span class="trip-card-tier">Full Trip</span>
-        <div class="trip-card-title">12 Nights Across Austria, Slovakia, Hungary, Liechtenstein &amp; Switzerland</div>
-        <div class="trip-card-meta">12 Nights · 6 Stops · November 2023</div>
-        <p class="trip-card-desc">Vienna (with a Bratislava day trip) to Budapest, then Salzburg, Innsbruck, Vaduz, and a last night in Zurich — entirely by train, with one short bus connection.</p>
-      </a>
-    </div>
-  </section>
-
-  <section class="trips">
-    <div class="trips-label">2019</div>
-    <div class="trip-grid">
-      <a href="norway-sweden-finland-2019" class="trip-card">
-        <span class="trip-card-tier">Full Trip</span>
-        <div class="trip-card-title">2 Weeks Across Norway, Sweden &amp; Finland</div>
-        <div class="trip-card-meta">14 Nights · 7 Stops · September 2019</div>
-        <p class="trip-card-desc">Oslo to Flåm to Bergen to Stavanger, then Stockholm, then Tampere and Helsinki — by train, fjord boat, and short regional flights across three countries.</p>
-      </a>
-    </div>
-  </section>
-
-  <section class="trips">
-    <div class="trips-label">2018</div>
-    <div class="trip-grid">
-      <a href="germany-czech-italy-2018" class="trip-card">
-        <span class="trip-card-tier">Full Trip</span>
-        <div class="trip-card-title">2 Weeks Across Germany, Czech Republic &amp; Italy</div>
-        <div class="trip-card-meta">13 Nights · 6 Stops · May 2018</div>
-        <p class="trip-card-desc">Frankfurt to Berlin to Prague, then Munich, Florence, and Rome — by high-speed train and one short regional flight across three countries.</p>
-      </a>
-    </div>
-  </section>
-
-  <section class="trips">
-    <div class="trips-label">Choosing where to go</div>
-    <div class="trip-grid">
-      <a href="../best-gluten-free-cities-europe" class="trip-card">
-        <span class="trip-card-tier">Ranking</span>
-        <div class="trip-card-title">The Best Gluten-Free Cities in Europe</div>
-        <div class="trip-card-meta">Europe · Scored out of 10</div>
-        <p class="trip-card-desc">Every European city I've visited, ranked on the same first-hand gluten-free score, with a link to each city's full guide.</p>
-      </a>
-    </div>
-  </section>
+    <section class="hub-section" id="hikes" aria-labelledby="hikes-title">
+      <div class="section-head">
+        <h2 class="section-title" id="hikes-title">Hikes</h2>
+        <p class="section-lede">Day hikes I did, with route maps and what to bring.</p>
+      </div>
+      <div class="trips">
+      <article class="trip">
+        <div class="trip-year" aria-hidden="true">2026</div>
+        <a class="trip-photo" href="soca-trail-trenta-bovec" data-itin="The Soča Trail: Trenta to Bovec" tabindex="-1" aria-hidden="true">
+          <img src="../photos/slovenia/soca-valley/soca-trail-hike/hero-great-soca-gorge.jpeg" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="trip-body">
+          <h3 class="trip-title"><a href="soca-trail-trenta-bovec" data-itin="The Soča Trail: Trenta to Bovec">The Soča Trail: Trenta to Bovec</a></h3>
+          <p class="trip-meta">About 21 km, 1 day, September 2026</p>
+          <ol class="route" aria-label="Route">
+            <li class="route-stop" style="--n:1"><span class="route-name">Trenta</span><span class="route-nights">Start</span></li>
+            <li class="route-stop" style="--n:0"><span class="route-name"><a href="../countries/slovenia/soca-valley">Bovec</a></span><span class="route-nights">Finish</span></li>
+          </ol>
+          <p class="trip-desc">Maybe my favorite thing I did in all of Slovenia: emerald gorges, suspension bridges and the Great Soča Gorge, with a downloadable route map.</p>
+        </div>
+      </article>
+      </div>
+    </section>
+  </main>
 
   <footer class="site-footer">
     <a href="../privacy" class="site-footer-link">Privacy Policy</a>
