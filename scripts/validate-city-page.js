@@ -165,6 +165,17 @@ if (packingSection) {
   });
 }
 
+// 12. Researched-card sourcing (ERROR — Kelly 2026-12-26). Every "Traveler
+//     recommended" restaurant card needs an opened-page URL in
+//     travel_master.xlsx → fact_sources. Search summaries and the sheet's own
+//     notes are not sources. See scripts/lib/card-sources.js.
+{
+  const { checkPage } = require('./lib/card-sources');
+  const r = checkPage(pagePath, html);
+  if (r.skipped) warnings.push(r.skipped);
+  r.problems.forEach((p) => errors.push(`Unsourced claim: ${p}`));
+}
+
 function extractExternalLinks() {
   const hrefs = [...html.matchAll(/href="(https?:\/\/[^"]+)"/g)].map((m) => m[1]);
   return [...new Set(hrefs)];

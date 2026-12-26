@@ -1,6 +1,6 @@
 #!/bin/sh
-# Block commits that ship empty photo placeholder boxes on site pages (Kelly, 2026-12-12).
-# Restaurant/landmark/activity cards: delete the placeholder div. Hotels: use one of Kelly's own city photos.
+# 1. Block commits that ship empty photo placeholder boxes on site pages (Kelly, 2026-12-12).
+#    Restaurant/landmark/activity cards: delete the placeholder div. Hotels: use one of Kelly's own city photos.
 files=$(git diff --cached --name-only --diff-filter=ACM -- '*.html')
 [ -z "$files" ] && exit 0
 bad=""
@@ -13,6 +13,14 @@ done
 if [ -n "$bad" ]; then
   printf "Commit blocked: photo placeholder boxes found in:%b\n" "$bad"
   printf "Delete restaurant/landmark/activity placeholders; give hotels one of Kelly's own city photos.\n"
+  exit 1
+fi
+
+# 2. Block new or changed "Traveler recommended" restaurant cards that have no opened-page
+#    source saved in travel_master.xlsx -> fact_sources (Kelly, 2026-12-26).
+NODE=$(command -v node || echo /opt/homebrew/bin/node)
+if ! "$NODE" scripts/check-card-sources.js; then
+  printf "Commit blocked: see the unsourced cards above.\n"
   exit 1
 fi
 exit 0
